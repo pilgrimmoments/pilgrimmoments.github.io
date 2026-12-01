@@ -5,7 +5,13 @@ title_en: "Humanism and the Reformation Compared"
 category: reading
 date: 2022-12-11 22:28:31-05:00
 wp_id: 89
+has_en: true
+summary: "薛华：人按神的形象被造，所以尊贵；人又堕落了，所以卑污。圣经同时说出人的伟大与败坏。"
+summary_en: "Schaeffer: made in God's image, man is noble; fallen, he is corrupt. The Bible tells the truth about both."
+tags: ["宗教改革", "原罪", "创世记"]
 ---
+
+<div class="zh" markdown="1">
 
 更重要的是，圣经说出了人类的本相。圣经对每一个个体都赋予意义，特别是那些与个人有重大关系的个体。圣经把个人看得很伟大，但以人为中心的人文主义却未能赋予人类什么意义，这是铁一般的事实。另一方面，圣经说人是上帝照著自己的形象造的，并非一部机械，这显出了人尊贵的本质。
 
@@ -14,3 +20,17 @@ wp_id: 89
 另一方面，圣经也说人背叛上帝，堕落了。人是在历史的时空中堕落的，人不愿与那无限参照点(有位格的上帝)有正确的关系，结果，人就变得不正常了。宗教改革也视所有人在上帝面前都犯了罪，帝王、后妃、农民无一例外，这与文艺复兴的人文主义相反。人文主义对人的问题，只究其然而不究其所以然，但圣经就不同了，当人面对自己时，圣经就可以帮助他解决当前的困境，人借圣经可以一清二楚地看到自己既伟大又卑污的模样。
 
 ——薛华《前车可鉴》
+
+</div>
+
+<div class="en" markdown="1">
+
+**From Francis Schaeffer, *How Should We Then Live?*** *(summarized in my own words)*
+
+Schaeffer argues that, more importantly, the Bible tells the truth about what man is. It gives meaning to every individual, and especially to those in significant relationships with one another. The Bible regards the individual as great, while man-centered humanism has proven unable to give human beings any meaning at all. The Bible also says that man is made in God's image, not a machine, and this shows his true dignity.
+
+The idea that man is made in the image of God does not only settle many great intellectual questions; it also had practical and far-reaching effects. During the Reformation, and even in our own time, every kind of human calling came to be seen as honorable: an honest merchant or a housewife has a dignity no less than a king's. Once the biblical truth of "the priesthood of all believers" was lifted up, this idea grew further, giving rise to the notion of the equality of all people, while churches in which lay members served as leaders and governed the church strengthened the latent force of democratic thinking.
+
+On the other hand, the Bible says that man rebelled against God and fell. Man fell in real space and time; unwilling to stand in a right relationship with the infinite reference point, the personal God, he became abnormal. The Reformation saw all people as sinners before God, kings, queens and peasants alike, in contrast to Renaissance humanism. Humanism can describe man's problems but cannot explain their cause. The Bible is different: when a man faces himself, the Bible can help him with his present dilemma, for through it he sees clearly both his greatness and his wretchedness.
+
+</div>
