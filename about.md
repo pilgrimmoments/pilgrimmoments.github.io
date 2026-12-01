@@ -3,9 +3,6 @@ layout: default
 title: 关于 · About
 permalink: /about/
 ---
-<header class="page-header">
-<h1><span class="zh">关于我们</span><span class="en">About Us</span></h1>
-</header>
 
 <div class="zh" markdown="1">
 

@@ -3,10 +3,6 @@ layout: default
 wide: true
 ---
 {% assign cat = site.data.categories[page.cat] %}
-<header class="section-head">
-  <h1><span class="zh">{{ cat.zh }}</span><span class="en">{{ cat.en }}</span></h1>
-  {{ content }}
-</header>
 {% assign list = site.posts | where: "category", page.cat %}
 {% if list.size > 0 %}
 <div class="cards">

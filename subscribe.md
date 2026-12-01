@@ -3,9 +3,6 @@ layout: default
 title: 订阅 · Subscribe
 permalink: /subscribe/
 ---
-<header class="page-header">
-<h1><span class="zh">订阅我们的近况</span><span class="en">Get Our Updates</span></h1>
-</header>
 
 <p class="zh">谢谢你愿意与我们同行、为我们代祷！你可以通过下面的方式收到我们的近况、代祷事项和灵修分享：</p>
 <p class="en">Thank you for walking with us in prayer! Here’s how to receive our news, prayer requests and devotional notes:</p>
