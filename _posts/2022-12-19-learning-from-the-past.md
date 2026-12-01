@@ -17,4 +17,4 @@ wp_id: 91
 
 换句话说，也许只有藉助古人，我们才有可能反观现代之固陋（provincialism），才能反思现代性。
 
-![](https://zhenguangxiaozhan.wordpress.com/wp-content/uploads/2022/12/img_8841.jpg?w=612)
+![](/assets/img/wp/2022-12-img_8841.jpg)

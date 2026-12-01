@@ -24,4 +24,4 @@ wp_id: 122
 因你公义的作为已经显出来了，  
 还要再显明直到永远，阿门。
 
-![](https://zhenguangxiaozhan.wordpress.com/wp-content/uploads/2023/03/img_9740.jpg?w=1024)
+![](/assets/img/wp/2023-03-img_9740.jpg)

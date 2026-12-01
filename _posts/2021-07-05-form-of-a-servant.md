@@ -15,4 +15,4 @@ wp_id: 78
 
 求神赐我忠心爱神、虚己服侍的心，不爱人的荣耀和夸赞，而单单爱慕我主再来时候的喜悦：“你这又良善又忠心的仆人，你在不多的事上有忠心，我要把许多事派你管理；可以进来享受你主人的快乐” (马太福音25:21）。
 
-![](https://zhenguangxiaozhan.wordpress.com/wp-content/uploads/2021/07/img_6031.jpg)
+![](/assets/img/wp/2021-07-img_6031.jpg)

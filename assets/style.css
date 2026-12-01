@@ -98,3 +98,6 @@ blockquote{margin:1.4em 0;padding:4px 0 4px 18px;border-left:3px solid var(--acc
   .page-header h1,.post-header h1{font-size:25px}
   .brand-text{font-size:19px}
 }
+
+/* images in posts */
+.post-body img{display:block;max-width:100%;height:auto;margin:1.2em auto;border-radius:10px}

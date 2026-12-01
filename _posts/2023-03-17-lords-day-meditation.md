@@ -16,4 +16,4 @@ wp_id: 111
 
 耶稣基督跟教会说了一个别人都不知道的小秘密，就是：我爱你，为你舍命。这就是圣经这本“情书”的主题，是教会之外的人所不知道，也无法真正理解的。
 
-![](https://zhenguangxiaozhan.wordpress.com/wp-content/uploads/2023/03/img_9738.jpg?w=903)
+![](/assets/img/wp/2023-03-img_9738.jpg)
