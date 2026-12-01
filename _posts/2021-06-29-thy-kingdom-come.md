@@ -2,7 +2,7 @@
 layout: post
 title: "愿你的国降临"
 title_en: "Thy Kingdom Come"
-category: devotions
+category: reading
 date: 2021-06-29 08:24:04-04:00
 wp_id: 76
 has_en: true
