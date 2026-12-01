@@ -5,7 +5,13 @@ title_en: "Q&A: Will Unbelievers Be Judged in Different Degrees?"
 category: devotions
 date: 2025-06-19 21:49:27-04:00
 wp_id: 123
+has_en: true
+summary: "神审判所有人的标准一样，但领受了更多恩典、听了福音却硬心拒绝的人，要受更重的审判。"
+summary_en: "God judges all by the same standard, but those who received more grace and hardened their hearts against the gospel face heavier judgment."
+tags: ["审判", "马太福音", "路加福音", "希伯来书", "出埃及记"]
 ---
+
+<div class="zh" markdown="1">
 
 但我告诉你们，当审判的日子，推罗、西顿所受的，比你们还容易受呢！  
 (马太福音 11:22 和合本)
@@ -25,3 +31,27 @@ wp_id: 123
 因此，我们听了福音，学了真道，这都是从神而来的极宝贵的恩典。但若我们仍旧犯罪不悔改信靠基督，我们所当受的就是更重的审判，比那些没有机会听福音的人更严重，因为我们是故意硬心浪费神的恩典，拒绝他儿子的救恩。
 
 所以要趁着还有今日，赶紧悔改，赶紧信靠基督，赶紧传福音。
+
+</div>
+
+<div class="en" markdown="1">
+
+> "But I say unto you, It shall be more tolerable for Tyre and Sidon at the day of judgment, than for you." (Matthew 11:22)
+
+First, let's understand why Jesus says this. In the context, the Lord Jesus is rebuking the people of Capernaum, Chorazin and Bethsaida, who saw His miracles with their own eyes yet did not repent. He says that even the pagan cities of Tyre and Sidon will receive a lighter punishment than they will on the day of judgment. In the previous chapter, when Jesus sends out the disciples to preach, He tells them: "And whosoever shall not receive you, nor hear your words, when ye depart out of that house or city, shake off the dust of your feet. Verily I say unto you, It shall be more tolerable for the land of Sodom and Gomorrha in the day of judgment, than for that city" (Matthew 10:14–15). The same principle is at work: those who received greater revelation (who had the opportunity to hear the gospel) bear a greater responsibility to repent and believe, and they will face a more severe judgment than those who never had the chance to hear it (like Tyre and Sidon, or Sodom and Gomorrah), because they received more grace (Luke 12:47–48: "unto whomsoever much is given, of him shall be much required").
+
+Jesus is not saying here that God judges people by different standards. Questions 4 and 10 of the catechism we have been memorizing (the Heidelberg Catechism) teach clearly that God requires all people to keep His perfect law and judges all people by that law. So the standard of judgment is the same for everyone, and God's punishment for sin is eternal separation from His love and grace. As Question 11 puts it, His justice requires that sin, committed against the most high majesty of God, be punished with the most extreme, that is, everlasting punishment of body and soul.
+
+Then why does Jesus say here that those who received more of God's grace, especially the grace of hearing the gospel, will receive a more severe judgment? Because the degree and pain of judgment differ, and this is related to how serious a person's sins are.
+
+Although every sin is deadly and makes us deserve God's eternal punishment, sins differ in degree. For example, deliberate sins have more serious consequences than unintentional sins or sins of ignorance (see the detailed laws and comparisons in Exodus 21), and the sins of those with greater spiritual responsibility are more serious than those of ordinary people (see the different sacrifices required in Leviticus 4). For a more systematic treatment, see Questions 150–152 of the Westminster Larger Catechism.
+
+Likewise, those who heard the gospel yet hardened their hearts against Jesus Christ commit a heavier sin in rejecting the Son of God than those who never heard the gospel and so did not know this Savior or trust Him for salvation, because the first group rejected Jesus deliberately. (See Hebrews 10:29: "Of how much sorer punishment, suppose ye, shall he be thought worthy, who hath trodden under foot the Son of God, and hath counted the blood of the covenant, wherewith he was sanctified, an unholy thing, and hath done despite unto the Spirit of grace?")
+
+Of course, the Bible does not tell us in detail exactly how the suffering in hell of those who receive heavier punishment differs from that of those who were ignorant or never heard the gospel. Perhaps we can think of it as infinity plus one versus infinity plus ten million: every sin makes us deserve God's infinite wrath and punishment, but those who received greater grace will suffer (or, we might say, owe God) a greater pain and punishment.
+
+So hearing the gospel and learning the true way are extremely precious graces from God. But if we keep on sinning without repenting and trusting Christ, what we deserve is a heavier judgment, more severe than for those who never had the chance to hear the gospel, because we have deliberately hardened our hearts, wasted God's grace and rejected the salvation of His Son.
+
+So, while it is still called today, let us hurry to repent, hurry to trust in Christ, and hurry to share the gospel.
+
+</div>
