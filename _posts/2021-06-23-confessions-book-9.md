@@ -5,7 +5,15 @@ title_en: "Notes on Augustine’s Confessions, Book 9"
 category: reading
 date: 2021-06-23 10:11:27-04:00
 wp_id: 67
+has_en: true
+summary: "读奥古斯丁纪念母亲莫尼卡，想起我自己的母亲，和神借着她给我的恩典。"
+summary_en: "Reading Augustine's tribute to his mother Monica, I remember my own mother and God's grace to me through her."
+tags: ["忏悔录", "奥古斯丁", "家庭", "苦难", "马太福音"]
+series: confessions
+series_order: 3
 ---
+
+<div class="zh" markdown="1">
 
 《忏悔录》卷九中，奥古斯丁纪念他伟大的母亲的离世，实在让我震撼。他的母亲不仅在生活中真实的活出了神谦卑忠心的婢女的形象，更是天天为儿子和她身边的人流泪祷告，神就真的恩待了她，甚至超过了她所求的，让她所爱的人们都蒙恩得救。如今她就坦然的面对死亡，因为她在地上已经再无所求，只等候得赎的日子来到。
 
@@ -26,3 +34,29 @@ wp_id: 67
 与此同时，我和一些朋友们在住所内另一处合适的地方讨论着当时应该处理的一些事情，他们都是因为不想撇下我一个人而特意留下的。我把真理当作一种热敷治疗来减轻我的痛苦，那是一种唯有你才了解的痛苦，而其他在场的人并不知晓。所以，在他们仔细听我说话时，他们认为我毫无悲伤之情。然而在你的耳中，那是他们谁也听不到的地方，我却正在指责我内心的这种悲伤之情是一种软弱，并且把我这悲伤的洪流阻拦在心里。就在那一瞬间，这洪流退却了稍许，但很快又带着新一轮的猛烈攻势再次袭来，虽然它并没有带来喷涌的泪流或表情的更改。不过，我知道我正在心中压抑着什么。对这些世俗的情感居然能对我有如此的控制，我深感羞愧，尽管按照世俗常理和所谓的凡人之常情，它们应该在此时来到我们这里。所以，我因为我的悲伤而感到了一种新的悲伤，便受着双重忧伤的折磨。
 
 遗体被抬到墓地，我在去与回的过程中始终没有掉一滴泪水。那时按照当地的习俗，遗体在真正下葬前被放置在墓边。我们为她献上了赎罪的祭品，同时向你长篇地祈祷。在那些祈祷中我没有哭泣。然而那一整天，我都因为内心深藏的伤痛而深感心情沉重。在内心的痛苦中，我以我自己的方式乞求你医好我的疼痛。但是你却不肯。我猜想，那是因为你有意要用这种考验使我牢牢记住。
+
+</div>
+
+<div class="en" markdown="1">
+
+In Book 9 of the *Confessions*, Augustine's account of his great mother's death truly moved me. His mother not only lived out the life of God's humble and faithful handmaid; every day she also prayed with tears for her son and those around her. And God truly was gracious to her, beyond what she asked: the people she loved received grace and were saved. So she could face death calmly, for she had nothing left to ask for on earth and only waited for the day of her redemption.
+
+Before Jesus Christ died on the cross, He entrusted His mother to John. Christ gave up His own opportunity to serve and care for His mother, yet through His death He gave grace to, and served, the mothers of all people.
+
+God has also been gracious to me through my mother. He truly showed kindness to me, an undeserving sinner, through my great mother. I remember how, when I had a fever, her kind hands patiently and gently wiped me with alcohol to bring my temperature down. Every weekend when I came home, she set aside her busy, heavy work to cook my favorite dishes herself. When I left home to study, she missed me every night, and her tears of longing were like a great river flowing from China all the way to the other side of the world and into my heart. God was truly kind to me: He let this son, who had wandered far from home for years, serve her in person every day at the end of her life, and tell her about the kingdom and glory she was about to enter, showing her the God she would soon see with her own eyes. What more could I ask?
+
+Just as Christ was taken away and lost the opportunity to serve His own mother, yet it was for the blessing of many mothers, has God also taken away my blessing of honoring my mother to prepare me to follow Christ and serve many fathers and mothers? Lord, I am willing, for You have set me an example, and Your faithful servants and handmaids have set me this example of faith. You remember our frame; You remember that we are dust. May Your salvation, deep as the ocean, be shown to those I care about, so that Your servant may be comforted and boldly leave everything to follow the narrow, blood-stained way of the cross, offering himself for Your children in the land of China. "Who is my mother? and who are my brethren?… whosoever shall do the will of my Father which is in heaven, the same is my brother, and sister, and mother." That is the church for which Christ died and rose again. That is the place where He calls me to die, so that His life may be revealed in many.
+
+**From the *Confessions*, Book 9** *(my English rendering of the Chinese edition I was reading)*
+
+I closed her eyes, and a boundless sorrow welled up in my heart and was about to overflow in tears. But at the strong command of my mind, my eyes held back the flow, and I stood there with dry eyes. This inner struggle was agony to me.
+
+At the same time, the childish part of me that was crying aloud was checked and quieted by the more manly voice of my heart.
+
+For we felt it was not fitting to mark her funeral with moaning, weeping and lamentation. That would not make it solemn, since people weep when they regard death as a misfortune or as complete extinction. But she did not die unhappily, nor did she wholly die. Of this we were sure, both because of her character and because of the faith we held.
+
+Meanwhile, in another suitable part of the house, I discussed with some friends what needed to be done at the time; they had stayed because they did not want to leave me alone. I used the truth as a warm compress to ease my pain, a pain You alone knew and the others present did not. So as they listened closely to me, they thought I felt no grief. Yet in Your ears, where none of them could hear, I was rebuking my sorrow as a weakness and holding back the flood of grief within me. For a moment the flood receded a little, but soon it came again with fresh force, though it brought no burst of tears or change of expression. Still, I knew what I was holding down in my heart. I was deeply ashamed that these human feelings could have such power over me, even though by the natural order and our common lot they must come to us. So I grieved over my grief, and was tormented by a double sorrow.
+
+When the body was carried to the grave, I did not shed a single tear going or returning. According to the local custom, the body was laid beside the grave before burial, and we offered prayers to You at length. In those prayers I did not weep. But all that day I was heavy-hearted with a hidden grief. In my pain I begged You, in my own way, to heal my sorrow. But You would not. I suppose it was because You meant this trial to fix itself firmly in my memory.
+
+</div>
