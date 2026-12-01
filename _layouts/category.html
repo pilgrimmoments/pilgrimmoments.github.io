@@ -1,14 +1,17 @@
 ---
 layout: default
+wide: true
 ---
 {% assign cat = site.data.categories[page.cat] %}
-<header class="page-header">
+<header class="section-head">
   <h1><span class="zh">{{ cat.zh }}</span><span class="en">{{ cat.en }}</span></h1>
   {{ content }}
 </header>
 {% assign list = site.posts | where: "category", page.cat %}
 {% if list.size > 0 %}
-  {% include post-list.html posts=list %}
+<div class="cards">
+  {% for post in list %}{% include post-card.html post=post %}{% endfor %}
+</div>
 {% else %}
   <p class="empty"><span class="zh">这里暂时还没有文章。</span><span class="en">Nothing here yet.</span></p>
 {% endif %}

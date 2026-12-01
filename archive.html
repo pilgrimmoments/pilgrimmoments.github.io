@@ -1,0 +1,12 @@
+---
+layout: default
+wide: true
+title: 全部文章 · All Posts
+permalink: /archive/
+---
+<header class="section-head">
+  <h1><span class="zh">全部文章</span><span class="en">All Posts</span></h1>
+</header>
+<div class="cards">
+  {% for post in site.posts %}{% include post-card.html post=post %}{% endfor %}
+</div>

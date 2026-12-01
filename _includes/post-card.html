@@ -1,0 +1,20 @@
+{% assign p = include.post %}
+{% assign cat = site.data.categories[p.category] %}
+{% assign img = nil %}
+{% if p.image %}{% assign img = p.image %}{% elsif p.content contains '<img src="' %}{% assign img = p.content | split: '<img src="' | slice: 1 | first | split: '"' | first %}{% endif %}
+<article class="card">
+  {% if img %}<a class="card-img" href="{{ p.url | relative_url }}"><img src="{{ img | relative_url }}" alt="" loading="lazy"></a>{% endif %}
+  <div class="card-body">
+    <h2 class="card-title"><a href="{{ p.url | relative_url }}"><span class="zh">{{ p.title }}</span><span class="en">{{ p.title_en | default: p.title }}</span></a></h2>
+    {% if p.summary %}
+      <p class="card-excerpt"><span class="zh">{{ p.summary }}</span><span class="en">{{ p.summary_en | default: p.summary }}</span></p>
+    {% else %}
+      <p class="card-excerpt">{{ p.content | strip_html | strip_newlines | truncate: 88 }}</p>
+    {% endif %}
+    <a class="card-more" href="{{ p.url | relative_url }}"><span class="zh">继续阅读 →</span><span class="en">Continue reading →</span></a>
+  </div>
+  <div class="card-meta">
+    <span class="zh">{{ p.date | date: "%Y年%-m月%-d日" }}</span><span class="en">{{ p.date | date: "%b %-d, %Y" }}</span>
+    {% if cat %}<a href="{{ '/' | append: p.category | append: '/' | relative_url }}"><span class="zh">{{ cat.zh }}</span><span class="en">{{ cat.en }}</span></a>{% endif %}
+  </div>
+</article>
