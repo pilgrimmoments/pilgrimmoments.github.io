@@ -7,6 +7,7 @@ has_en: true
 summary: 是先看见供应够了再全然奉献，还是先跟随呼召、再看神的心意和供应？
 summary_en: Do I wait to see enough provision before giving myself fully, or follow the call first and then see God’s will and provision?
 date: 2026-06-08 09:00:00 -0400
+tags: ["呼召", "供应", "信心", "诗篇", "雅歌", "路加福音"]
 ---
 <div class="zh" markdown="1">
 

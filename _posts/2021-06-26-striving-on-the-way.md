@@ -5,11 +5,19 @@ title_en: "Striving on the Heavenly Road"
 category: devotions
 date: 2021-06-26 08:14:30-04:00
 wp_id: 72
+has_en: true
+summary: "天国是努力进的；犹大书告诉我们往哪里努力、靠什么努力：在真道上造就自己、在圣灵里祷告、守在神的爱中、仰望基督的怜悯。"
+summary_en: "The kingdom is entered by striving; Jude shows how: build yourselves up in the faith, pray in the Spirit, keep yourselves in God's love, look for Christ's mercy."
+tags: ["犹大书", "路加福音", "罗马书", "马太福音", "祷告"]
 ---
+
+<div class="zh" markdown="1">
 
 ![](/assets/img/wp/2021-06-img_0016.jpg)
 
-律法和先知到约翰为止，从此　神国的福音传开了，人人努力要进去。 (路加福音16:16 和合本)**。耶稣劝勉我们天国是努力进的，努力的人就得着了。那我们如何努力呢？朝哪里努力呢？靠什么努力呢？犹大书给了我们答案：**
+律法和先知到约翰为止，从此　神国的福音传开了，人人努力要进去。 (路加福音16:16 和合本)
+
+耶稣劝勉我们天国是努力进的，努力的人就得着了。那我们如何努力呢？朝哪里努力呢？靠什么努力呢？犹大书给了我们答案：
 
 亲爱的弟兄啊，你们却要在至圣的真道上造就自己，在圣灵里祷告， 保守自己常在　神的爱中，仰望我们主耶稣基督的怜悯，直到永生。 (犹大书1:20-21 和合本)
 
@@ -22,3 +30,27 @@ wp_id: 72
 最后第三点安慰我们说基督徒这样的操练不是道德主义式的个人努力，更不是形式主义的自我提升，而我们是靠着基督的能力、拯救和恩典，来与圣洁的神相交。我们能进入这至圣所的道路是基督以他的宝血所铺成的，并且我们得洁净进入至圣所的权柄是基督照他的怜悯所赐的，并且我们来朝见神的力量是基督复活的新生命所给予的。所以我们当天天仰望基督的恩典，求他加给我们力量，让我们能把下垂的手，发酸的腿挺起来，一路快跑跟随他～
 
 弟兄姐妹们，我们还等什么呢？基督已经为我们死了又复活过来，又赐给我们他的灵住在我们心里。旅途的地图已经为我们预备好，军装和福音的鞋已经为我们穿戴整齐，让我们这周末继续我们这条天路的旅途，向着神的国度和标杆直跑呀！冲！
+
+</div>
+
+<div class="en" markdown="1">
+
+![](/assets/img/wp/2021-06-img_0016.jpg)
+
+> "The law and the prophets were until John: since that time the kingdom of God is preached, and every man presseth into it." (Luke 16:16)
+
+Jesus urges us that the kingdom of heaven is entered by striving, and those who strive lay hold of it. So how do we strive? Toward what? And by what power? The book of Jude gives us the answer:
+
+> "But ye, beloved, building up yourselves on your most holy faith, praying in the Holy Ghost, keep yourselves in the love of God, looking for the mercy of our Lord Jesus Christ unto eternal life." (Jude 20–21)
+
+Here Jude, the brother of Jesus, first tells us the direction of a Christian's striving: building ourselves up on our most holy faith. That means being fed by God's Word: reading the Bible, devotions, meditation, memorization, chewing over and digesting God's Word again and again, so that it becomes the source of our life and the rule for how we live. "Be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God," revealed to us in Scripture, so that our spiritual bodies grow, our arms grow strong, and we come to the stature of Christ.
+
+Next, Jude shows us how a Christian's life interacts with the triune God. We pray persistently with the prompting and help of the Holy Spirit. Perhaps we are not yet very familiar with how to pray. But when we want to practice praying to God according to His will, we can cry out to the Lord Jesus as the disciples once did: "Lord, teach us to pray" (Luke 11:1). Jesus will patiently teach us to pray, little by little, as He once taught His disciples. God promises us: "Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but the Spirit itself maketh intercession for us with groanings which cannot be uttered. And he that searcheth the hearts knoweth what is the mind of the Spirit, because he maketh intercession for the saints according to the will of God" (Romans 8:26–27). And even more comforting, Jesus tells us plainly: "your Father knoweth what things ye have need of, before ye ask him" (Matthew 6:8). So we can boldly follow Christ's Lord's Prayer, first praying for God's kingdom in heaven and on earth, and then for His work in our own lives.
+
+Second, keeping ourselves in the love of God the Father means guarding our hearts and walking the path of sanctification God shows us, rather than following the flesh and living in self-indulgence. On the one hand, God's love is displayed toward us forever in Jesus Christ. On the other hand, God also requires us to live sincere and godly lives; otherwise, out of His righteous love as our Father, He will discipline us.
+
+Third, Jude comforts us that this kind of Christian training is not moralistic self-effort, still less formalistic self-improvement. Rather, we have fellowship with the holy God by Christ's power, salvation and grace. The way by which we enter the Most Holy Place was paved by Christ with His precious blood; our right to be cleansed and enter the Most Holy Place is given by Christ according to His mercy; and the strength to come before God is given by Christ's resurrection life. So we should look to Christ's grace every day and ask Him to strengthen us, so that we can "lift up the hands which hang down, and the feeble knees," and run after Him all the way!
+
+Brothers and sisters, what are we waiting for? Christ has died for us and risen again, and has given us His Spirit to dwell in our hearts. The map for the journey has been prepared for us; the armour and the shoes of the gospel are on. Let's continue our pilgrim journey this weekend and run straight toward God's kingdom and the mark. Let's go!
+
+</div>

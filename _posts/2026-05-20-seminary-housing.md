@@ -7,6 +7,7 @@ has_en: true
 summary: 我们刚立定心志凭信心跟随，第二天一早就收到了神学院四居室宿舍的邮件。
 summary_en: The morning after we resolved to step out in faith, an email arrived offering us a four-bedroom seminary house.
 date: 2026-05-20 09:00:00 -0400
+tags: ["神学院", "呼召", "供应", "见证", "出埃及记"]
 ---
 <div class="zh" markdown="1">
 
