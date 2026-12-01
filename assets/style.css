@@ -101,3 +101,14 @@ blockquote{margin:1.4em 0;padding:4px 0 4px 18px;border-left:3px solid var(--acc
 
 /* images in posts */
 .post-body img{display:block;max-width:100%;height:auto;margin:1.2em auto;border-radius:10px}
+
+/* subscribe form */
+.sub-form{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 6px}
+.sub-form input{flex:1 1 200px;font:inherit;font-size:16px;padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink)}
+.sub-form input:focus{outline:none;border-color:var(--accent)}
+.sub-form button{font:inherit;font-size:16px;padding:10px 24px;border:0;border-radius:999px;background:var(--accent);color:#fff;cursor:pointer}
+.sub-form button:hover{opacity:.9}
+.sub-note{color:var(--muted);font-size:14px;margin:4px 0 0}
+.home-sub{margin-top:52px;padding:22px 22px 18px;background:var(--paper);border:1px solid var(--line);border-radius:14px}
+.home-sub h2{font-family:var(--serif);font-size:21px;margin:0 0 4px}
+.home-sub p.lead{margin:0;color:var(--muted)}

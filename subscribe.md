@@ -12,8 +12,9 @@ permalink: /subscribe/
 
 <div class="box">
 <h3><span class="zh">📧 邮件订阅</span><span class="en">📧 Email</span></h3>
-<p class="zh">邮件订阅即将开通。每次有新的代祷信，会直接发到你的邮箱（大约每月一封）。</p>
-<p class="en">Email sign-up is coming soon. Each new prayer letter will go straight to your inbox (about once a month).</p>
+<p class="zh">每次有新的代祷信，会直接发到你的邮箱（大约每月一封）。</p>
+<p class="en">Each new prayer letter goes straight to your inbox (about once a month).</p>
+{% include subscribe-form.html %}
 </div>
 
 <div class="box">
