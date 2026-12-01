@@ -5,7 +5,7 @@ url: https://truelightmoments.github.io
 baseurl: ""
 timezone: America/Detroit
 lang: zh-CN
-author: Jer Qu
+author: Joseph Qu
 
 # 季节问候（首页顶部横幅）。不需要时改成 false
 season_greeting: true

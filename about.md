@@ -11,7 +11,7 @@ permalink: /about/
 
 平安！欢迎来到真光小栈。
 
-我是浩正（Jer），山东蓬莱人。2014 年来美国普渡大学读书，2015 年在普渡附近的华人教会信主，之后在纽约从事材料科学研究多年。
+我是浩正（Joseph），山东蓬莱人。2014 年来美国普渡大学读书，之后在纽约从事材料科学研究多年。
 
 2026 年，蒙神呼召，我和妻子决定在年底离开工作，搬到密歇根州大溪城（Grand Rapids）。我将在清教徒改革宗神学院（PRTS）转为全时间攻读道学硕士（MDiv），预备将来牧养教会。
 
@@ -27,7 +27,7 @@ permalink: /about/
 
 Welcome to True Light Moments (真光小栈).
 
-I’m Jer (Haozheng Qu), originally from Penglai, Shandong, China. I came to the U.S. in 2014 to study at Purdue University, and came to faith in Christ in 2015 through a Chinese church near campus. I then spent several years as a materials scientist in New York.
+I’m Joseph (Haozheng Qu), originally from Penglai, Shandong, China. I came to the U.S. in 2014 to study at Purdue University, and then spent several years as a materials scientist in New York.
 
 In 2026, in answer to God’s call, my wife and I moved to Grand Rapids, Michigan. At the end of this year I’m leaving my job to study full-time for the Master of Divinity at Puritan Reformed Theological Seminary, preparing for pastoral ministry.
 
