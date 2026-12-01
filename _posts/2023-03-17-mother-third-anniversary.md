@@ -5,7 +5,15 @@ title_en: "Remembering My Mother: Three Years in Heaven"
 category: updates
 date: 2023-03-17 23:49:10-04:00
 wp_id: 122
+has_en: true
+summary: "母亲回天家三年了。愿这出死入生的爱扶持我余生不为自己活，乃为主而活。"
+summary_en: "Three years since my mother went home. May Christ's love that brings life out of death keep me living for Him, not for myself."
+tags: ["见证", "家庭", "苦难", "约伯记", "诗篇", "启示录"]
+series: mother
+series_order: 2
 ---
+
+<div class="zh" markdown="1">
 
 我赤身出于母胎，也必赤身归回；赏赐的是耶和华收取的也是耶和华，耶和华的名是应当称颂的。
 
@@ -25,3 +33,23 @@ wp_id: 122
 还要再显明直到永远，阿门。
 
 ![](/assets/img/wp/2023-03-img_9740.jpg)
+
+</div>
+
+<div class="en" markdown="1">
+
+> "Naked came I out of my mother's womb, and naked shall I return thither: the LORD gave, and the LORD hath taken away; blessed be the name of the LORD." (Job 1:21)
+
+Three years have flown by; my mother has been home with the Lord for three years. The great and wonderful things God did in 2019 are still vivid before my eyes. How thankful I am that the Lord gave me a good family and the best parents, who raised me with their hardworking hands, and then led me to America where I could come to know Him. What great grace the Lord gave me, to taste a mother's abundant love in this life! How thankful I am that the LORD, gracious and merciful, chose my mother before the ages, so that she too could taste the love of Christ and the glory of heaven. Lord, You became flesh for me, died and rose again. May this love that brings life out of death uphold me for the rest of my life, so that I live not for myself but for You. May everyone experience the grace and love of Your death and resurrection!
+
+> "Hear, O LORD, when I cry with my voice: have mercy also upon me, and answer me. When thou saidst, Seek ye my face; my heart said unto thee, Thy face, LORD, will I seek." (Psalm 27:7–8)
+
+Lord, while I am still on earth, may I sing the song of Moses and the song of the Lamb:
+
+> "Great and marvellous are thy works, Lord God Almighty; just and true are thy ways, thou King of saints. Who shall not fear thee, O Lord, and glorify thy name? for thou only art holy: for all nations shall come and worship before thee; for thy judgments are made manifest." (Revelation 15:3–4)
+
+And may they be made manifest forever. Amen.
+
+![](/assets/img/wp/2023-03-img_9740.jpg)
+
+</div>
