@@ -10,12 +10,12 @@ var h=document.documentElement;h.classList.add('show-'+l);h.lang=(l==='en'?'en':
 </script>
 {% seo %}
 <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
-<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=3">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=4">
 {% feed_meta %}
 </head>
 <body>
 {% assign path = page.url %}
-<header class="masthead{% if path == '/' %} masthead-home{% endif %}" style="background-image:url('{{ '/assets/img/header.jpg' | relative_url }}')">
+<header class="masthead masthead-home" style="background-image:url('{{ '/assets/img/header.jpg' | relative_url }}')">
   <div class="masthead-shade"></div>
   <button class="lang-toggle" type="button" onclick="toggleLang()" aria-label="切换语言 Switch language">
     <span class="zh">English</span><span class="en">中文</span>
@@ -23,9 +23,7 @@ var h=document.documentElement;h.classList.add('show-'+l);h.lang=(l==='en'?'en':
   <a class="masthead-inner" href="{{ '/' | relative_url }}">
     <span class="site-name"><span class="zh">真光小栈</span><span class="en">True Light Moments</span></span>
     <span class="site-name-alt"><span class="zh">True Light Moments</span><span class="en">真光小栈</span></span>
-    {% if path == '/' %}
     <span class="site-desc"><span class="zh">天路客的旅程充满喜乐与坎坷，小栈里是他们偶尔停下来的旅行笔记。</span><span class="en">The pilgrim road is full of joys and hardships. These are the travel notes we jot down when we pause along the way.</span></span>
-    {% endif %}
   </a>
 </header>
 
