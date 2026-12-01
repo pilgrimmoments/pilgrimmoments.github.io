@@ -18,8 +18,8 @@ permalink: /subscribe/
 
 <div class="box">
 <h3><span class="zh">✈️ Telegram 频道</span><span class="en">✈️ Telegram Channel</span></h3>
-<p class="zh">即将开通。网站每有更新，频道会自动推送，适合手机上随时看。</p>
-<p class="en">Coming soon. Every new post will be pushed to the channel automatically, easy to follow on your phone.</p>
+<p class="zh">网站每有更新，频道会自动推送，适合手机上随时看。<a href="https://t.me/truelightmoments">t.me/truelightmoments →</a></p>
+<p class="en">Every new post is pushed to the channel automatically, easy to follow on your phone. <a href="https://t.me/truelightmoments">t.me/truelightmoments →</a></p>
 </div>
 
 <div class="box">
