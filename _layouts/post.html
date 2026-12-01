@@ -1,0 +1,35 @@
+---
+layout: default
+---
+{% assign cat = site.data.categories[page.category] %}
+<article class="post">
+  <header class="post-header">
+    {% if cat %}<a class="kicker" href="{{ '/' | append: page.category | append: '/' | relative_url }}"><span class="zh">{{ cat.zh }}</span><span class="en">{{ cat.en }}</span></a>{% endif %}
+    <h1>
+      <span class="zh">{{ page.title }}</span>
+      <span class="en">{{ page.title_en | default: page.title }}</span>
+    </h1>
+    <p class="meta">
+      <span class="zh">{{ page.date | date: "%Y年%-m月%-d日" }}</span>
+      <span class="en">{{ page.date | date: "%B %-d, %Y" }}</span>
+    </p>
+  </header>
+
+  {% unless page.has_en %}
+  <p class="en notice">This post is currently available in Chinese only. You can use your browser’s translate feature to read it in English.</p>
+  {% endunless %}
+
+  <div class="post-body">
+  {{ content }}
+  </div>
+
+  <aside class="cta">
+    <p class="zh">愿意与我们同行、为我们代祷吗？<a href="{{ '/subscribe/' | relative_url }}">订阅我们的近况 →</a></p>
+    <p class="en">Would you walk with us in prayer? <a href="{{ '/subscribe/' | relative_url }}">Get our updates →</a></p>
+  </aside>
+
+  <nav class="post-nav">
+    {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">← <span class="zh">{{ page.previous.title }}</span><span class="en">{{ page.previous.title_en | default: page.previous.title }}</span></a>{% else %}<span></span>{% endif %}
+    {% if page.next %}<a href="{{ page.next.url | relative_url }}"><span class="zh">{{ page.next.title }}</span><span class="en">{{ page.next.title_en | default: page.next.title }}</span> →</a>{% endif %}
+  </nav>
+</article>

@@ -1,0 +1,14 @@
+<ul class="post-list">
+{% for post in include.posts %}
+  {% assign cat = site.data.categories[post.category] %}
+  <li>
+    <a href="{{ post.url | relative_url }}">
+      <span class="pl-meta">
+        <span class="zh">{{ post.date | date: "%Y年%-m月%-d日" }}</span><span class="en">{{ post.date | date: "%b %-d, %Y" }}</span>{% if cat %} · <span class="zh">{{ cat.zh }}</span><span class="en">{{ cat.en }}</span>{% endif %}
+      </span>
+      <span class="pl-title"><span class="zh">{{ post.title }}</span><span class="en">{{ post.title_en | default: post.title }}</span></span>
+      {% if post.summary %}<span class="pl-sum"><span class="zh">{{ post.summary }}</span><span class="en">{{ post.summary_en | default: post.summary }}</span></span>{% endif %}
+    </a>
+  </li>
+{% endfor %}
+</ul>

@@ -1,0 +1,31 @@
+title: 真光小栈
+title_en: True Light Moments
+description: 天路客的旅行笔记：近况、代祷与灵修 · A pilgrim's notes on the way: updates, prayer and devotions
+url: https://truelightmoments.github.io
+baseurl: ""
+timezone: America/Detroit
+lang: zh-CN
+author: Jer Qu
+
+# 季节问候（首页顶部横幅）。不需要时改成 false
+season_greeting: true
+
+permalink: /:year/:month/:day/:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  parse_block_html: true
+  hard_wrap: false
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+feed:
+  path: feed.xml
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

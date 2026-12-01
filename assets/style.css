@@ -1,0 +1,100 @@
+/* 真光小栈 · True Light Moments */
+:root{
+  --bg:#fbf8f2;
+  --paper:#ffffff;
+  --ink:#2b2622;
+  --muted:#7a7066;
+  --line:#e8e0d4;
+  --accent:#a8741a;
+  --accent-soft:#f4ead8;
+  --serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.85}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:720px;margin:0 auto;padding:0 22px}
+
+/* language switching */
+html.show-en .zh{display:none !important}
+html.show-zh .en{display:none !important}
+
+/* header */
+.site-header{background:var(--paper);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:6px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand-mark{color:var(--accent);font-size:22px;line-height:1}
+.brand-text{font-family:var(--serif);font-size:22px;font-weight:600;letter-spacing:.04em}
+.lang-toggle{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:4px 14px;cursor:pointer}
+.lang-toggle:hover{border-color:var(--accent);color:var(--accent)}
+.nav{display:flex;flex-wrap:wrap;gap:4px 18px;padding-top:4px;padding-bottom:12px;font-size:15px}
+.nav a{color:var(--muted)}
+.nav a.active,.nav a:hover{color:var(--ink);text-decoration:none}
+.nav a.active{border-bottom:2px solid var(--accent)}
+.nav .nav-cta{color:var(--accent);font-weight:600}
+
+main{padding-top:34px;padding-bottom:56px;min-height:60vh}
+
+/* home */
+.greeting{background:var(--accent-soft);border-radius:12px;padding:14px 18px;margin-bottom:26px;font-size:15.5px;text-align:center}
+.hero{text-align:center;padding:18px 0 10px}
+.hero h1{font-family:var(--serif);font-size:38px;line-height:1.3;margin:0 0 4px;letter-spacing:.06em}
+.hero .sub{color:var(--muted);margin:0 0 22px;font-size:16px}
+.hero .verse-big{font-family:var(--serif);font-size:18px;color:var(--ink);margin:0 auto 22px;max-width:520px}
+.hero .verse-big cite{display:block;font-style:normal;color:var(--muted);font-size:14px;margin-top:4px}
+.hero .intro{max-width:560px;margin:0 auto 26px;text-align:left}
+.buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 22px;border-radius:999px;border:1px solid var(--accent);font-size:15.5px}
+.btn.primary{background:var(--accent);color:#fff}
+.btn:hover{text-decoration:none;opacity:.9}
+.section-title{font-family:var(--serif);font-size:22px;margin:52px 0 6px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.cat-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:18px}
+.cat-cards a{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px;color:var(--ink)}
+.cat-cards a:hover{border-color:var(--accent);text-decoration:none}
+.cat-cards strong{display:block;font-family:var(--serif);font-size:18px}
+.cat-cards span.d{color:var(--muted);font-size:14.5px}
+
+/* post list */
+.post-list{list-style:none;margin:0;padding:0}
+.post-list li{border-bottom:1px solid var(--line)}
+.post-list a{display:block;padding:18px 0;color:var(--ink)}
+.post-list a:hover{text-decoration:none}
+.post-list a:hover .pl-title{color:var(--accent)}
+.pl-meta{display:block;color:var(--muted);font-size:13.5px}
+.pl-title{display:block;font-family:var(--serif);font-size:20px;line-height:1.5;margin-top:2px}
+.pl-sum{display:block;color:var(--muted);font-size:15px;margin-top:4px}
+.more{margin-top:16px}
+
+/* pages & posts */
+.page-header h1,.post-header h1{font-family:var(--serif);font-size:30px;line-height:1.4;margin:6px 0 8px}
+.page-header{margin-bottom:10px}
+.kicker{font-size:14px;letter-spacing:.05em}
+.meta{color:var(--muted);font-size:14.5px;margin:0 0 26px}
+.post-body h2{font-family:var(--serif);font-size:23px;margin:2em 0 .6em}
+.post-body h3{font-family:var(--serif);font-size:19px;margin:1.6em 0 .5em}
+.post-body p{margin:0 0 1.15em}
+blockquote{margin:1.4em 0;padding:4px 0 4px 18px;border-left:3px solid var(--accent);color:#4a423b;font-family:var(--serif)}
+.notice{background:var(--accent-soft);border-radius:10px;padding:10px 14px;font-size:14.5px}
+.cta{margin:44px 0 18px;padding:18px 20px;background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.cta p{margin:0}
+.post-nav{display:flex;justify-content:space-between;gap:18px;font-size:15px;margin-top:22px}
+.post-nav a{max-width:48%}
+.empty{color:var(--muted)}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin:18px 0}
+.box h3{margin-top:0;font-family:var(--serif)}
+.photo{width:100%;border-radius:12px;margin:8px 0 18px}
+
+/* footer */
+.site-footer{border-top:1px solid var(--line);background:var(--paper);padding:26px 0 34px;text-align:center}
+.site-footer .verse{font-family:var(--serif);margin:0 0 8px}
+.site-footer .small{color:var(--muted);font-size:14px;margin:0}
+
+@media (max-width:560px){
+  body{font-size:16.5px}
+  .hero h1{font-size:31px}
+  .page-header h1,.post-header h1{font-size:25px}
+  .brand-text{font-size:19px}
+}

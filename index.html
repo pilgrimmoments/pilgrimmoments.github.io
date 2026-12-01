@@ -1,0 +1,37 @@
+---
+layout: default
+---
+{% if site.season_greeting %}
+<div class="greeting">
+  <span class="zh">🎄 圣诞平安！谢谢你扫码来看望我们。愿那照亮世人的真光，也照亮你和你的家。</span>
+  <span class="en">🎄 Merry Christmas! Thank you for stopping by. May the true Light that came into the world shine on you and your home.</span>
+</div>
+{% endif %}
+
+<section class="hero">
+  <h1><span class="zh">真光小栈</span><span class="en">True Light Moments</span></h1>
+  <p class="sub"><span class="zh">天路客的旅行笔记</span><span class="en">A pilgrim's notes along the way</span></p>
+  <p class="verse-big">
+    <span class="zh">那光是真光，照亮一切生在世上的人。<cite>约翰福音 1:9</cite></span>
+    <span class="en">That was the true Light, which lighteth every man that cometh into the world.<cite>John 1:9</cite></span>
+  </p>
+  <div class="intro">
+    <p class="zh">平安！我们是浩正（Jer）一家。2026 年，蒙神呼召，我们搬到密歇根州大溪城，我将全时间在神学院攻读道学硕士，预备将来服事教会。这里记录我们一路上的近况、代祷事项和灵修心得。谢谢你与我们同行！</p>
+    <p class="en">Hi, we’re Jer and family. In 2026, following God’s call, our family moved to Grand Rapids, Michigan, where I’m studying full-time for the Master of Divinity to prepare for pastoral ministry. Here we share our news, prayer requests and devotional notes along the way. Thank you for walking with us!</p>
+  </div>
+  <div class="buttons">
+    <a class="btn primary" href="{{ '/subscribe/' | relative_url }}"><span class="zh">订阅近况与代祷</span><span class="en">Get updates &amp; prayer requests</span></a>
+    <a class="btn" href="{{ '/about/' | relative_url }}"><span class="zh">认识我们</span><span class="en">About us</span></a>
+  </div>
+</section>
+
+<h2 class="section-title"><span class="zh">最新文章</span><span class="en">Latest</span></h2>
+{% assign latest = site.posts | slice: 0, 8 %}
+{% include post-list.html posts=latest %}
+
+<h2 class="section-title"><span class="zh">栏目</span><span class="en">Sections</span></h2>
+<div class="cat-cards">
+  <a href="{{ '/updates/' | relative_url }}"><strong><span class="zh">近况与代祷</span><span class="en">Updates &amp; Prayer</span></strong><span class="d"><span class="zh">家庭近况、代祷事项与感恩</span><span class="en">Family news, prayer requests, thanksgiving</span></span></a>
+  <a href="{{ '/devotions/' | relative_url }}"><strong><span class="zh">灵修默想</span><span class="en">Devotions</span></strong><span class="d"><span class="zh">读经默想与生活中的恩典</span><span class="en">Meditations on Scripture and grace in daily life</span></span></a>
+  <a href="{{ '/reading/' | relative_url }}"><strong><span class="zh">读书札记</span><span class="en">Reading Notes</span></strong><span class="d"><span class="zh">清教徒与改革宗经典阅读笔记</span><span class="en">Notes from Puritan and Reformed classics</span></span></a>
+</div>

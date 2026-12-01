@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function(){var l;try{l=localStorage.getItem('lang')}catch(e){}
+if(l!=='zh'&&l!=='en'){l=(navigator.language||'').toLowerCase().indexOf('zh')===0?'zh':'en'}
+var h=document.documentElement;h.classList.add('show-'+l);h.lang=(l==='en'?'en':'zh-CN');})();
+</script>
+{% seo %}
+<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+{% feed_meta %}
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span class="brand-text"><span class="zh">真光小栈</span><span class="en">True Light Moments</span></span>
+    </a>
+    <button class="lang-toggle" type="button" onclick="toggleLang()" aria-label="切换语言 Switch language">
+      <span class="zh">English</span><span class="en">中文</span>
+    </button>
+  </div>
+  <nav class="wrap nav">
+    {% assign path = page.url %}
+    <a href="{{ '/' | relative_url }}" {% if path == '/' %}class="active"{% endif %}><span class="zh">首页</span><span class="en">Home</span></a>
+    {% for c in site.data.categories %}
+    <a href="{{ '/' | append: c[0] | append: '/' | relative_url }}" {% if path contains c[0] or page.category == c[0] %}class="active"{% endif %}><span class="zh">{{ c[1].zh }}</span><span class="en">{{ c[1].en }}</span></a>
+    {% endfor %}
+    <a href="{{ '/about/' | relative_url }}" {% if path == '/about/' %}class="active"{% endif %}><span class="zh">关于</span><span class="en">About</span></a>
+    <a href="{{ '/subscribe/' | relative_url }}" class="nav-cta{% if path == '/subscribe/' %} active{% endif %}"><span class="zh">订阅</span><span class="en">Subscribe</span></a>
+  </nav>
+</header>
+
+<main class="wrap">
+{{ content }}
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="verse">
+      <span class="zh">“那光是真光，照亮一切生在世上的人。”——约翰福音 1:9</span>
+      <span class="en">“That was the true Light, which lighteth every man that cometh into the world.” — John 1:9</span>
+    </p>
+    <p class="small">
+      <a href="{{ '/subscribe/' | relative_url }}"><span class="zh">订阅更新</span><span class="en">Get updates</span></a> ·
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a> ·
+      © {{ 'now' | date: '%Y' }} <span class="zh">真光小栈</span><span class="en">True Light Moments</span>
+    </p>
+  </div>
+</footer>
+<script>
+function toggleLang(){var h=document.documentElement,en=h.classList.contains('show-en'),next=en?'zh':'en';
+h.classList.remove('show-zh','show-en');h.classList.add('show-'+next);h.lang=(next==='en'?'en':'zh-CN');
+try{localStorage.setItem('lang',next)}catch(e){}}
+</script>
+</body>
+</html>
