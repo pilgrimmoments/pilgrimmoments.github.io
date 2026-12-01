@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "【不要惧怕】"
+title: "不要惧怕"
 title_en: "Fear Not"
 category: devotions
 date: 2021-07-23 08:52:17-04:00

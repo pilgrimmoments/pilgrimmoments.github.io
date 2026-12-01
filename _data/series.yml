@@ -1,0 +1,16 @@
+# 系列：key 对应文章 front matter 里的 series；文章用 series_order 排序
+knowing-god:
+  zh: 巴刻《认识神》读书札记
+  en: "Notes on J. I. Packer’s Knowing God"
+lectures:
+  zh: 司布真《给我学生的讲座》
+  en: "Spurgeon’s Lectures to My Students"
+holiness:
+  zh: 莱尔《圣洁》
+  en: "J. C. Ryle’s Holiness"
+confessions:
+  zh: 奥古斯丁《忏悔录》
+  en: "Augustine’s Confessions"
+mother:
+  zh: 母亲的见证与纪念
+  en: "Remembering My Mother"

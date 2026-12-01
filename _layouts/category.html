@@ -2,12 +2,19 @@
 layout: default
 wide: true
 ---
-{% assign cat = site.data.categories[page.cat] %}
 {% assign list = site.posts | where: "category", page.cat %}
-{% if list.size > 0 %}
-<div class="cards">
-  {% for post in list %}{% include post-card.html post=post %}{% endfor %}
-</div>
-{% else %}
-  <p class="empty"><span class="zh">这里暂时还没有文章。</span><span class="en">Nothing here yet.</span></p>
+{% assign shown = "|" %}
+{% for s in site.data.series %}
+  {% assign sp = list | where: "series", s[0] | sort: "series_order" %}
+  {% if sp.size > 0 %}
+  <h2 class="group-title"><span class="zh">{{ s[1].zh }}</span><span class="en">{{ s[1].en }}</span> <small>{{ sp.size }}</small></h2>
+  <div class="cards">{% for post in sp %}{% include post-card.html post=post %}{% assign shown = shown | append: post.url | append: "|" %}{% endfor %}</div>
+  {% endif %}
+{% endfor %}
+{% assign rest = "" | split: "" %}
+{% for post in list %}{% assign key = "|" | append: post.url | append: "|" %}{% unless shown contains key %}{% assign rest = rest | push: post %}{% endunless %}{% endfor %}
+{% if rest.size > 0 %}
+  {% if shown != "|" %}<h2 class="group-title"><span class="zh">其他文章</span><span class="en">Other posts</span></h2>{% endif %}
+  <div class="cards">{% for post in rest %}{% include post-card.html post=post %}{% endfor %}</div>
 {% endif %}
+{% if list.size == 0 %}<p class="empty"><span class="zh">这里暂时还没有文章。</span><span class="en">Nothing here yet.</span></p>{% endif %}

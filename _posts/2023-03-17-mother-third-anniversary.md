@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "【纪母亲归天家三周年】"
+title: "纪母亲归天家三周年"
 title_en: "Remembering My Mother: Three Years in Heaven"
 category: updates
 date: 2023-03-17 23:49:10-04:00

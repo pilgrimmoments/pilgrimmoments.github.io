@@ -143,3 +143,26 @@ blockquote{margin:1.6em 0;padding:6px 0 6px 22px;border-left:3px solid var(--acc
   .page-header h1,.post-header h1{font-size:26px}
   .topnav a{padding:12px 9px;font-size:12.5px;letter-spacing:.06em}
 }
+
+/* tags, series, related */
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 0}
+.tag{display:inline-block;font-size:13.5px;padding:3px 12px;border-radius:999px;background:#eef9f6;color:var(--accent-dark)}
+.tag:hover{background:var(--accent);color:#fff}
+.tag small{color:var(--muted);margin-left:2px}
+.tags-cloud{margin:0 0 26px}
+.tag-section{padding-top:16px;border-top:1px solid var(--line);margin-top:16px}
+.tag-section h2{font-family:var(--serif);color:var(--heading);font-size:20px;margin:0 0 6px}
+.tag-list{margin:0;padding-left:1.2em}
+.tag-list .muted{color:var(--muted);font-size:13px;margin-left:6px}
+.series-box{background:#f7f7f7;border-left:3px solid var(--accent);padding:12px 18px 10px;margin:0 0 26px;font-size:15px}
+.series-box .series-name{margin:0 0 4px;font-weight:700;color:var(--heading)}
+.series-box ol{margin:0;padding-left:1.4em}
+.related{margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
+.related h2{font-family:var(--serif);color:var(--heading);font-size:21px;margin:0 0 14px}
+.related .cards{margin:0 -8px}
+.related .card-title{font-size:17px}
+.related .card-excerpt{-webkit-line-clamp:2;font-size:14.5px}
+.group-title{font-family:var(--serif);color:var(--heading);font-size:21px;margin:10px 8px 14px;padding-left:12px;border-left:4px solid var(--accent)}
+.group-title small{color:var(--muted);font-size:14px;font-weight:400}
+.group-title + .cards{margin-bottom:18px}
+@media (max-width:700px){.related .cards{grid-template-columns:1fr}}

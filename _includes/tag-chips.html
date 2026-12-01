@@ -1,0 +1,3 @@
+{% if include.tags and include.tags.size > 0 %}
+<p class="tags">{% for t in include.tags %}<a class="tag" href="{{ '/tags/' | relative_url }}#{{ t }}">#<span class="zh">{{ t }}</span><span class="en">{{ site.data.tags[t] | default: t }}</span></a>{% endfor %}</p>
+{% endif %}

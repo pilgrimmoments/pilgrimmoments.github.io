@@ -15,6 +15,13 @@ layout: default
     </p>
   </header>
 
+  {% if page.series %}{% assign ser = site.data.series[page.series] %}{% assign sposts = site.posts | where: "series", page.series | sort: "series_order" %}
+  <aside class="series-box">
+    <p class="series-name"><span class="zh">系列：{{ ser.zh }}</span><span class="en">Series: {{ ser.en }}</span></p>
+    <ol>{% for sp in sposts %}<li>{% if sp.url == page.url %}<strong><span class="zh">{{ sp.title }}</span><span class="en">{{ sp.title_en | default: sp.title }}</span></strong>{% else %}<a href="{{ sp.url | relative_url }}"><span class="zh">{{ sp.title }}</span><span class="en">{{ sp.title_en | default: sp.title }}</span></a>{% endif %}</li>{% endfor %}</ol>
+  </aside>
+  {% endif %}
+
   {% unless page.has_en %}
   <p class="en notice">This post is currently available in Chinese only. You can use your browser’s translate feature to read it in English.</p>
   {% endunless %}
@@ -22,6 +29,20 @@ layout: default
   <div class="post-body">
   {{ content }}
   </div>
+
+  {% include tag-chips.html tags=page.tags %}
+
+  {% assign seen = "|" | append: page.url | append: "|" %}
+  {% assign related = "" | split: "" %}
+  {% if page.series %}{% for sp in sposts %}{% assign key = "|" | append: sp.url | append: "|" %}{% unless seen contains key %}{% assign related = related | push: sp %}{% assign seen = seen | append: key %}{% endunless %}{% endfor %}{% endif %}
+  {% for t in page.tags %}{% for tp in site.tags[t] %}{% assign key = "|" | append: tp.url | append: "|" %}{% unless seen contains key %}{% assign related = related | push: tp %}{% assign seen = seen | append: key %}{% endunless %}{% endfor %}{% endfor %}
+  {% if related.size < 3 %}{% assign same = site.posts | where: "category", page.category %}{% for cp in same %}{% assign key = "|" | append: cp.url | append: "|" %}{% unless seen contains key %}{% assign related = related | push: cp %}{% assign seen = seen | append: key %}{% endunless %}{% if related.size >= 3 %}{% break %}{% endif %}{% endfor %}{% endif %}
+  {% if related.size > 0 %}
+  <section class="related">
+    <h2><span class="zh">相关文章</span><span class="en">Related</span></h2>
+    <div class="cards cards-3">{% for rp in related limit: 3 %}{% include post-card.html post=rp %}{% endfor %}</div>
+  </section>
+  {% endif %}
 
   <aside class="cta">
     <p class="zh">愿意与我们同行、为我们代祷吗？<a href="{{ '/subscribe/' | relative_url }}">订阅我们的近况 →</a></p>
