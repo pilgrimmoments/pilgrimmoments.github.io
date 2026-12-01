@@ -44,7 +44,7 @@ html.show-zh .en{display:none !important}
 .topnav .nav-cta{color:var(--accent)}
 
 /* ---------- main ---------- */
-.main{max-width:960px;margin:36px auto 60px;padding:48px 64px 44px;background:var(--paper);border-radius:3px;box-shadow:0 1px 4px rgba(0,0,0,.1)}
+.main{max-width:1112px;margin:36px auto 60px;padding:48px 64px 44px;background:var(--paper);border-radius:3px;box-shadow:0 1px 4px rgba(0,0,0,.1)}
 .main.main-wide{max-width:1160px;padding:0 16px;background:none;box-shadow:none}
 
 /* greeting + welcome */
