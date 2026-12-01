@@ -5,7 +5,15 @@ title_en: "My Mother’s Testimony"
 category: updates
 date: 2023-03-17 23:22:40-04:00
 wp_id: 96
+has_en: true
+summary: "2016 年感恩节，母亲来美国参加我的洗礼，第二天她也受洗归主。2019 年初她离世，神在这一切中向我显明他是谁、他的国是什么。"
+summary_en: "My mother came to faith and was baptized the day after my baptism in 2016. When she died in 2019, God showed me who He is and what His kingdom means."
+tags: ["见证", "家庭", "苦难", "约伯记", "诗篇", "启示录"]
+series: mother
+series_order: 1
 ---
+
+<div class="zh" markdown="1">
 
 兄弟姐妹们，主日平安。
 
@@ -23,6 +31,10 @@ wp_id: 96
 
 再过几个黎明和黄昏，再分享几次福音和圣经，再在世上经历几次试探、苦难和痛苦，我们就要面对面地见到我们的主，我们的上帝。他将擦去我们一切的眼泪，并要与我们同住，不再有死亡，也不再有悲哀，哭号，疼痛，以前的事都已过去（启21:4）。在此之前，兄弟姐妹们，让我们穿上我们全备的军装，站稳了，来打我们在这世上那美好的仗吧。让我们这些软弱、可怜的罪人，与主的教会一起等候那即将要来的国度，并且日夜地呼喊：阿门。主耶稣啊，我愿你来！
 
+</div>
+
+<div class="en" markdown="1">
+
 Greetings brothers and sisters.
 
 I’m Joseph, Today I want to share a little bit about the grace from our almighty god in my life through the death of my mom. My mom came to know Jesus and was baptized the next day after my baptism on Thanksgiving of 2016. However, At the very beginning of 2019, she suicided because of long-term spiritual attack and depression. During that time, God showed me who he is and what the kingdom of God really meant.
@@ -36,3 +48,5 @@ There were also times when I would ask god and myself, what if everyone else I l
 I shall go to her, but she will not return to me.” Brothers and sisters, in this life, we will suffer at the hand of evil men, get beaten by the enemies, and troubled by our own fleshy desires, but God has brought us into the kingdom of light, and turned the handle of death to the doorknob of heaven’s gate. Without Christ, death only throws us to the eternal fire and everlasting wrath of God. But Christ’s cross overcomes death. When I enter the dark valley of death, I can be sure that behind the darkness is the kingdom of God, and I shall see the nail mark on Christ’s hand and my mother smiles besides to welcome me.
 
 A few more dawns and dusks, a few more times to share the gospel and scripture, and a few more times that we will suffer on this earth, we shall see Jesus face to face, he will wipe away our tears and dwell with us. death, sorrow, crying shall be no more, and all former things have passed away. Before that, brothers and sisters, let us take up our armor and fight the good fight, let us, the weak and pitiful sinners, join the catholic church in longing for the coming kingdom, and cry out day and night: Amen. Come, Lord Jesus!
+
+</div>
