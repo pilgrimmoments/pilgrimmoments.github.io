@@ -9,6 +9,9 @@ has_en: true
 summary: "检验教会的最终标准：它是真理的柱石和根基吗？"
 summary_en: "The final test of a church: is it the pillar and ground of the truth?"
 tags: ["教会", "提摩太前书"]
+image: /assets/img/posts/learning-in-sincerity.jpg
+image_credit_zh: "图片来自 Unsplash"
+image_credit: "Photo: Unsplash"
 ---
 
 <div class="zh" markdown="1">

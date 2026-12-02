@@ -9,6 +9,9 @@ has_en: true
 summary: "薛华：人按神的形象被造，所以尊贵；人又堕落了，所以卑污。圣经同时说出人的伟大与败坏。"
 summary_en: "Schaeffer: made in God's image, man is noble; fallen, he is corrupt. The Bible tells the truth about both."
 tags: ["宗教改革", "原罪", "创世记"]
+image: /assets/img/posts/humanism-and-reformation.jpg
+image_credit_zh: "安东·冯·维尔纳《路德在沃尔姆斯会议》(1877)"
+image_credit: "Anton von Werner, Luther at the Diet of Worms (1877)"
 ---
 
 <div class="zh" markdown="1">

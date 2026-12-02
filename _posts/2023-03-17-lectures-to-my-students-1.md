@@ -11,6 +11,9 @@ summary_en: "Spurgeon: God chose weak, human vessels for His grace so they could
 tags: ["司布真", "牧者", "苦难"]
 series: lectures
 series_order: 2
+image: /assets/img/posts/spurgeon.jpg
+image_credit_zh: "亚历山大·梅尔维尔绘 司布真像"
+image_credit: "Alexander Melville, portrait of C. H. Spurgeon"
 ---
 
 <div class="zh" markdown="1">

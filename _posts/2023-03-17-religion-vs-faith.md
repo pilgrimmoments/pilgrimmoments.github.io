@@ -9,6 +9,9 @@ has_en: true
 summary: "信仰是造物主自上而下的启示；宗教是人自下而上的寻找；宗教可以暂时改变行为，却不能改变生命。"
 summary_en: "Faith is the Creator's revelation from above; religion is man's search from below. Religion may change behavior for a while, but not life."
 tags: ["信心"]
+image: /assets/img/posts/religion-vs-faith.jpg
+image_credit_zh: "图片来自 Unsplash"
+image_credit: "Photo: Unsplash"
 ---
 
 <div class="zh" markdown="1">

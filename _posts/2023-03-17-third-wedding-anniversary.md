@@ -9,6 +9,9 @@ has_en: true
 summary: "婚约三年的三个感恩：看见神点燃妻子的心、她的恩慈温柔、八年后仍是最好的朋友。"
 summary_en: "Three thanksgivings on our third anniversary: God kindling my wife's heart, her kindness and gentleness, and still being best friends after eight years."
 tags: ["婚姻", "家庭", "箴言", "哥林多前书"]
+image: /assets/img/posts/third-wedding-anniversary.jpg
+image_credit_zh: "图片来自 Unsplash"
+image_credit: "Photo: Unsplash"
 ---
 
 <div class="zh" markdown="1">

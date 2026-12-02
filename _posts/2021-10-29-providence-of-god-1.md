@@ -9,6 +9,9 @@ has_en: true
 summary: "约瑟在坑里、在狱中被预备了二十二年；神雕琢我们，切掉不像的部分。"
 summary_en: "Joseph was prepared for twenty-two years in the pit and the prison; God carves away what doesn't belong."
 tags: ["护理", "创世记", "诗篇", "苦难"]
+image: /assets/img/posts/providence-of-god-1.jpg
+image_credit_zh: "弗拉维茨基《约瑟被哥哥们卖掉》(1855)"
+image_credit: "Konstantin Flavitsky, Joseph Sold by His Brothers (1855)"
 ---
 
 <div class="zh" markdown="1">

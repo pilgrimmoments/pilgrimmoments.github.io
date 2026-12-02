@@ -11,6 +11,9 @@ summary_en: "My mother came to faith and was baptized the day after my baptism i
 tags: ["见证", "家庭", "苦难", "约伯记", "诗篇", "启示录"]
 series: mother
 series_order: 1
+image: /assets/img/posts/my-mothers-testimony.jpg
+image_credit_zh: "图片来自 Unsplash"
+image_credit: "Photo: Unsplash"
 ---
 
 <div class="zh" markdown="1">

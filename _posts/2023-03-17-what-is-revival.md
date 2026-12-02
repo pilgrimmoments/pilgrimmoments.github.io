@@ -9,6 +9,9 @@ has_en: true
 summary: "归正式的复兴从教会自身的悔改与更新开始；没有已信群体的复兴，就没有未信群体的复兴。"
 summary_en: "Reformed revival begins with the church's own repentance and renewal; without revival among believers there is no revival among unbelievers."
 tags: ["复兴", "教会", "圣洁"]
+image: /assets/img/posts/what-is-revival.jpg
+image_credit_zh: "图片来自 Unsplash"
+image_credit: "Photo: Unsplash"
 ---
 
 <div class="zh" markdown="1">

@@ -9,6 +9,9 @@ has_en: true
 summary: "保罗把蒙召、使徒职分和一切劳苦都归于神的恩典——我们有这样温暖的记忆吗？"
 summary_en: "Paul credited his calling, his apostleship and all his labors to God's grace. Do we have such a warm memory?"
 tags: ["班扬", "哥林多前书", "加拉太书", "罗马书", "呼召"]
+image: /assets/img/posts/abounding-grace-1.jpg
+image_credit_zh: "卡拉瓦乔《保罗在大马士革路上归信》(约1601)"
+image_credit: "Caravaggio, Conversion on the Way to Damascus (c. 1601)"
 ---
 
 <div class="zh" markdown="1">

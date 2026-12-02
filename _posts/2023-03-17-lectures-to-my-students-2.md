@@ -11,6 +11,9 @@ summary_en: "Spurgeon: an unconverted minister is a terrible mischief, with the 
 tags: ["司布真", "牧者", "敬拜", "教会"]
 series: lectures
 series_order: 1
+image: /assets/img/posts/spurgeon.jpg
+image_credit_zh: "亚历山大·梅尔维尔绘 司布真像"
+image_credit: "Alexander Melville, portrait of C. H. Spurgeon"
 ---
 
 <div class="zh" markdown="1">

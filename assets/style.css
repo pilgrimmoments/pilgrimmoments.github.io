@@ -166,3 +166,8 @@ blockquote{margin:1.6em 0;padding:6px 0 6px 22px;border-left:3px solid var(--acc
 .group-title small{color:var(--muted);font-size:14px;font-weight:400}
 .group-title + .cards{margin-bottom:18px}
 @media (max-width:700px){.related .cards{grid-template-columns:1fr}}
+
+/* post hero image */
+.post-hero{margin:0 0 28px}
+.post-hero img{display:block;width:100%;max-height:520px;object-fit:cover;border-radius:3px}
+.post-hero figcaption{font-size:13px;color:var(--muted);margin-top:6px;text-align:right}

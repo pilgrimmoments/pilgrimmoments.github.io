@@ -9,6 +9,9 @@ has_en: true
 summary: "好的要理问答像教导圣经一样，同时指明“是什么”和“不是什么”，真理在对比中更清晰。"
 summary_en: "Good catechesis, like Scripture itself, teaches both what is true and what is not; truth shines clearer by contrast."
 tags: ["巴刻", "罗马书", "希伯来书", "教会"]
+image: /assets/img/posts/mystery-of-godliness-1.jpg
+image_credit_zh: "图片来自 Unsplash"
+image_credit: "Photo: Unsplash"
 ---
 
 <div class="zh" markdown="1">

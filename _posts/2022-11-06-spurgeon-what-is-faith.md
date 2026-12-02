@@ -9,6 +9,9 @@ has_en: true
 summary: "信心就像岸边扔来的绳子，它的功用在于把我们连于大能的神。"
 summary_en: "Faith is like a rope thrown from the shore; its power lies in connecting us to the mighty God."
 tags: ["信心", "司布真", "供应", "马太福音"]
+image: /assets/img/posts/spurgeon-what-is-faith.jpg
+image_credit_zh: "图片来自 Unsplash"
+image_credit: "Photo: Unsplash"
 ---
 
 <div class="zh" markdown="1">

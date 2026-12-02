@@ -9,6 +9,9 @@ has_en: true
 summary: "礼仪性的祷告中，不只是我在祷告，而是基督的新妇——教会——在祷告。"
 summary_en: "In the liturgical prayers of worship, it is not mainly I who pray, but the church, the Bride of Christ."
 tags: ["祷告", "敬拜", "教会"]
+image: /assets/img/posts/prayer-in-public-worship.jpg
+image_credit_zh: "图片来自 Unsplash"
+image_credit: "Photo: Unsplash"
 ---
 
 <div class="zh" markdown="1">
