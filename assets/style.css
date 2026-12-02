@@ -169,5 +169,6 @@ blockquote{margin:1.6em 0;padding:6px 0 6px 22px;border-left:3px solid var(--acc
 
 /* post hero image */
 .post-hero{margin:0 0 28px}
-.post-hero img{display:block;width:100%;max-height:520px;object-fit:cover;border-radius:3px}
+.post-hero{text-align:center}
+.post-hero img{display:inline-block;max-width:100%;max-height:560px;width:auto;height:auto;border-radius:3px}
 .post-hero figcaption{font-size:13px;color:var(--muted);margin-top:6px;text-align:right}
