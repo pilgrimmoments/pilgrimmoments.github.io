@@ -9,6 +9,9 @@ has_en: true
 summary: "“人要离开父母”——亚当夏娃没有父母，这句话其实是神借亚当的口，给众人父母的文化使命。"
 summary_en: "\"A man shall leave his father and mother\" — Adam and Eve had no parents, so this was God's mandate to parents, spoken through Adam."
 tags: ["创世记", "婚姻", "家庭"]
+image: /assets/img/posts/adam-and-eve.jpg
+image_credit_zh: "托马斯·科尔《伊甸园》(1828)"
+image_credit: "Thomas Cole, The Garden of Eden (1828)"
 ---
 
 <div class="zh" markdown="1">

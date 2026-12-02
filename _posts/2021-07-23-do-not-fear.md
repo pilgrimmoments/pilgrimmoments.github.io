@@ -9,6 +9,9 @@ has_en: true
 summary: "撒勒法的寡妇：仰望那供应者，而不是凝视所供应的；坛内的面必不减少。"
 summary_en: "The widow of Zarephath: look to the Provider, not the provisions; the barrel of meal shall not waste."
 tags: ["列王纪上", "信心", "供应", "苦难", "约翰福音", "马可福音"]
+image: /assets/img/posts/do-not-fear.jpg
+image_credit_zh: "普伦堡《以利亚与撒勒法的寡妇》(约1630)"
+image_credit: "Cornelius van Poelenburgh, The Prophet Elijah and the Widow of Zarephath (c. 1630)"
 ---
 
 <div class="zh" markdown="1">

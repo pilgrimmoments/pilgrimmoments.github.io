@@ -9,6 +9,9 @@ has_en: true
 summary: "启示录第一章：荣耀的基督向约翰显现，给受逼迫的教会三重安慰。"
 summary_en: "Revelation 1: the glorified Christ appears to John with a threefold comfort for the persecuted church."
 tags: ["启示录", "教会", "苦难"]
+image: /assets/img/posts/christs-power-and-love.jpg
+image_credit_zh: "博斯《约翰在拔摩岛》(1489)"
+image_credit: "Hieronymus Bosch, St. John on Patmos (1489)"
 ---
 
 <div class="zh" markdown="1">

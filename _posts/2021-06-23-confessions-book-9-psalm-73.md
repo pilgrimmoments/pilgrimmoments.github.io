@@ -11,6 +11,9 @@ summary_en: "Monica wanted nothing more from this world: \"Whom have I in heaven
 tags: ["忏悔录", "奥古斯丁", "诗篇", "家庭"]
 series: confessions
 series_order: 2
+image: /assets/img/posts/confessions-book-9-psalm-73.jpg
+image_credit_zh: "图片来自 Unsplash"
+image_credit: "Photo: Unsplash"
 ---
 
 <div class="zh" markdown="1">

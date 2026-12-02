@@ -11,6 +11,9 @@ summary_en: "Praying for God's kingdom like Daniel; those who know God are peopl
 tags: ["认识神", "巴刻", "但以理书", "神的国", "祷告", "马太福音", "诗篇"]
 series: knowing-god
 series_order: 4
+image: /assets/img/posts/thy-kingdom-come.jpg
+image_credit_zh: "鲁本斯《但以理在狮子坑中》"
+image_credit: "Peter Paul Rubens, Daniel in the Lions' Den"
 ---
 
 <div class="zh" markdown="1">

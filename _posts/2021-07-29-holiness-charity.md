@@ -11,6 +11,9 @@ summary_en: "Ryle says one mark of growth in grace is increasing charity: its ro
 tags: ["圣洁", "莱尔", "哥林多前书"]
 series: holiness
 series_order: 2
+image: /assets/img/posts/holiness-charity.jpg
+image_credit_zh: "伦勃朗《浪子回头》"
+image_credit: "Rembrandt, The Return of the Prodigal Son"
 ---
 
 <div class="zh" markdown="1">

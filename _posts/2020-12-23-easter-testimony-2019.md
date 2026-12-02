@@ -9,6 +9,9 @@ has_en: true
 summary: "信耶稣不只是决志和受洗，而是天天背起十字架，用神的话语胜过罪。"
 summary_en: "Following Jesus is more than a prayer and a baptism; it means taking up the cross daily and overcoming sin through God's Word."
 tags: ["见证", "罗马书", "腓立比书"]
+image: /assets/img/posts/easter-testimony-2019.jpg
+image_credit_zh: "布洛赫《复活》"
+image_credit: "Carl Heinrich Bloch, The Resurrection"
 ---
 
 <div class="zh" markdown="1">

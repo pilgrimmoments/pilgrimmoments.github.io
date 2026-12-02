@@ -9,6 +9,9 @@ has_en: true
 summary: "莱尔《呼吁祷告》：不要因祷告不流畅而害怕，耶稣明白一声叹息的意思。"
 summary_en: "Ryle's A Call to Prayer: don't be afraid that your prayers aren't fluent; Jesus can read a sigh."
 tags: ["祷告", "莱尔"]
+image: /assets/img/posts/do-you-pray.jpg
+image_credit_zh: "米勒《晚祷》(1857–59)"
+image_credit: "Jean-François Millet, The Angelus (1857–59)"
 ---
 
 <div class="zh" markdown="1">

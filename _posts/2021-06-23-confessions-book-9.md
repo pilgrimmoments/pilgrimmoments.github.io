@@ -11,6 +11,9 @@ summary_en: "Reading Augustine's tribute to his mother Monica, I remember my own
 tags: ["忏悔录", "奥古斯丁", "家庭", "苦难", "马太福音"]
 series: confessions
 series_order: 3
+image: /assets/img/posts/confessions-book-9.jpg
+image_credit_zh: "图片来自 Unsplash"
+image_credit: "Photo: Unsplash"
 ---
 
 <div class="zh" markdown="1">

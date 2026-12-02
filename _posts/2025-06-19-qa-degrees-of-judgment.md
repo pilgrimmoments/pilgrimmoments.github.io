@@ -9,6 +9,9 @@ has_en: true
 summary: "神审判所有人的标准一样，但领受了更多恩典、听了福音却硬心拒绝的人，要受更重的审判。"
 summary_en: "God judges all by the same standard, but those who received more grace and hardened their hearts against the gospel face heavier judgment."
 tags: ["审判", "马太福音", "路加福音", "希伯来书", "出埃及记"]
+image: /assets/img/posts/qa-degrees-of-judgment.jpg
+image_credit_zh: "图片来自 Unsplash"
+image_credit: "Photo: Unsplash"
 ---
 
 <div class="zh" markdown="1">

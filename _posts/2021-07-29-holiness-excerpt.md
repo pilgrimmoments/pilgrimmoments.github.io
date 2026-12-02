@@ -11,6 +11,9 @@ summary_en: "Ryle on counting the cost: we are not far from home; it may cost mu
 tags: ["圣洁", "莱尔"]
 series: holiness
 series_order: 1
+image: /assets/img/posts/holiness-excerpt.jpg
+image_credit_zh: "图片来自 Unsplash"
+image_credit: "Photo: Unsplash"
 ---
 
 <div class="zh" markdown="1">

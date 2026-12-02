@@ -11,6 +11,9 @@ summary_en: "Augustine's observation of infants: we are born sinners, wanting on
 tags: ["忏悔录", "奥古斯丁", "原罪"]
 series: confessions
 series_order: 1
+image: /assets/img/posts/the-sin-of-man.jpg
+image_credit_zh: "波提切利《书房中的圣奥古斯丁》(约1480)"
+image_credit: "Sandro Botticelli, Saint Augustine in His Study (c. 1480)"
 ---
 
 <div class="zh" markdown="1">

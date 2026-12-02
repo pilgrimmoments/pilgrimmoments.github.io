@@ -9,6 +9,9 @@ has_en: true
 summary: "天路上的第三个仇敌是魔鬼；神已为我们预备了全副军装，还有随时多方的祷告。"
 summary_en: "The third enemy on the pilgrim road is the devil; God has prepared His whole armour for us, along with constant prayer."
 tags: ["以弗所书", "彼得前书", "班扬", "马太福音"]
+image: /assets/img/posts/whole-armour-of-god.jpg
+image_credit_zh: "布莱克《基督徒大战亚玻伦》"
+image_credit: "William Blake, Christian Fights Apollyon (The Pilgrim's Progress)"
 ---
 
 <div class="zh" markdown="1">
