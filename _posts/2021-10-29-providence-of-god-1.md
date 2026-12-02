@@ -8,7 +8,7 @@ wp_id: 85
 has_en: true
 summary: "约瑟在坑里、在狱中被预备了二十二年；神雕琢我们，切掉不像的部分。"
 summary_en: "Joseph was prepared for twenty-two years in the pit and the prison; God carves away what doesn't belong."
-tags: ["护理", "创世记", "诗篇", "苦难"]
+tags: ["约翰·穆理", "护理", "创世记", "诗篇", "苦难"]
 image: /assets/img/posts/providence-of-god-1.jpg
 image_credit_zh: "弗拉维茨基《约瑟被哥哥们卖掉》(1855)"
 image_credit: "Konstantin Flavitsky, Joseph Sold by His Brothers (1855)"
@@ -20,16 +20,16 @@ image_credit: "Konstantin Flavitsky, Joseph Sold by His Brothers (1855)"
 
 神预备我们，就像我们是唯一的人选。 一个人在雕刻他的大理石像，有人问他：「你在作什么？」回答说：「我正在切掉那不像马的部分。」
 
-——John Murray 《神的护理》
+——约翰·穆理（John Murray）《神的护理》
 
 </div>
 
 <div class="en" markdown="1">
 
-**From a book on *The Providence of God*** *(summarized in my own words)*
+**From John Murray, *The Providence of God*** *(summarized in my own words)*
 
 We might ask whether God could build character without trials. It is a hypothetical question, because God has not chosen to work that way. Young Joseph was in many ways spoiled and not at all fit to be a leader. Before he could do the work God intended for him, he went through much hardship: he was thrown into a pit and tasted prison, and he was prepared for some twenty-two years before he rose to be ruler over Egypt. In prison he was bound with iron (Psalm 105:18). The verse has been rendered "the iron entered into his soul," and also "his soul came into iron." What Joseph suffered was not only physical torment but a trial of the spirit.
 
-God prepares each of us as if we were the only one. The author recalls the story of a man carving a horse from marble. Someone asked him what he was doing, and he answered, "I'm cutting away everything that doesn't look like a horse."
+God prepares each of us as if we were the only one. Murray recalls the story of a man carving a horse from marble. Someone asked him what he was doing, and he answered, "I'm cutting away everything that doesn't look like a horse."
 
 </div>
