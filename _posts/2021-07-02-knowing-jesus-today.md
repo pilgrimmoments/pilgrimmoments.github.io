@@ -10,6 +10,7 @@ telegram: false
 summary: "复活的基督仍在聚会中与我们同在，借着圣经亲口对我们说话，借着圣灵开启我们的心。"
 summary_en: "The risen Christ still meets with his gathered people, speaking through Scripture and opening our hearts by the Spirit."
 tags: ["认识神", "巴刻", "教会", "希伯来书", "马太福音"]
+image: /assets/img/moments/2021-07-02-1.jpg
 series: knowing-god
 series_order: 10
 ---

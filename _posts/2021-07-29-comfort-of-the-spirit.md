@@ -10,6 +10,7 @@ telegram: false
 summary: "保惠师的工作就是安慰：若非圣灵，我们无法明白神的话，也无法在苦难中仍然心得安慰。"
 summary_en: "The Comforter comforts: without the Spirit we could neither understand God's Word nor find consolation in suffering."
 tags: ["认识神", "巴刻", "圣灵", "海德堡要理问答", "诗篇"]
+image: /assets/img/moments/2021-07-29-1.jpg
 series: knowing-god
 series_order: 16
 ---

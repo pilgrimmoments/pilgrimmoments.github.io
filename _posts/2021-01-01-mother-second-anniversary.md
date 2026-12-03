@@ -11,6 +11,7 @@ telegram: false
 summary: "母亲回归天家两周年写的一首诗：赏赐的是耶和华，收取的也是耶和华；在患难中，我要歌颂你。"
 summary_en: "A poem on the second anniversary of my mother's homegoing: the Lord gave and the Lord has taken away; in trouble I will sing your praise."
 tags: ["家庭", "苦难", "约伯记", "启示录"]
+image: /assets/img/moments/2021-01-01-1.jpg
 series: mother
 series_order: 2
 ---

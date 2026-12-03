@@ -10,6 +10,7 @@ telegram: false
 summary: "门徒被驱散、路德拒绝律师之路、王明道入狱——历史的主用“苦难”的砖和“恩典”的瓦建造祂的真教会。"
 summary_en: "Scattered disciples, Luther's refusal, Wang Mingdao's prison — the Lord of history builds his church with bricks of suffering and tiles of grace."
 tags: ["护理", "苦难", "教会", "莱尔", "约伯记", "罗马书"]
+image: /assets/img/moments/2021-08-06-1.jpg
 series: holiness
 series_order: 3
 ---

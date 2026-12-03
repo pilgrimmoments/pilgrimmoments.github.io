@@ -10,6 +10,7 @@ telegram: false
 summary: "奥古斯丁发现，他把重担卸给的是自己脑海里的幻影；我们认识的神也常常不是圣经里的耶和华。"
 summary_en: "Augustine found he had been casting his burden on a phantom of his own mind; the god we know is often not the LORD of Scripture."
 tags: ["认识神", "巴刻", "奥古斯丁", "忏悔录"]
+image: /assets/img/moments/2021-06-16-1.jpg
 series: knowing-god
 series_order: 1
 ---

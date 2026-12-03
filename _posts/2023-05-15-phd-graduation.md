@@ -11,6 +11,7 @@ telegram: false
 summary: "博士毕业恰逢母亲节：这段始于母亲离世的旅程，是神把流泪谷变为泉源之地的见证。"
 summary_en: "Graduating on Mother's Day: a journey that began with my mother's death became a testimony of God turning the valley of tears into a place of springs."
 tags: ["见证", "苦难", "家庭", "创世记", "哥林多前书"]
+image: /assets/img/moments/2023-05-15-1.jpg
 ---
 
 <div class="zh" markdown="1">

@@ -10,6 +10,7 @@ telegram: false
 summary: "效法基督，第一个挑战就是舍己：活着只为变为贫穷，而使别人富足。"
 summary_en: "The first challenge in following Christ is self-denial: to become poor so that others may be rich."
 tags: ["认识神", "巴刻", "腓立比书", "马太福音"]
+image: /assets/img/moments/2021-07-22-1.jpg
 series: knowing-god
 series_order: 15
 ---

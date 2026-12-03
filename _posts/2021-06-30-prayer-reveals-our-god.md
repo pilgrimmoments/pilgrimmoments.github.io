@@ -10,6 +10,7 @@ telegram: false
 summary: "巴刻说，祷告永远是人对神看法的最佳证据。我们的祷告，是把神显为侏儒，还是彰显那在人的国中掌权的至高者？"
 summary_en: "Packer says prayer always shows what we think of God. Do our prayers shrink him, or display the Most High who rules over the kingdoms of men?"
 tags: ["认识神", "巴刻", "祷告", "但以理书", "约伯记"]
+image: /assets/img/moments/2021-06-30-1.jpg
 series: knowing-god
 series_order: 8
 ---

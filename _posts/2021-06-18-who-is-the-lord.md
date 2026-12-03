@@ -10,6 +10,7 @@ telegram: false
 summary: "从法老到彼拉多，不认识神是罪最大的苦果；基督徒若不认识所跟随的主，就是蒙着眼睛走十字架的路。"
 summary_en: "From Pharaoh to Pilate, not knowing God is sin's bitterest fruit; a Christian who doesn't know his Lord walks the way of the cross blindfolded."
 tags: ["认识神", "巴刻", "出埃及记", "罗马书"]
+image: /assets/img/moments/2021-06-18-1.jpg
 series: knowing-god
 series_order: 4
 ---

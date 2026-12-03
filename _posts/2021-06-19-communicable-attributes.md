@@ -10,6 +10,7 @@ telegram: false
 summary: "新生命渴望更认识救我们的主；心意更新而变化，就是在圣洁、慈爱、信实、公义上效法基督。"
 summary_en: "New life longs to know the Savior better; being transformed means imitating Christ in holiness, love, faithfulness and justice."
 tags: ["认识神", "巴刻", "罗马书", "西敏小要理问答"]
+image: /assets/img/moments/2021-06-19-1.jpg
 series: knowing-god
 series_order: 5
 ---

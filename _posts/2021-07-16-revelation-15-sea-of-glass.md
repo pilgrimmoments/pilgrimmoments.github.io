@@ -10,6 +10,7 @@ telegram: false
 summary: "每一天都像一艘大船，载我们更靠近那更美的家乡；船的主人是谁，我们知道。"
 summary_en: "Each day is a ship carrying us nearer the better country — and we know whose ship it is."
 tags: ["启示录", "周毕克", "信心"]
+image: /assets/img/moments/2021-07-16-1.jpg
 series: revelation
 series_order: 3
 ---

@@ -10,6 +10,7 @@ telegram: false
 summary: "人一生中最重要的不是我认识神，而是永生神认识我——因为我们常常软弱，祂却永远信实。"
 summary_en: "What matters most is not that I know God but that he knows me — I am often weak; he is always faithful."
 tags: ["认识神", "巴刻", "约翰福音"]
+image: /assets/img/moments/2021-07-09-1.jpg
 series: knowing-god
 series_order: 13
 ---

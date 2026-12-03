@@ -11,6 +11,7 @@ telegram: false
 summary: "疫情中的感恩节，我们出门给大家送餐，回到家却发现神借着弟兄姐妹为我们预备了满桌的饭。"
 summary_en: "On a pandemic Thanksgiving we went out delivering meals, and came home to find God had set a full table for us through our brothers and sisters."
 tags: ["感恩", "供应", "团契", "列王纪上"]
+image: /assets/img/moments/2020-11-26-1.jpg
 ---
 
 <div class="zh" markdown="1">

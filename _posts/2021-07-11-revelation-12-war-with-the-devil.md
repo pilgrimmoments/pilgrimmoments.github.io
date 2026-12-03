@@ -10,6 +10,7 @@ telegram: false
 summary: "想读经就难以专注，想服侍就有各种拦阻——这是那恶者的火箭。但基督已经得胜，务要抵挡魔鬼。"
 summary_en: "Distraction when we open the Bible, obstacles when we serve — the flaming darts of the evil one. But Christ has won; resist the devil."
 tags: ["启示录", "周毕克", "苦难"]
+image: /assets/img/moments/2021-07-11-1.jpg
 series: revelation
 series_order: 1
 ---

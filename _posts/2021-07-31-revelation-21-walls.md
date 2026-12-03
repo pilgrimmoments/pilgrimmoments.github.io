@@ -10,6 +10,7 @@ telegram: false
 summary: "伊甸园没有城墙，新耶路撒冷却有坚不可摧的城墙——在第二个亚当里，我们比在第一个亚当里更安全。"
 summary_en: "Eden had no walls; the New Jerusalem has unbreachable ones — in the second Adam we are safer than the first Adam ever was."
 tags: ["启示录", "周毕克", "创世记", "诗篇"]
+image: /assets/img/moments/2021-07-31-1.jpg
 series: revelation
 series_order: 9
 ---

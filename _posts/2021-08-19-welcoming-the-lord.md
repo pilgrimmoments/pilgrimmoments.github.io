@@ -10,6 +10,7 @@ telegram: false
 summary: "从幔利橡树下的亚伯拉罕到爬上桑树的撒该：接待主的殊荣，原是神在他们里面生发的信心。"
 summary_en: "From Abraham under the oaks of Mamre to Zacchaeus in the sycamore: welcoming the Lord is the fruit of faith God works in us."
 tags: ["创世记", "路加福音", "信心"]
+image: /assets/img/moments/2021-08-19-1.jpg
 ---
 
 <div class="zh" markdown="1">

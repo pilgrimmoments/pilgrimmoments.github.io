@@ -10,6 +10,7 @@ telegram: false
 summary: "羔羊的婚宴与神审判的宴席——没有行为的信心是死的，审判的日子我们身上披戴的是什么？"
 summary_en: "The marriage supper and the supper of judgment — faith without works is dead; what will we be wearing on that day?"
 tags: ["启示录", "周毕克", "审判", "雅各书"]
+image: /assets/img/moments/2021-07-25-1.jpg
 series: revelation
 series_order: 6
 ---

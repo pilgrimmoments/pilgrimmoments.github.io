@@ -10,6 +10,7 @@ telegram: false
 summary: "我们为明天、明年、十年后做预备，却常忘了为羔羊的婚宴预备。入场券只有一个：对基督的信心。"
 summary_en: "We plan for next year and the next decade, yet forget to prepare for the wedding supper of the Lamb — whose only ticket is faith in Christ."
 tags: ["启示录", "周毕克", "哥林多前书", "腓立比书", "诗篇"]
+image: /assets/img/moments/2021-07-24-1.jpg
 series: revelation
 series_order: 5
 ---

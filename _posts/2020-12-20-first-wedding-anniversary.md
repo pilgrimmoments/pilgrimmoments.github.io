@@ -11,6 +11,7 @@ telegram: false
 summary: "结婚一周年：感恩婚前辅导的预备，也在婚姻的操练中更深明白丈夫当如何像基督爱教会一样爱妻子。"
 summary_en: "Our first anniversary: thankful for premarital counseling, and learning more deeply how a husband is to love his wife as Christ loved the church."
 tags: ["婚姻", "家庭", "诗篇", "以弗所书"]
+image: /assets/img/moments/2020-12-20-1.jpg
 ---
 
 <div class="zh" markdown="1">

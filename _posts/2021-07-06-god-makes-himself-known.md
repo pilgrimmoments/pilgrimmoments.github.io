@@ -10,6 +10,7 @@ telegram: false
 summary: "认识一个人需要对方愿意向我们敞开；认识神，也全在于神主权的拣选与启示。"
 summary_en: "We know a person only as they open themselves to us; we know God only because he chooses to reveal himself."
 tags: ["认识神", "巴刻", "以弗所书", "约翰福音"]
+image: /assets/img/moments/2021-07-06-1.jpg
 series: knowing-god
 series_order: 11
 ---

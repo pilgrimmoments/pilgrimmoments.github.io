@@ -11,6 +11,7 @@ telegram: false
 summary: "四月得着孩子，六月底却得知没有了胎心。在禁食等候中，神坚固我们的信心：基督的十字架给了我们与孩子团聚的盼望。"
 summary_en: "Given a child in April, we learned in late June there was no heartbeat. Waiting in fasting, God strengthened our faith: Christ's cross gives us hope of reunion."
 tags: ["见证", "苦难", "家庭", "约伯记", "哈巴谷书"]
+image: /assets/img/moments/2023-08-20-1.jpg
 ---
 
 <div class="zh" markdown="1">

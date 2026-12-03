@@ -10,6 +10,7 @@ telegram: false
 summary: "神手中有两个杯：烈怒之杯和祝福之杯。基督替我们喝尽了咒诅之杯，把祝福之杯递给我们。"
 summary_en: "God holds two cups — wrath and blessing. Christ drank the cup of curse for us and handed us the cup of blessing."
 tags: ["启示录", "周毕克", "审判"]
+image: /assets/img/moments/2021-07-19-1.jpg
 series: revelation
 series_order: 4
 ---

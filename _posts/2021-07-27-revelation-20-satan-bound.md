@@ -10,6 +10,7 @@ telegram: false
 summary: "基督已捆绑那壮士；死亡本是撒但的武器，如今成了圣徒进入神国的门把手。"
 summary_en: "Christ has bound the strong man; death, once Satan's weapon, is now the door handle into God's kingdom."
 tags: ["启示录", "周毕克", "马太福音", "班扬"]
+image: /assets/img/moments/2021-07-27-1.jpg
 series: revelation
 series_order: 7
 ---

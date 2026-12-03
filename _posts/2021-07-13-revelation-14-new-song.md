@@ -10,6 +10,7 @@ telegram: false
 summary: "义人的灵魂将被成全；而在这“已然未然”的国度里，我们今天就能尝到来世的权能。"
 summary_en: "The spirits of the righteous will be made perfect; in the already-and-not-yet kingdom we taste the powers of the age to come."
 tags: ["启示录", "周毕克", "希伯来书", "彼得前书"]
+image: /assets/img/moments/2021-07-13-1.jpg
 series: revelation
 series_order: 2
 ---

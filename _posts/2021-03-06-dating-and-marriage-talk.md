@@ -11,6 +11,7 @@ telegram: false
 summary: "和盟盟与 YG4J 的弟兄姐妹合作，分享这几年关于婚恋的反思和功课。"
 summary_en: "A talk with my wife and friends at YG4J sharing what we've learned about dating and marriage."
 tags: ["婚姻", "家庭"]
+image: /assets/img/moments/2021-03-06-1.jpg
 ---
 
 <div class="zh" markdown="1">
