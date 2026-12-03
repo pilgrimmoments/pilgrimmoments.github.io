@@ -1,0 +1,25 @@
+---
+layout: post
+title: "我如何知道我是得救的？"
+title_en: "How Do I Know I Am Saved?"
+category: devotions
+date: 2023-08-30 22:51:00-04:00
+has_en: false
+source: wechat-moments
+telegram: false
+summary: "得救的确据：更新的爱、谦卑、顺服，以及最重要的——经过试炼的信心。"
+summary_en: "Marks of assurance: a renewed love, humility, obedience — and above all, faith that has been tested."
+tags: ["信心"]
+---
+
+<div class="zh" markdown="1">
+
+1. 更新的爱。我们生命中究竟爱什么？信主后我是否有了一种新的爱的对象，就是属天的、属灵的、圣洁的事？<br>
+2. 谦卑。我是否真实的看到自己的败坏和软弱，心口一致的承认救恩是出于神，而不是我自己的功劳。<br>
+3. 顺服。我是否开始有对于神和他的话语的顺服？不是完美的顺服（不犯罪），而是一种全新的、与本性相逆的顺服。
+
+最后也是最重要的：试炼。我的信心是否经过试炼？面对试炼和试探，我的反应是什么？我是“来真的”吗？
+
+<p class="source-note">原发于微信朋友圈，是听 John MacArthur 讲道《How do I know if I'm really saved?》的笔记。</p>
+
+</div>
