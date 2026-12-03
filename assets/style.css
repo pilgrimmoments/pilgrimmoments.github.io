@@ -103,6 +103,8 @@ html.show-zh .en{display:none !important}
 .post-body h3{font-family:var(--serif);color:var(--heading);font-size:20px;margin:1.6em 0 .5em}
 .post-body p{margin:0 0 1.2em}
 .post-body img{display:block;max-width:100%;height:auto;margin:1.4em auto;border-radius:3px}
+.post-body p.signoff{text-align:right;line-height:1.9;margin-top:2em}
+.post-body p.source-note{font-size:14px;color:var(--muted);border-top:1px solid #e6e2d8;padding-top:1em;margin-top:2em}
 blockquote{margin:1.6em 0;padding:6px 0 6px 22px;border-left:3px solid var(--accent);color:#555;font-style:normal}
 .notice{background:#f4fbf9;border-left:3px solid var(--accent);padding:10px 14px;font-size:14.5px}
 .cta{margin:46px 0 18px;padding:18px 22px;background:#f7f7f7;border-radius:3px}
