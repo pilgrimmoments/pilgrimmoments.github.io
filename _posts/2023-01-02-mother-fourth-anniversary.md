@@ -3,7 +3,8 @@ layout: post
 title: "母亲归天家四周年默想"
 title_en: "Four Years Since Mother Went Home"
 category: updates
-date: 2023-03-17 23:36:45-04:00
+section: mother
+date: 2023-01-02 12:00:00-05:00
 wp_id: 105
 has_en: true
 summary: "死亡会终结一切人与人的纽带；唯有基督的爱超越血缘、婚约、家族和国籍。"

@@ -3,7 +3,7 @@ layout: post
 title: "班扬《丰盛的恩典》1"
 title_en: "Bunyan, Grace Abounding (1)"
 category: reading
-date: 2023-03-17 23:48:09-04:00
+date: 2022-01-09 12:00:00-05:00
 wp_id: 120
 has_en: true
 summary: "保罗把蒙召、使徒职分和一切劳苦都归于神的恩典——我们有这样温暖的记忆吗？"

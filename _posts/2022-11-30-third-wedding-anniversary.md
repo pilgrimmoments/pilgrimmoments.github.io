@@ -3,7 +3,8 @@ layout: post
 title: "结婚三周年纪念日"
 title_en: "Our Third Wedding Anniversary"
 category: updates
-date: 2023-03-17 23:40:15-04:00
+section: marriage
+date: 2022-11-30 12:00:00-05:00
 wp_id: 107
 has_en: true
 summary: "婚约三年的三个感恩：看见神点燃妻子的心、她的恩慈温柔、八年后仍是最好的朋友。"

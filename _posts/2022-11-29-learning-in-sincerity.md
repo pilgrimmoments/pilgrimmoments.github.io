@@ -3,7 +3,7 @@ layout: post
 title: "梅思道《诚心学道》节选"
 title_en: "Meade, Training Hearts, Teaching Minds (excerpt)"
 category: reading
-date: 2023-03-17 23:41:37-04:00
+date: 2022-11-29 12:00:00-05:00
 wp_id: 109
 has_en: true
 summary: "检验教会的最终标准：它是真理的柱石和根基吗？"

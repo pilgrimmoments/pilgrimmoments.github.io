@@ -3,6 +3,7 @@ layout: post
 title: "年轻世代如何对待择偶、恋爱和婚姻（分享视频）"
 title_en: "Dating, Courtship and Marriage for a Younger Generation (Talk)"
 category: updates
+section: marriage
 date: 2021-03-06 20:00:00-05:00
 has_en: false
 source: wechat-moments

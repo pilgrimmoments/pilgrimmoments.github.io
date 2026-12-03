@@ -3,7 +3,7 @@ layout: post
 title: "公共敬拜中的祷告"
 title_en: "Prayer in Public Worship"
 category: devotions
-date: 2023-03-17 23:46:41-04:00
+date: 2022-05-15 12:00:00-04:00
 wp_id: 118
 has_en: true
 summary: "礼仪性的祷告中，不只是我在祷告，而是基督的新妇——教会——在祷告。"

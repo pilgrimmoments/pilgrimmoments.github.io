@@ -3,6 +3,7 @@ layout: post
 title: "结婚二周年纪念日"
 title_en: "Second Wedding Anniversary"
 category: updates
+section: marriage
 date: 2021-11-30 20:00:00-05:00
 has_en: false
 source: wechat-moments

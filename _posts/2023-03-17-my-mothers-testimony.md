@@ -3,6 +3,7 @@ layout: post
 title: "1/2/2019 母亲归回天家"
 title_en: "1/2/2019: My Mother Went Home to the Lord"
 category: updates
+section: mother
 date: 2023-03-17 23:22:40-04:00
 wp_id: 96
 has_en: true

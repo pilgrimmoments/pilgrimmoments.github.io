@@ -3,6 +3,7 @@ layout: post
 title: "感恩节：主丰盛的供应"
 title_en: "Thanksgiving: The Lord's Rich Provision"
 category: updates
+section: life
 date: 2020-11-26 22:00:00-05:00
 has_en: false
 source: wechat-moments

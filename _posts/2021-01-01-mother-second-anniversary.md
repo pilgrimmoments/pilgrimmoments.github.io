@@ -3,6 +3,7 @@ layout: post
 title: "纪念我伟大的母亲（母亲回归天家两周年）"
 title_en: "In Memory of My Mother (Second Anniversary)"
 category: updates
+section: mother
 date: 2021-01-01 12:00:00-05:00
 has_en: false
 source: wechat-moments

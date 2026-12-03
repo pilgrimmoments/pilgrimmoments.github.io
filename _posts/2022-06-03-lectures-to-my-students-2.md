@@ -3,7 +3,7 @@ layout: post
 title: "司布真《给传道人的忠告》1"
 title_en: "Spurgeon, Lectures to My Students (1)"
 category: reading
-date: 2023-03-17 23:45:11-04:00
+date: 2022-06-03 12:00:00-04:00
 wp_id: 115
 has_en: true
 summary: "司布真：没有重生的牧师是可怕的祸害，有敬虔的外貌，却背了敬虔的实意。"

@@ -4,6 +4,17 @@ wide: true
 ---
 {% assign list = site.posts | where: "category", page.cat %}
 {% assign shown = "|" %}
+{% if page.sections %}
+{% for key in page.sections %}
+  {% assign sec = site.data.sections[key] %}
+  {% assign sp = list | where: "section", key %}
+  {% if key == "mother" %}{% assign sp = sp | sort: "series_order" %}{% endif %}
+  {% if sp.size > 0 %}
+  <h2 class="group-title" id="{{ key }}"><span class="zh">{{ sec.zh }}</span><span class="en">{{ sec.en }}</span> <small>{{ sp.size }}</small></h2>
+  <div class="cards">{% for post in sp %}{% include post-card.html post=post %}{% assign shown = shown | append: post.url | append: "|" %}{% endfor %}</div>
+  {% endif %}
+{% endfor %}
+{% else %}
 {% for s in site.data.series %}
   {% assign sp = list | where: "series", s[0] | sort: "series_order" %}
   {% if sp.size > 0 %}
@@ -11,6 +22,7 @@ wide: true
   <div class="cards">{% for post in sp %}{% include post-card.html post=post %}{% assign shown = shown | append: post.url | append: "|" %}{% endfor %}</div>
   {% endif %}
 {% endfor %}
+{% endif %}
 {% assign rest = "" | split: "" %}
 {% for post in list %}{% assign key = "|" | append: post.url | append: "|" %}{% unless shown contains key %}{% assign rest = rest | push: post %}{% endunless %}{% endfor %}
 {% if rest.size > 0 %}

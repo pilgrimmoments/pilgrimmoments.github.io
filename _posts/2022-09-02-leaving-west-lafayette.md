@@ -3,7 +3,8 @@ layout: post
 title: "搬离西拉法叶"
 title_en: "Leaving West Lafayette"
 category: updates
-date: 2023-03-17 23:43:37-04:00
+section: life
+date: 2022-09-02 12:00:00-04:00
 wp_id: 113
 has_en: true
 summary: "暂别西拉法叶：离别提醒我们在地上是寄居的客旅，渴慕那更美的家乡。"

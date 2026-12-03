@@ -3,6 +3,7 @@ layout: post
 title: "七年"
 title_en: "Seven Years"
 category: updates
+section: marriage
 date: 2026-12-01 01:01:00-05:00
 has_en: false
 source: wechat-moments

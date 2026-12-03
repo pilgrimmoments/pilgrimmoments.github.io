@@ -2,7 +2,7 @@
 layout: post
 title: "启示录20:11-15 白色大宝座"
 title_en: "Revelation 20:11–15: The Great White Throne"
-category: devotions
+category: reading
 date: 2021-07-28 12:23:19-04:00
 wp_id: 81
 has_en: true

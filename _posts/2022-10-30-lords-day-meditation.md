@@ -3,7 +3,7 @@ layout: post
 title: "主日默想"
 title_en: "A Lord’s Day Meditation"
 category: devotions
-date: 2023-03-17 23:42:18-04:00
+date: 2022-10-30 12:00:00-04:00
 wp_id: 111
 has_en: true
 summary: "主日聚会前对妻子说了个小秘密；耶稣也对教会说了一个小秘密：我爱你，为你舍命。"

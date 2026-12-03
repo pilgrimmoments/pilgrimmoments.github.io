@@ -3,6 +3,7 @@ layout: post
 title: "母亲节与恩洁受洗"
 title_en: "Mother's Day and Our Daughter's Baptism"
 category: updates
+section: life
 date: 2025-05-11 22:36:00-04:00
 has_en: false
 source: wechat-moments

@@ -3,7 +3,8 @@ layout: post
 title: "纪母亲归天家三周年"
 title_en: "Remembering My Mother: Three Years in Heaven"
 category: updates
-date: 2023-03-17 23:49:10-04:00
+section: mother
+date: 2022-01-02 12:00:00-05:00
 wp_id: 122
 has_en: true
 summary: "母亲回天家三年了。愿这出死入生的爱扶持我余生不为自己活，乃为主而活。"

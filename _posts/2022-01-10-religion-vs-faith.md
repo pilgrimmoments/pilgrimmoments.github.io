@@ -3,7 +3,7 @@ layout: post
 title: "宗教与信仰的区别"
 title_en: "Religion and Faith Are Not the Same"
 category: devotions
-date: 2023-03-17 23:47:38-04:00
+date: 2022-01-10 12:00:00-05:00
 wp_id: 119
 has_en: true
 summary: "信仰是造物主自上而下的启示；宗教是人自下而上的寻找；宗教可以暂时改变行为，却不能改变生命。"

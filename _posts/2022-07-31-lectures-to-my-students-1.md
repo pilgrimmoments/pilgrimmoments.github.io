@@ -3,7 +3,7 @@ layout: post
 title: "司布真《给传道人的忠告》2"
 title_en: "Spurgeon, Lectures to My Students (2)"
 category: reading
-date: 2023-03-17 23:44:33-04:00
+date: 2022-07-31 12:00:00-04:00
 wp_id: 114
 has_en: true
 summary: "司布真：神拣选有血有肉、会软弱的人作恩典的器皿，好叫他们能体恤受苦的群羊。"

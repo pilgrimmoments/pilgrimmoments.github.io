@@ -3,7 +3,7 @@ layout: post
 title: "巴刻《虔敬的奥秘》1"
 title_en: "Packer, The Mystery of Godliness (1)"
 category: reading
-date: 2023-03-17 23:46:06-04:00
+date: 2022-05-23 12:00:00-04:00
 wp_id: 117
 has_en: true
 summary: "好的要理问答像教导圣经一样，同时指明“是什么”和“不是什么”，真理在对比中更清晰。"

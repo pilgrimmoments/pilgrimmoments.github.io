@@ -2,7 +2,8 @@
 layout: post
 title: "爱是每天的选择"
 title_en: "Love Is a Daily Choice"
-category: devotions
+category: updates
+section: marriage
 date: 2020-10-25 23:27:00-04:00
 has_en: false
 source: wechat-moments

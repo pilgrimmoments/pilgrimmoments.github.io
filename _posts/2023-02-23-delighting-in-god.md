@@ -3,7 +3,7 @@ layout: post
 title: "以神为乐"
 title_en: "Delighting in God"
 category: devotions
-date: 2023-03-17 23:33:54-04:00
+date: 2023-02-23 12:00:00-05:00
 wp_id: 98
 has_en: true
 summary: "以神为乐，是从心里享受神在基督里完全接纳我这个事实，而不是以自己的服侍为乐。"

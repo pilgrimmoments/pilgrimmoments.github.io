@@ -3,6 +3,7 @@ layout: post
 title: "2019年复活节见证"
 title_en: "My Easter Testimony, 2019"
 category: updates
+section: life
 date: 2020-12-23 19:41:25-05:00
 wp_id: 46
 has_en: true

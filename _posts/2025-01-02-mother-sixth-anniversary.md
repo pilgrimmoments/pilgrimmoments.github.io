@@ -3,6 +3,7 @@ layout: post
 title: "纪念母亲归天家六周年——忆母亲之手"
 title_en: "Six Years Since Mother Went Home: Remembering Her Hands"
 category: updates
+section: mother
 date: 2025-01-02 22:10:00-05:00
 has_en: false
 source: wechat-moments

@@ -3,6 +3,7 @@ layout: post
 title: "迟到的婚礼一周年纪念"
 title_en: "A Belated First Wedding Anniversary"
 category: updates
+section: marriage
 date: 2020-12-20 20:00:00-05:00
 has_en: false
 source: wechat-moments

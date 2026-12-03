@@ -3,7 +3,7 @@ layout: post
 title: "何为复兴"
 title_en: "What Is Revival?"
 category: devotions
-date: 2023-03-17 23:40:51-04:00
+date: 2022-11-29 12:00:00-05:00
 wp_id: 108
 has_en: true
 summary: "归正式的复兴从教会自身的悔改与更新开始；没有已信群体的复兴，就没有未信群体的复兴。"
