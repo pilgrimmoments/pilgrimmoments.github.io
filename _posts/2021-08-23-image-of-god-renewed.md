@@ -10,7 +10,7 @@ telegram: false
 summary: "神起初照自己的形象造人，罪败坏了这形象；神借着基督在我们里面重新塑造，是全人全心的更新。"
 summary_en: "Sin defaced the image of God in us; in Christ God is renewing it — a renewal of the whole person."
 series: knowing-god
-series_order: 15
+series_order: 17
 tags: ["认识神", "巴刻", "诗篇", "罗马书"]
 ---
 

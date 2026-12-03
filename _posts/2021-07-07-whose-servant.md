@@ -11,7 +11,7 @@ summary: "做奴仆是羞耻抑或光荣，要看主人是谁。能做天地主�
 summary_en: "Whether servanthood is shame or glory depends on the master. To serve the Lord of heaven and earth is the highest honor."
 tags: ["认识神", "巴刻", "路加福音", "使徒行传", "诗篇"]
 series: knowing-god
-series_order: 10
+series_order: 12
 ---
 
 <div class="zh" markdown="1">

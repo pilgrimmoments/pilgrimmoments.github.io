@@ -10,7 +10,7 @@ summary: "母亲回天家三年了。愿这出死入生的爱扶持我余生不�
 summary_en: "Three years since my mother went home. May Christ's love that brings life out of death keep me living for Him, not for myself."
 tags: ["见证", "家庭", "苦难", "约伯记", "诗篇", "启示录"]
 series: mother
-series_order: 2
+series_order: 3
 image: /assets/img/wp/2023-03-img_9740.jpg
 ---
 

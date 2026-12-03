@@ -11,7 +11,7 @@ summary: "但以理的三个朋友说“即或不然”——这是全然交托�
 summary_en: "“But if not” — the faith of Daniel's friends, wholly entrusted to God; every “but” in Scripture marks a moment of God's sovereign grace."
 tags: ["认识神", "巴刻", "信心", "但以理书", "约伯记"]
 series: knowing-god
-series_order: 7
+series_order: 9
 ---
 
 <div class="zh" markdown="1">

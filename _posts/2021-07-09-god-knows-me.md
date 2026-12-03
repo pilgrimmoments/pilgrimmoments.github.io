@@ -11,7 +11,7 @@ summary: "人一生中最重要的不是我认识神，而是永生神认识我�
 summary_en: "What matters most is not that I know God but that he knows me — I am often weak; he is always faithful."
 tags: ["认识神", "巴刻", "约翰福音"]
 series: knowing-god
-series_order: 11
+series_order: 13
 ---
 
 <div class="zh" markdown="1">

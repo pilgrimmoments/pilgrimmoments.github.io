@@ -11,7 +11,7 @@ summary: "认识一个人需要对方愿意向我们敞开；认识神，也全�
 summary_en: "We know a person only as they open themselves to us; we know God only because he chooses to reveal himself."
 tags: ["认识神", "巴刻", "以弗所书", "约翰福音"]
 series: knowing-god
-series_order: 9
+series_order: 11
 ---
 
 <div class="zh" markdown="1">

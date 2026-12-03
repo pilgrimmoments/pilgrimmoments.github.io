@@ -10,7 +10,7 @@ summary: "死亡会终结一切人与人的纽带；唯有基督的爱超越血�
 summary_en: "Death ends every human bond; only Christ's love transcends blood, marriage, family and nationality."
 tags: ["家庭", "苦难"]
 series: mother
-series_order: 3
+series_order: 4
 image: /assets/img/wp/2023-03-img_9737.jpg
 ---
 

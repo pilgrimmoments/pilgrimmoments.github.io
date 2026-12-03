@@ -11,7 +11,7 @@ summary: "养儿方知父母恩。洗奶瓶洗到双手开裂，才想起妈妈�
 summary_en: "Only as a parent did I understand — my own cracked hands brought back my mother's hands, worn by a lifetime of labor."
 tags: ["家庭", "见证"]
 series: mother
-series_order: 4
+series_order: 5
 image: /assets/img/moments/2025-01-02-1.jpg
 ---
 

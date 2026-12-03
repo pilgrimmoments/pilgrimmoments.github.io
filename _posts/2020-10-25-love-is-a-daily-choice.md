@@ -1,0 +1,23 @@
+---
+layout: post
+title: "爱是每天的选择"
+title_en: "Love Is a Daily Choice"
+category: devotions
+date: 2020-10-25 23:27:00-04:00
+has_en: false
+source: wechat-moments
+telegram: false
+summary: "婚姻中的爱不是等对方先做好，而是在永恒的盟约里，每天选择舍己、接纳一个不完全的她和一个不完全的我。"
+summary_en: "Love in marriage doesn't wait for the other to go first; within a lifelong covenant it chooses each day to lay itself down and accept two imperfect people."
+tags: ["婚姻", "家庭", "以弗所书"]
+---
+
+<div class="zh" markdown="1">
+
+爱不是因为对方付出、她对我好而产生的，也不是要求她凡事先做好，我再去做应该做的事，更不是一有冲突先想她为什么这样那样，她为什么不能理解我。
+
+真正的爱是每天的选择，我跟妻子进入一个永恒的盟约，不在乎她每天如何，而是我选择爱她，舍己，接纳一个不完全的她，和一个不完全的我。每天我都常常需要向神悔改：主啊，我没有照着我应当爱你的程度来爱你，我也没有照我作为丈夫应当爱妻子的程度来爱盟盟，求你帮助我，赐给我更多像耶稣爱教会、为教会流血背十字架的爱心，让我能爱她，像我爱你一样。
+
+<p class="source-note">原发于微信朋友圈。</p>
+
+</div>

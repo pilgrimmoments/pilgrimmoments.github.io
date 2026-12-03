@@ -11,7 +11,7 @@ summary: "复活的基督仍在聚会中与我们同在，借着圣经亲口对�
 summary_en: "The risen Christ still meets with his gathered people, speaking through Scripture and opening our hearts by the Spirit."
 tags: ["认识神", "巴刻", "教会", "希伯来书", "马太福音"]
 series: knowing-god
-series_order: 8
+series_order: 10
 ---
 
 <div class="zh" markdown="1">

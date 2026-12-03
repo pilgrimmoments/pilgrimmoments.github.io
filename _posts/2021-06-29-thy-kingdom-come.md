@@ -10,7 +10,7 @@ summary: "像但以理一样为神的国祷告；认识神的人，必是为神�
 summary_en: "Praying for God's kingdom like Daniel; those who know God are people who pray for His glory."
 tags: ["认识神", "巴刻", "但以理书", "神的国", "祷告", "马太福音", "诗篇"]
 series: knowing-god
-series_order: 4
+series_order: 7
 image: /assets/img/posts/thy-kingdom-come.jpg
 image_credit_zh: "鲁本斯《但以理在狮子坑中》"
 image_credit: "Peter Paul Rubens, Daniel in the Lions' Den"
