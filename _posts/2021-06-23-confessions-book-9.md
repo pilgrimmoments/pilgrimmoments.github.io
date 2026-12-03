@@ -17,7 +17,6 @@ image_credit: "Photo: Unsplash"
 ---
 
 <div class="zh" markdown="1">
-
 《忏悔录》卷九中，奥古斯丁纪念他伟大的母亲的离世，实在让我震撼。他的母亲不仅在生活中真实的活出了神谦卑忠心的婢女的形象，更是天天为儿子和她身边的人流泪祷告，神就真的恩待了她，甚至超过了她所求的，让她所爱的人们都蒙恩得救。如今她就坦然的面对死亡，因为她在地上已经再无所求，只等候得赎的日子来到。
 
 耶稣基督死在十字架上前，他把母亲交托给了约翰。基督自己放弃了服侍、照顾母亲的机会，却借着死，赐恩、服侍了万人的母亲。
@@ -26,7 +25,7 @@ image_credit: "Photo: Unsplash"
 
 就像基督被取去，失去了服侍他自己母亲的机会，却是为了多人的母亲的福泽，神也取去我这孝敬母亲的福分，是预备我效法基督，服侍多人的父亲、母亲吗？主啊，我愿意，因为你以为我做了榜样，你忠心的仆人、婢女们也为我做了这信心的榜样，因为你顾念我们，思念我们不过是尘土，愿你深如汪洋的救恩显明在那些我所挂念的人身上，好叫你的仆人得安慰，坦然撇下一切跟从那淌着鲜血的十架窄路，为中华大地上你的儿女们献上自己。“谁是我的母亲？谁是我的弟兄？凡遵行我天父旨意的人，就是我的弟兄姐妹和母亲了。” 那就是基督为之死、为之复活的教会，那就是他呼召我死去的地方，好叫他的生显明在多人的身上。
 
-—— 摘录《忏悔录》：
+<div class="excerpt" markdown="1">
 
 我合上了她的眼睛，一种无边无际的忧伤涌上我的心头，就要化为眼泪漫溢而出。但在内心的强烈阻止下，我的眼睛截住了泪水的流淌，我站立在那里，两眼无泪。这种内心的折磨真是叫我痛苦。
 
@@ -38,10 +37,12 @@ image_credit: "Photo: Unsplash"
 
 遗体被抬到墓地，我在去与回的过程中始终没有掉一滴泪水。那时按照当地的习俗，遗体在真正下葬前被放置在墓边。我们为她献上了赎罪的祭品，同时向你长篇地祈祷。在那些祈祷中我没有哭泣。然而那一整天，我都因为内心深藏的伤痛而深感心情沉重。在内心的痛苦中，我以我自己的方式乞求你医好我的疼痛。但是你却不肯。我猜想，那是因为你有意要用这种考验使我牢牢记住。
 
+<p class="src" markdown="span">奥古斯丁《忏悔录》卷九</p>
+
+</div>
 </div>
 
 <div class="en" markdown="1">
-
 In Book 9 of the *Confessions*, Augustine's account of his great mother's death truly moved me. His mother not only lived out the life of God's humble and faithful handmaid; every day she also prayed with tears for her son and those around her. And God truly was gracious to her, beyond what she asked: the people she loved received grace and were saved. So she could face death calmly, for she had nothing left to ask for on earth and only waited for the day of her redemption.
 
 Before Jesus Christ died on the cross, He entrusted His mother to John. Christ gave up His own opportunity to serve and care for His mother, yet through His death He gave grace to, and served, the mothers of all people.
@@ -50,7 +51,7 @@ God has also been gracious to me through my mother. He truly showed kindness to 
 
 Just as Christ was taken away and lost the opportunity to serve His own mother, yet it was for the blessing of many mothers, has God also taken away my blessing of honoring my mother to prepare me to follow Christ and serve many fathers and mothers? Lord, I am willing, for You have set me an example, and Your faithful servants and handmaids have set me this example of faith. You remember our frame; You remember that we are dust. May Your salvation, deep as the ocean, be shown to those I care about, so that Your servant may be comforted and boldly leave everything to follow the narrow, blood-stained way of the cross, offering himself for Your children in the land of China. "Who is my mother? and who are my brethren?… whosoever shall do the will of my Father which is in heaven, the same is my brother, and sister, and mother." That is the church for which Christ died and rose again. That is the place where He calls me to die, so that His life may be revealed in many.
 
-**From the *Confessions*, Book 9** *(my English rendering of the Chinese edition I was reading)*
+<div class="excerpt" markdown="1">
 
 I closed her eyes, and a boundless sorrow welled up in my heart and was about to overflow in tears. But at the strong command of my mind, my eyes held back the flow, and I stood there with dry eyes. This inner struggle was agony to me.
 
@@ -62,4 +63,7 @@ Meanwhile, in another suitable part of the house, I discussed with some friends 
 
 When the body was carried to the grave, I did not shed a single tear going or returning. According to the local custom, the body was laid beside the grave before burial, and we offered prayers to You at length. In those prayers I did not weep. But all that day I was heavy-hearted with a hidden grief. In my pain I begged You, in my own way, to heal my sorrow. But You would not. I suppose it was because You meant this trial to fix itself firmly in my memory.
 
+<p class="src" markdown="span">Augustine, *Confessions*, Book 9 *(my English rendering of the Chinese edition I was reading)*</p>
+
+</div>
 </div>

@@ -15,6 +15,7 @@ image_credit: "Caravaggio, Conversion on the Way to Damascus (c. 1601)"
 ---
 
 <div class="zh" markdown="1">
+<div class="excerpt" markdown="1">
 
 我们有这样温暖的记忆吗？
 
@@ -22,13 +23,13 @@ image_credit: "Caravaggio, Conversion on the Way to Damascus (c. 1601)"
 
 这个蒙福的人将一切都归诸上帝的恩典。1。他把自己的蒙召归因于上帝的恩典，2.他把使徒的职分归因于上帝的恩典，3.他把这份托付之下所有的殷勤劳苦也都归因于上帝的恩典。
 
-—摘录班扬《丰盛的恩典》
+<p class="src" markdown="span">班扬（John Bunyan）《丰盛的恩典》</p>
 
+</div>
 </div>
 
 <div class="en" markdown="1">
-
-**From John Bunyan** *(my English rendering of the Chinese edition I was reading)*
+<div class="excerpt" markdown="1">
 
 Do we have such a warm memory?
 
@@ -36,4 +37,7 @@ In his letter to the Corinthians, Paul tells us that what he had become, he beca
 
 This blessed man ascribed everything to the grace of God: 1. his calling; 2. his apostleship; 3. all the diligent labor he gave under that charge.
 
+<p class="src" markdown="span">John Bunyan, *Grace Abounding* *(my English rendering of the Chinese edition I was reading)*</p>
+
+</div>
 </div>

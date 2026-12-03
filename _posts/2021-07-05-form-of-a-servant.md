@@ -14,6 +14,13 @@ image_hero: false
 ---
 
 <div class="zh" markdown="1">
+<div class="scripture" markdown="1">
+
+他们来到迦百农。耶稣在屋里问门徒说：“你们在路上议论的是什么？”门徒不作声，因为他们在路上彼此争论谁为大。耶稣坐下，叫十二个门徒来，说：“若有人愿意作首先的，他必作众人末后的，作众人的用人。”于是领过一个小孩子来，叫他站在门徒中间，又抱起他来，对他们说：“凡为我名接待一个像这小孩子的，就是接待我；凡接待我的，不是接待我，乃是接待那差我来的。”
+
+<p class="ref" markdown="span">马可福音 9:33-37 和合本</p>
+
+</div>
 
 在马可福音9:33-37中，耶稣基督告诉我们：我们的身份不是像门徒一开始所想一样，坐高位、掌权柄才是尊贵；而是神先拣选我们、使我们成为至高神的儿女，我们就成为了尊贵，并且这尊贵是体现在我们忠心地做义的奴仆（罗马书6:18）和神的奴仆（罗马书6:22）上的，好像基督自己一样。
 
@@ -24,10 +31,16 @@ image_hero: false
 求神赐我忠心爱神、虚己服侍的心，不爱人的荣耀和夸赞，而单单爱慕我主再来时候的喜悦：“你这又良善又忠心的仆人，你在不多的事上有忠心，我要把许多事派你管理；可以进来享受你主人的快乐” (马太福音25:21）。
 
 ![](/assets/img/wp/2021-07-img_6031.jpg)
-
 </div>
 
 <div class="en" markdown="1">
+<div class="scripture" markdown="1">
+
+And he came to Capernaum: and being in the house he asked them, What was it that ye disputed among yourselves by the way? But they held their peace: for by the way they had disputed among themselves, who should be the greatest. And he sat down, and called the twelve, and saith unto them, If any man desire to be first, the same shall be last of all, and servant of all. And he took a child, and set him in the midst of them: and when he had taken him in his arms, he said unto them, Whosoever shall receive one of such children in my name, receiveth me: and whosoever shall receive me, receiveth not me, but him that sent me.
+
+<p class="ref" markdown="span">Mark 9:33–37</p>
+
+</div>
 
 In Mark 9:33–37, Jesus Christ tells us that our identity is not what the disciples first thought, that honor means sitting in high places and holding power. Rather, God first chose us and made us children of the Most High, and so we have been made honorable. And this honor shows itself in our faithfully being "servants of righteousness" (Romans 6:18) and "servants to God" (Romans 6:22), just like Christ Himself.
 
@@ -38,5 +51,4 @@ So, having first set us the example, Christ taught His disciples: "But it shall 
 May God give me a heart that faithfully loves Him and serves with self-emptying humility, not loving the glory and praise of men, but longing only for my Lord's delight when He comes again: "Well done, thou good and faithful servant: thou hast been faithful over a few things, I will make thee ruler over many things: enter thou into the joy of thy lord" (Matthew 25:21).
 
 ![](/assets/img/wp/2021-07-img_6031.jpg)
-
 </div>

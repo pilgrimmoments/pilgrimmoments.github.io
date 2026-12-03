@@ -14,10 +14,9 @@ image_hero: false
 ---
 
 <div class="zh" markdown="1">
-
 路易斯这种对于往古的热爱正造就了他跨越时代的思考高度，古人亦云：以古为鉴，可知兴替。而如今的教育和宣传（无论中国美国）都将对于历史反思的教导和训练踢出校门，以至于忘记了（或者说从未反思过）国有经济铁饭碗的现代中国人今天亦发出图中的社论。近代如此，更何况更久远的中国五千年苦等明君的思想泡沫与当下现状的反思呢？
 
-引路易斯《论时代的分期》：
+<div class="excerpt" markdown="1">
 
 也许有人会担心，这样爱往古，是否会自织罗网固步自封？这个问题，路易斯想过。得出的答案截然相反，恰巧是与时俱进不知往古的人，才最有可能自织罗网固步自封：
 
@@ -25,15 +24,17 @@ image_hero: false
 
 换句话说，也许只有藉助古人，我们才有可能反观现代之固陋（provincialism），才能反思现代性。
 
-![](/assets/img/wp/2022-12-img_8841.jpg)
+<p class="src" markdown="span">路易斯（C. S. Lewis）《论时代的分期》</p>
 
 </div>
 
-<div class="en" markdown="1">
+![](/assets/img/wp/2022-12-img_8841.jpg)
+</div>
 
+<div class="en" markdown="1">
 C. S. Lewis's love for the past is exactly what gave his thinking its height across the ages. As an old Chinese saying goes, "Take history as a mirror, and you will understand the rise and fall of nations." Yet today's education and propaganda, in China and America alike, have kicked the teaching and practice of reflecting on history out of the schools. So people forget, or have never reflected on, the past, as with the editorial in the picture from modern China, a country whose people long relied on the "iron rice bowl" of the state economy. If that is true of recent history, how much more of the five-thousand-year Chinese habit of waiting in hope for a wise ruler, and of reflecting on where we are now?
 
-**From C. S. Lewis, *De Descriptione Temporum*** (1954) *(summarized in my own words)*
+<div class="excerpt" markdown="1">
 
 Someone might worry that loving the past like this means tying ourselves up in our own net and refusing to move forward. Lewis considered this and reached the opposite conclusion: it is precisely those who keep up with the times but know nothing of the past who are most likely to be bound.
 
@@ -41,6 +42,9 @@ As the psychologists teach us, Lewis says, in an individual's life it is not the
 
 In other words, perhaps only with the help of the ancients can we look back on the narrowness of our own age, its provincialism, and reflect on modernity.
 
-![](/assets/img/wp/2022-12-img_8841.jpg)
+<p class="src" markdown="span">C. S. Lewis, *De Descriptione Temporum* (1954) *(summarized in my own words)*</p>
 
+</div>
+
+![](/assets/img/wp/2022-12-img_8841.jpg)
 </div>

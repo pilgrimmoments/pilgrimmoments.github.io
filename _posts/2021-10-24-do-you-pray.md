@@ -15,21 +15,25 @@ image_credit: "Jean-François Millet, The Angelus (1857–59)"
 ---
 
 <div class="zh" markdown="1">
+<div class="excerpt" markdown="1">
 
 不要害怕，即便你的祈祷不是很流畅。，因为耶稣能理解你。 母亲们理解她们孩子的第一声咿呀学语，我们可称颂的救主耶稣也明白一声叹息的意思。 不要因为没有立即得到答复而绝望。 如果你在说话，耶稣就在听。 如果他推迟回答，那是有充分理由的，也许是为了确保你是认真的。 祈祷吧，回应就会到来。 虽然需要一段时间，但请继续等待。 他的回应会来的。
 
 如果你真的想得救，请记住我在这里说的话。 照着它去做——诚实地、全心全意地祷告——你就会得救。
 
-——莱尔
+<p class="src" markdown="span">莱尔（J. C. Ryle）</p>
 
+</div>
 </div>
 
 <div class="en" markdown="1">
+<div class="excerpt" markdown="1">
 
-**From J. C. Ryle, *A Call to Prayer* ("Do You Pray?")** (1867)
+Do not be afraid because your prayers are not very fluent. Jesus can understand you. Just as a mother understands the first babblings of her infant, so does the blessed Saviour understand sinners. He can read a sigh, and see a meaning in a groan. Do not despair because you do not get an answer immediately. While you are speaking, Jesus is listening. If He delays an answer, it is only for wise reasons, and to try if you are in earnest. Pray on, and the answer will surely come. Though it tarry, wait for it. It will surely come at last.
 
-> "Do not be afraid because your prayers are not very fluent. Jesus can understand you. Just as a mother understands the first babblings of her infant, so does the blessed Saviour understand sinners. He can read a sigh, and see a meaning in a groan. Do not despair because you do not get an answer immediately. While you are speaking, Jesus is listening. If He delays an answer, it is only for wise reasons, and to try if you are in earnest. Pray on, and the answer will surely come. Though it tarry, wait for it. It will surely come at last."
+If you really want to be saved, remember the advice I have given you this day. Act upon it honestly and heartily, and you shall be saved.
 
-> "If you really want to be saved, remember the advice I have given you this day. Act upon it honestly and heartily, and you shall be saved."
+<p class="src" markdown="span">J. C. Ryle, *A Call to Prayer* (“Do You Pray?”), 1867</p>
 
+</div>
 </div>

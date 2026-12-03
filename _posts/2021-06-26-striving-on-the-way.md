@@ -14,14 +14,25 @@ image_hero: false
 ---
 
 <div class="zh" markdown="1">
-
 ![](/assets/img/wp/2021-06-img_0016.jpg)
 
-律法和先知到约翰为止，从此　神国的福音传开了，人人努力要进去。 (路加福音16:16 和合本)
+<div class="scripture" markdown="1">
+
+律法和先知到约翰为止，从此　神国的福音传开了，人人努力要进去。
+
+<p class="ref" markdown="span">路加福音16:16 和合本</p>
+
+</div>
 
 耶稣劝勉我们天国是努力进的，努力的人就得着了。那我们如何努力呢？朝哪里努力呢？靠什么努力呢？犹大书给了我们答案：
 
-亲爱的弟兄啊，你们却要在至圣的真道上造就自己，在圣灵里祷告， 保守自己常在　神的爱中，仰望我们主耶稣基督的怜悯，直到永生。 (犹大书1:20-21 和合本)
+<div class="scripture" markdown="1">
+
+亲爱的弟兄啊，你们却要在至圣的真道上造就自己，在圣灵里祷告， 保守自己常在　神的爱中，仰望我们主耶稣基督的怜悯，直到永生。
+
+<p class="ref" markdown="span">犹大书1:20-21 和合本</p>
+
+</div>
 
 在这里，犹大（耶稣的弟弟）首先告诉我们作为基督徒努力的方向是在至圣的真道上造就自己，就是借着神话语的喂养，读经，灵修，默想，背诵，反复咀嚼消化神的话语，使神的话语成为我们生命的源泉，行事为人的准则，“心意更新而变化，查验神在圣经中启示给我们的他善良纯全可喜悦的旨意”，好叫我们属灵的身体长大，膀臂有力，长成基督的身量。
 
@@ -32,18 +43,28 @@ image_hero: false
 最后第三点安慰我们说基督徒这样的操练不是道德主义式的个人努力，更不是形式主义的自我提升，而我们是靠着基督的能力、拯救和恩典，来与圣洁的神相交。我们能进入这至圣所的道路是基督以他的宝血所铺成的，并且我们得洁净进入至圣所的权柄是基督照他的怜悯所赐的，并且我们来朝见神的力量是基督复活的新生命所给予的。所以我们当天天仰望基督的恩典，求他加给我们力量，让我们能把下垂的手，发酸的腿挺起来，一路快跑跟随他～
 
 弟兄姐妹们，我们还等什么呢？基督已经为我们死了又复活过来，又赐给我们他的灵住在我们心里。旅途的地图已经为我们预备好，军装和福音的鞋已经为我们穿戴整齐，让我们这周末继续我们这条天路的旅途，向着神的国度和标杆直跑呀！冲！
-
 </div>
 
 <div class="en" markdown="1">
-
 ![](/assets/img/wp/2021-06-img_0016.jpg)
 
-> "The law and the prophets were until John: since that time the kingdom of God is preached, and every man presseth into it." (Luke 16:16)
+<div class="scripture" markdown="1">
+
+The law and the prophets were until John: since that time the kingdom of God is preached, and every man presseth into it.
+
+<p class="ref" markdown="span">Luke 16:16</p>
+
+</div>
 
 Jesus urges us that the kingdom of heaven is entered by striving, and those who strive lay hold of it. So how do we strive? Toward what? And by what power? The book of Jude gives us the answer:
 
-> "But ye, beloved, building up yourselves on your most holy faith, praying in the Holy Ghost, keep yourselves in the love of God, looking for the mercy of our Lord Jesus Christ unto eternal life." (Jude 20–21)
+<div class="scripture" markdown="1">
+
+But ye, beloved, building up yourselves on your most holy faith, praying in the Holy Ghost, keep yourselves in the love of God, looking for the mercy of our Lord Jesus Christ unto eternal life.
+
+<p class="ref" markdown="span">Jude 20–21</p>
+
+</div>
 
 Here Jude, the brother of Jesus, first tells us the direction of a Christian's striving: building ourselves up on our most holy faith. That means being fed by God's Word: reading the Bible, devotions, meditation, memorization, chewing over and digesting God's Word again and again, so that it becomes the source of our life and the rule for how we live. "Be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God," revealed to us in Scripture, so that our spiritual bodies grow, our arms grow strong, and we come to the stature of Christ.
 
@@ -54,5 +75,4 @@ Second, keeping ourselves in the love of God the Father means guarding our heart
 Third, Jude comforts us that this kind of Christian training is not moralistic self-effort, still less formalistic self-improvement. Rather, we have fellowship with the holy God by Christ's power, salvation and grace. The way by which we enter the Most Holy Place was paved by Christ with His precious blood; our right to be cleansed and enter the Most Holy Place is given by Christ according to His mercy; and the strength to come before God is given by Christ's resurrection life. So we should look to Christ's grace every day and ask Him to strengthen us, so that we can "lift up the hands which hang down, and the feeble knees," and run after Him all the way!
 
 Brothers and sisters, what are we waiting for? Christ has died for us and risen again, and has given us His Spirit to dwell in our hearts. The map for the journey has been prepared for us; the armour and the shoes of the gospel are on. Let's continue our pilgrim journey this weekend and run straight toward God's kingdom and the mark. Let's go!
-
 </div>
