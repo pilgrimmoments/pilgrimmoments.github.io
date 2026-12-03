@@ -1,0 +1,154 @@
+---
+layout: default
+title: 蒙召之路 · The Road of Calling
+permalink: /calling/
+description: 曲浩正与张盟一家蒙召全职服事的见证与心路历程，从2014年来到普渡，到2026年搬到大溪城。
+---
+<style>
+.cp-hero{text-align:center;padding:4px 0 34px;border-bottom:1px solid var(--line);margin-bottom:40px}
+.cp-kicker{color:var(--accent);font-size:13px;letter-spacing:.3em;margin:0 0 10px}
+.cp-hero h1{font-family:var(--serif);color:var(--heading);font-size:38px;line-height:1.3;margin:0 0 12px;letter-spacing:.06em}
+.cp-hero .cp-sub{font-size:17px;color:#777;margin:0}
+.cp-hero .cp-by{font-size:14.5px;color:var(--muted);margin:14px 0 0}
+.cp-hero .cp-en{display:block;font-size:14.5px;color:#777;margin-top:12px}
+.cp-grid{display:grid;grid-template-columns:230px minmax(0,1fr);gap:56px;align-items:start}
+.cp-tl{position:sticky;top:76px;max-height:calc(100vh - 96px);overflow:auto;scrollbar-width:none}
+.cp-tl::-webkit-scrollbar{display:none}
+.cp-now{padding:0 0 18px 24px;margin-bottom:6px;border-bottom:1px solid var(--line)}
+.cp-now-date{display:block;font-family:var(--serif);font-size:30px;font-weight:700;color:var(--heading);line-height:1.2;transition:opacity .25s}
+.cp-now-label{display:block;font-size:14.5px;color:var(--accent-dark);margin-top:4px;transition:opacity .25s}
+.cp-now.swap .cp-now-date,.cp-now.swap .cp-now-label{opacity:0}
+.cp-list-wrap{position:relative;padding-top:12px}
+.cp-rail{position:absolute;left:7px;top:22px;bottom:22px;width:2px;background:var(--line)}
+.cp-rail-fill{position:absolute;left:0;top:0;width:100%;height:0;background:var(--accent);transition:height .35s ease}
+.cp-tl ol{list-style:none;margin:0;padding:0}
+.cp-tl li a{position:relative;display:block;padding:7px 0 7px 26px;color:#9a9a9a;line-height:1.35;transition:color .25s}
+.cp-tl li a::before{content:"";position:absolute;left:3px;top:12px;width:10px;height:10px;border-radius:50%;background:#fff;border:2px solid #d4d4d4;transition:all .25s;z-index:1}
+.cp-date{display:block;font-size:12.5px;letter-spacing:.04em}
+.cp-label{display:block;font-size:14.5px}
+.cp-tl li.past a{color:#666}
+.cp-tl li.past a::before{border-color:var(--accent);background:var(--accent)}
+.cp-tl li.active a{color:var(--heading)}
+.cp-tl li.active .cp-label{font-weight:700}
+.cp-tl li.active a::before{border-color:var(--accent);background:#fff;box-shadow:0 0 0 4px rgba(19,196,165,.2);transform:scale(1.15)}
+.cp-tl li a:hover{color:var(--accent-dark)}
+.cp-progress{display:none}
+.cp-story{max-width:700px;font-size:17.5px;line-height:1.95}
+.cp-story p{margin:0 0 1.15em}
+.cp-part{margin:56px 0 8px}
+.cp-story .cp-part:first-child{margin-top:0}
+.cp-part h2{font-family:var(--serif);color:var(--heading);font-size:26px;line-height:1.4;margin:0;padding-bottom:10px;border-bottom:2px solid var(--accent);display:inline-block}
+.cp-sec{scroll-margin-top:80px}
+.cp-sec h3{font-family:var(--serif);color:var(--heading);font-size:20px;margin:2em 0 .6em}
+.cp-story blockquote{margin:1.3em 0;padding:4px 0 4px 20px;border-left:3px solid var(--accent);color:#555;font-family:var(--serif)}
+.cp-story blockquote p:last-child{margin-bottom:0}
+.cp-story table{width:100%;border-collapse:collapse;margin:1em 0 1.4em;font-size:15.5px;line-height:1.6}
+.cp-story th,.cp-story td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+.cp-story th{color:var(--heading);border-bottom:2px solid #ddd}
+.cp-story ol,.cp-story ul{padding-left:1.4em;margin:0 0 1.2em}
+.cp-story li{margin:.2em 0}
+.cp-story em{color:#777}
+.cp-end{margin:48px 0 0;padding-top:22px;border-top:1px solid var(--line);font-size:15px;color:#777}
+@media (max-width:860px){
+  .cp-hero h1{font-size:29px}
+  .cp-grid{display:block}
+  .cp-tl{position:sticky;top:54px;z-index:5;max-height:none;overflow:visible;background:rgba(255,255,255,.97);margin:0 -64px 22px;padding:10px 64px 0;border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+  .cp-now{display:flex;align-items:baseline;gap:10px;padding:0 0 8px;margin:0;border:0;cursor:pointer}
+  .cp-now-date{font-size:19px}
+  .cp-now-label{margin:0;font-size:14px}
+  .cp-now::after{content:"▾";margin-left:auto;color:var(--muted);font-size:13px}
+  .cp-tl.open .cp-now::after{content:"▴"}
+  .cp-list-wrap{display:none;max-height:60vh;overflow:auto;padding:4px 0 10px}
+  .cp-tl.open .cp-list-wrap{display:block}
+  .cp-progress{display:block;height:3px;margin:0 -64px;background:var(--line)}
+  .cp-progress span{display:block;height:100%;width:0;background:var(--accent);transition:width .2s}
+  .cp-story{font-size:17px}
+}
+@media (max-width:700px){
+  .cp-tl{margin:0 -20px 20px;padding:10px 20px 0}
+  .cp-progress{margin:0 -20px}
+}
+</style>
+
+<div class="cp">
+  <header class="cp-hero">
+    <p class="cp-kicker">见 证 · TESTIMONY</p>
+    <h1>蒙召之路</h1>
+    <p class="cp-sub">我们的见证与心路历程（2014–2026）</p>
+    <p class="cp-by">曲浩正、张盟 · 2026年11月，于大溪城</p>
+    <span class="en cp-en">This page is currently available in Chinese only. An English version is coming.</span>
+  </header>
+
+  <div class="cp-grid">
+    <aside class="cp-tl" aria-label="时间线">
+      <div class="cp-now" role="button" tabindex="0" aria-label="展开时间线">
+        <span class="cp-now-date">2014</span>
+        <span class="cp-now-label">来到普渡</span>
+      </div>
+      <div class="cp-list-wrap">
+        <div class="cp-rail"><div class="cp-rail-fill"></div></div>
+        <ol>
+{{TIMELINE}}
+        </ol>
+      </div>
+      <div class="cp-progress"><span></span></div>
+    </aside>
+
+    <article class="cp-story">
+{{STORY}}
+      <p class="cp-end">谢谢你读到这里。若你愿意与我们同行、为我们代祷，欢迎<a href="/subscribe/">订阅我们的近况</a>。</p>
+    </article>
+  </div>
+</div>
+
+<script>
+(function(){
+  var secs=[].slice.call(document.querySelectorAll('.cp-sec'));
+  var items=[].slice.call(document.querySelectorAll('.cp-tl li'));
+  var order=items.map(function(li){return li.getAttribute('data-ms')});
+  var tl=document.querySelector('.cp-tl'),now=document.querySelector('.cp-now');
+  var nd=now.querySelector('.cp-now-date'),nl=now.querySelector('.cp-now-label');
+  var fill=document.querySelector('.cp-rail-fill'),bar=document.querySelector('.cp-progress span');
+  var story=document.querySelector('.cp-story');
+  var nav=document.querySelector('.topnav');
+  function fixTop(){if(nav&&window.innerWidth<=860)tl.style.top=nav.offsetHeight+'px';else tl.style.top=''}
+  fixTop();
+  // anchor ids on the first section of each milestone
+  var seen={};
+  secs.forEach(function(s){var m=s.getAttribute('data-ms');if(!seen[m]){seen[m]=1;s.id=m}});
+  var current=null;
+  function setActive(ms){
+    if(ms===current)return;current=ms;
+    var idx=order.indexOf(ms);
+    items.forEach(function(li,i){li.classList.toggle('active',i===idx);li.classList.toggle('past',i<idx)});
+    var li=items[idx];
+    now.classList.add('swap');
+    setTimeout(function(){
+      nd.textContent=li.querySelector('.cp-date').textContent;
+      nl.textContent=li.querySelector('.cp-label').textContent;
+      now.classList.remove('swap');
+    },160);
+    var first=items[0].offsetTop,last=items[items.length-1].offsetTop;
+    fill.style.height=(last>first?((li.offsetTop-first)/(last-first))*100:0)+'%';
+    if(window.innerWidth>860){
+      var box=tl.getBoundingClientRect(),r=li.getBoundingClientRect();
+      if(r.top<box.top+80||r.bottom>box.bottom-20)tl.scrollTop+=r.top-box.top-box.height/2;
+    }
+  }
+  function onScroll(){
+    var line=window.innerHeight*0.35,pick=secs[0];
+    for(var i=0;i<secs.length;i++){if(secs[i].getBoundingClientRect().top<=line)pick=secs[i];else break}
+    setActive(pick.getAttribute('data-ms'));
+    var r=story.getBoundingClientRect(),total=r.height-window.innerHeight*0.6;
+    bar.style.width=Math.max(0,Math.min(1,(-r.top+window.innerHeight*0.35)/total))*100+'%';
+  }
+  var ticking=false;
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(function(){onScroll();ticking=false})}},{passive:true});
+  window.addEventListener('resize',function(){fixTop();onScroll()});
+  function toggle(){if(window.innerWidth<=860)tl.classList.toggle('open')}
+  now.addEventListener('click',toggle);
+  now.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}});
+  items.forEach(function(li){li.querySelector('a').addEventListener('click',function(){tl.classList.remove('open')})});
+  onScroll();
+})();
+</script>
