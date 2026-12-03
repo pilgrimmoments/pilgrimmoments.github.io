@@ -9,6 +9,8 @@ has_en: true
 summary: "白色大宝座前，信徒的生命也要被展开：只想“仅仅得救”的信心，很难说是真信心。"
 summary_en: "Before the great white throne, believers' lives will be opened too; a faith that only wants to \"just get in\" is hardly true faith."
 tags: ["启示录", "审判", "哥林多前书", "马太福音", "莱尔", "圣洁"]
+series: revelation
+series_order: 8
 image: /assets/img/posts/great-white-throne.jpg
 image_credit_zh: "约翰·马丁《最后的审判》(1853)"
 image_credit: "John Martin, The Last Judgement (1853)"

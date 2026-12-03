@@ -11,7 +11,7 @@ summary: "启示录以邀请结束：口渴的人都当来，白白取生命的�
 summary_en: "Revelation ends with an invitation: let the thirsty come and drink freely. Amen — come, Lord Jesus!"
 tags: ["启示录", "周毕克", "约翰福音", "腓立比书"]
 series: revelation
-series_order: 10
+series_order: 11
 ---
 
 <div class="zh" markdown="1">

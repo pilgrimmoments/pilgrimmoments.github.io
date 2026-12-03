@@ -11,7 +11,7 @@ summary: "伊甸园没有城墙，新耶路撒冷却有坚不可摧的城墙—�
 summary_en: "Eden had no walls; the New Jerusalem has unbreachable ones — in the second Adam we are safer than the first Adam ever was."
 tags: ["启示录", "周毕克", "创世记", "诗篇"]
 series: revelation
-series_order: 8
+series_order: 9
 ---
 
 <div class="zh" markdown="1">

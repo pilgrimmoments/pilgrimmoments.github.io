@@ -11,7 +11,7 @@ summary: "基路伯把守生命树的道路；唯有被钉十字架的救主，�
 summary_en: "Cherubim guarded the way to the tree of life; only the crucified Savior reopened the way to paradise."
 tags: ["启示录", "周毕克", "创世记", "希伯来书", "路加福音"]
 series: revelation
-series_order: 9
+series_order: 10
 ---
 
 <div class="zh" markdown="1">
