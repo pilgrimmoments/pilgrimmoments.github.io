@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "司布真讲道集-What’s Faith and how to obtain it?"
+title: "司布真讲道：什么是信心？如何得着信心？"
 title_en: "Spurgeon: What Is Faith and How to Obtain It?"
 category: reading
 date: 2022-11-06 20:58:44-05:00
