@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "司布真《给我学生的讲座》1"
+title: "司布真《给传道人的忠告》1"
 title_en: "Notes on Lectures to My Students (1)"
 category: reading
 date: 2023-03-17 23:44:33-04:00
