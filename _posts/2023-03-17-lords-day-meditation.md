@@ -9,6 +9,8 @@ has_en: true
 summary: "主日聚会前对妻子说了个小秘密；耶稣也对教会说了一个小秘密：我爱你，为你舍命。"
 summary_en: "Before Sunday worship I told my wife a little secret; Jesus told His church one too: I love you, and I gave My life for you."
 tags: ["婚姻", "敬拜", "教会"]
+image: /assets/img/wp/2023-03-img_9738.jpg
+image_hero: false
 ---
 
 <div class="zh" markdown="1">

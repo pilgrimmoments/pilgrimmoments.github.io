@@ -9,6 +9,8 @@ has_en: true
 summary: "神儿女的尊贵在于做神的奴仆；基督甘愿“被开通耳朵”，永远在父家为奴。"
 summary_en: "The dignity of God's children is to be His servants; Christ willingly had His ear \"opened,\" to serve in the Father's house forever."
 tags: ["马可福音", "腓立比书", "诗篇", "马太福音", "罗马书", "出埃及记"]
+image: /assets/img/wp/2021-07-img_6031.jpg
+image_hero: false
 ---
 
 <div class="zh" markdown="1">

@@ -9,6 +9,8 @@ has_en: true
 summary: "路易斯：束缚我们的不是记得的过去，而是被遗忘的过去；借着古人，才能反观现代的狭隘。"
 summary_en: "C. S. Lewis: it is not the remembered past that enslaves us, but the forgotten one; the ancients help us see our modern provincialism."
 tags: ["路易斯"]
+image: /assets/img/wp/2022-12-img_8841.jpg
+image_hero: false
 ---
 
 <div class="zh" markdown="1">

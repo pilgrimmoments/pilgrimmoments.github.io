@@ -9,6 +9,8 @@ has_en: true
 summary: "暂别西拉法叶：离别提醒我们在地上是寄居的客旅，渴慕那更美的家乡。"
 summary_en: "Leaving West Lafayette: partings remind us we are pilgrims on earth, longing for a better country."
 tags: ["家庭", "希伯来书"]
+image: /assets/img/wp/2023-03-img_9739.jpg
+image_hero: false
 ---
 
 <div class="zh" markdown="1">

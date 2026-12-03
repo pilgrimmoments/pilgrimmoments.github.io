@@ -9,6 +9,8 @@ has_en: true
 summary: "天国是努力进的；犹大书告诉我们往哪里努力、靠什么努力：在真道上造就自己、在圣灵里祷告、守在神的爱中、仰望基督的怜悯。"
 summary_en: "The kingdom is entered by striving; Jude shows how: build yourselves up in the faith, pray in the Spirit, keep yourselves in God's love, look for Christ's mercy."
 tags: ["犹大书", "路加福音", "罗马书", "马太福音", "祷告"]
+image: /assets/img/wp/2021-06-img_0016.jpg
+image_hero: false
 ---
 
 <div class="zh" markdown="1">

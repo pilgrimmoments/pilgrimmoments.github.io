@@ -9,6 +9,8 @@ has_en: true
 summary: "以神为乐，是从心里享受神在基督里完全接纳我这个事实，而不是以自己的服侍为乐。"
 summary_en: "Delighting in God means truly enjoying, from the heart, that He fully accepts me in Christ, not delighting in my own service."
 tags: ["敬拜", "家庭"]
+image: /assets/img/wp/2023-03-image.jpg
+image_hero: false
 ---
 
 <div class="zh" markdown="1">

@@ -11,6 +11,8 @@ summary_en: "Three years since my mother went home. May Christ's love that bring
 tags: ["见证", "家庭", "苦难", "约伯记", "诗篇", "启示录"]
 series: mother
 series_order: 2
+image: /assets/img/wp/2023-03-img_9740.jpg
+image_hero: false
 ---
 
 <div class="zh" markdown="1">

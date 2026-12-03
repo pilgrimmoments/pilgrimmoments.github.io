@@ -15,7 +15,7 @@ layout: default
     </p>
   </header>
 
-  {% if page.image %}
+  {% if page.image and page.image_hero != false %}
   <figure class="post-hero">
     <img src="{{ page.image | relative_url }}" alt="">
     {% if page.image_credit %}<figcaption><span class="zh">{{ page.image_credit_zh | default: page.image_credit }}</span><span class="en">{{ page.image_credit }}</span></figcaption>{% endif %}

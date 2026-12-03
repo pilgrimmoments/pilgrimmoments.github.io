@@ -11,6 +11,8 @@ summary_en: "Death ends every human bond; only Christ's love transcends blood, m
 tags: ["家庭", "苦难"]
 series: mother
 series_order: 3
+image: /assets/img/wp/2023-03-img_9737.jpg
+image_hero: false
 ---
 
 <div class="zh" markdown="1">
