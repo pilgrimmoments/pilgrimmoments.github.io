@@ -6,6 +6,7 @@ category: devotions
 date: 2026-07-02 21:39:00-04:00
 has_en: false
 source: wechat-moments
+telegram: false
 summary: "卖房前清洗后院地砖：做事不是为了卖个好价钱，而是为了祝福别人；砖缝里根深的杂草，让我想到扎根于基督的生命。"
 summary_en: "Cleaning the patio before listing the house: working not for a better price but to bless the next family — and what deep-rooted weeds teach about being rooted in Christ."
 tags: ["见证", "苦难", "教会"]
