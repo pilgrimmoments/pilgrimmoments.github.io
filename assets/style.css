@@ -174,17 +174,12 @@ blockquote{margin:1.6em 0;padding:6px 0 6px 22px;border-left:3px solid var(--acc
 .post-hero figcaption{font-size:13px;color:var(--muted);margin-top:6px;text-align:right}
 /* scripture passage + book excerpt blocks */
 .scripture,.excerpt{position:relative;margin:1.4em 0 2em;border-radius:4px}
-.scripture::before,.excerpt::before{display:block;font-family:var(--sans);font-size:12.5px;letter-spacing:.12em;font-weight:700;margin-bottom:.6em}
-.zh .scripture::before{content:"经文"}.en .scripture::before{content:"SCRIPTURE"}
-.zh .excerpt::before{content:"摘录"}.en .excerpt::before{content:"EXCERPT"}
-.scripture{background:#eefaf7;border-left:4px solid var(--accent);padding:18px 24px 14px}
-.scripture::before{color:var(--accent-dark)}
+.scripture{background:#eefaf7;border-left:4px solid var(--accent);padding:20px 24px 14px}
 .scripture p{font-family:var(--serif);font-size:19px;line-height:1.9;color:#1f3d37;margin:0 0 .7em}
 .scripture p.ref{font-family:var(--sans);font-size:14px;color:var(--accent-dark);text-align:right;margin:.2em 0 0}
 .scripture p.ref::before{content:"— "}
 .scripture p.ref a{color:inherit;border-bottom:1px dotted currentColor}
-.excerpt{background:#f6f5f1;border:1px solid #e6e3da;padding:18px 24px 14px;color:#4a4a4a}
-.excerpt::before{color:#9a8f72}
+.excerpt{background:#f6f5f1;border:1px solid #e6e3da;padding:20px 24px 14px;color:#4a4a4a}
 .excerpt p{font-size:16px;line-height:1.85;margin:0 0 .9em}
 .excerpt blockquote{border-left:2px solid #d8d2c2;color:#4a4a4a;font-style:italic;margin:.8em 0;padding:2px 0 2px 16px}
 .excerpt p.src{font-size:13.5px;color:#8a826e;text-align:right;margin:.4em 0 0}
