@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "《忏悔录》卷九"
-title_en: "Notes on Augustine’s Confessions, Book 9"
+title: "奥古斯丁《忏悔录》9:12"
+title_en: "Augustine, Confessions 9:12"
 category: reading
 date: 2021-06-23 10:11:27-04:00
 wp_id: 67

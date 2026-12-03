@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "人的罪"
-title_en: "The Sin of Man"
+title: "奥古斯丁《忏悔录》1：人的罪"
+title_en: "Augustine, Confessions 1: The Sin of Man"
 category: reading
 date: 2021-06-06 23:52:00-04:00
 wp_id: 60

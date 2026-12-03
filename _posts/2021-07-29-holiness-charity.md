@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "仁爱之心 《圣洁》"
-title_en: "Charity: Notes on Ryle’s Holiness"
+title: "莱尔《圣洁》：仁爱之心"
+title_en: "Ryle, Holiness: Charity"
 category: reading
 date: 2021-07-29 23:59:13-04:00
 wp_id: 83

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "《丰盛的恩典》1"
-title_en: "Notes on Grace Abounding (1)"
+title: "班扬《丰盛的恩典》1"
+title_en: "Bunyan, Grace Abounding (1)"
 category: reading
 date: 2023-03-17 23:48:09-04:00
 wp_id: 120

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "神的护理1"
-title_en: "The Providence of God (1)"
+title: "约翰·穆理《神的护理》1"
+title_en: "John Murray, The Providence of God (1)"
 category: reading
 date: 2021-10-29 11:50:19-04:00
 wp_id: 85

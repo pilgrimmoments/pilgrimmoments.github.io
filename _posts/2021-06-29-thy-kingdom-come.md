@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "巴刻《认识神》第二章：愿你的国降临"
-title_en: "Packer's Knowing God, Chapter 2: Thy Kingdom Come"
+title: "巴刻《认识神》2：愿你的国降临"
+title_en: "Packer, Knowing God 2: Thy Kingdom Come"
 category: reading
 date: 2021-06-29 08:24:04-04:00
 wp_id: 76

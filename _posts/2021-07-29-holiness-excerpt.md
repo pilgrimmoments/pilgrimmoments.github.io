@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "《圣洁》节选"
-title_en: "Excerpt from Ryle’s Holiness"
+title: "莱尔《圣洁》：计算代价"
+title_en: "Ryle, Holiness: The Cost"
 category: reading
 date: 2021-07-29 23:11:56-04:00
 wp_id: 82

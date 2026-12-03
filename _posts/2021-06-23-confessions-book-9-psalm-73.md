@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "《忏悔录》卷九（二）"
-title_en: "Confessions, Book 9 and Psalm 73"
+title: "奥古斯丁《忏悔录》9:10"
+title_en: "Augustine, Confessions 9:10"
 category: reading
 date: 2021-06-23 10:07:36-04:00
 wp_id: 66

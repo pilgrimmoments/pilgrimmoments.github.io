@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "《诚心学道》节选"
-title_en: "Excerpt: Training Hearts, Teaching Minds"
+title: "梅思道《诚心学道》节选"
+title_en: "Meade, Training Hearts, Teaching Minds (excerpt)"
 category: reading
 date: 2023-03-17 23:41:37-04:00
 wp_id: 109

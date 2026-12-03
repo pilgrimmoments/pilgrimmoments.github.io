@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "司布真《给传道人的忠告》2"
-title_en: "Notes on Lectures to My Students (2)"
+title: "司布真《给传道人的忠告》1"
+title_en: "Spurgeon, Lectures to My Students (1)"
 category: reading
 date: 2023-03-17 23:45:11-04:00
 wp_id: 115
