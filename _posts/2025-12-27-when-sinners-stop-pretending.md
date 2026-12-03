@@ -8,6 +8,9 @@ has_en: false
 summary: "教会不是坐满正人君子的大会堂，更像一间北方的澡堂子。既然基督已为我们被剥去外衣、赐下义袍，我们就有自由在肢体面前分享真实的自己。"
 summary_en: "The church is less a hall of upright citizens than a public bathhouse. Because Christ was stripped for us and clothed us in his righteousness, we are free to be honest with one another."
 tags: ["教会", "团契", "福音", "创世记", "哥林多后书"]
+image: /assets/img/moments/2025-12-27-cover.jpg
+image_credit_zh: "施诺尔·冯·卡罗尔斯费尔德《图画圣经》（1860）：神寻找堕落后的亚当与夏娃"
+image_credit: "Julius Schnorr von Carolsfeld, Die Bibel in Bildern (1860): God seeks Adam and Eve after the Fall"
 ---
 
 <div class="zh" markdown="1">

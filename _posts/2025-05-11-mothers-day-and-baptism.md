@@ -11,7 +11,7 @@ telegram: false
 summary: "为两位母亲感恩；也为女儿受洗进入恩典之约感恩——守约施慈爱的上帝，将应许成就在我们祖孙三代身上。"
 summary_en: "Thanks for our two mothers, and for our daughter's baptism into the covenant of grace — God keeping his promise across three generations."
 tags: ["家庭", "见证"]
-image: /assets/img/moments/2025-05-11-1.jpg
+image: /assets/img/moments/2025-05-11-baptism.jpg
 ---
 
 <div class="zh" markdown="1">
