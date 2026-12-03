@@ -8,7 +8,7 @@ wide: true
 {% for key in page.sections %}
   {% assign sec = site.data.sections[key] %}
   {% assign sp = list | where: "section", key %}
-  {% if key == "mother" %}{% assign sp = sp | sort: "series_order" %}{% endif %}
+  {% if key == "mother" or key == "daughter" %}{% assign sp = sp | sort: "series_order" %}{% endif %}
   {% if sp.size > 0 %}
   <h2 class="group-title" id="{{ key }}"><span class="zh">{{ sec.zh }}</span><span class="en">{{ sec.en }}</span> <small>{{ sp.size }}</small></h2>
   <div class="cards">{% for post in sp %}{% include post-card.html post=post %}{% assign shown = shown | append: post.url | append: "|" %}{% endfor %}</div>
