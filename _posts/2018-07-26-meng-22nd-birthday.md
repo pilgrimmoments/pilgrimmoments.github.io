@@ -5,7 +5,7 @@ title_en: "Meng's 22nd Birthday"
 category: updates
 section: marriage
 date: 2018-07-26 12:01:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "在一起三年，有甜蜜也有争吵；感谢神赐我们爱心和智慧，愿意谦卑自己，以基督的爱彼此相爱。"
@@ -20,5 +20,14 @@ image: /assets/img/moments/2018-07-26-1.jpg
 生日快乐，我的盟🎉🎉🎉❤️
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+Looking back, we have been together for three years now. There has been warmth and sweetness, and there have been quarrels and friction. But thank God, He has given us love and wisdom so that we are willing to humble ourselves and love each other with the love of Christ. Thank you for always being by my side and helping me. In these three years you have helped me not only to live with more self-control, but also to grow more mature in my life. In the year ahead, may your adorning be the lasting beauty of a gentle and quiet spirit, and may we together bear a beautiful witness for the Lord.<br>
+Happy birthday, my Meng 🎉🎉🎉❤️
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

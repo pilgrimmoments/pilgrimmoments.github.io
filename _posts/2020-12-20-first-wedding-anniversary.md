@@ -5,7 +5,7 @@ title_en: "A Belated First Wedding Anniversary"
 category: updates
 section: marriage
 date: 2020-12-20 20:00:00-05:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "结婚一周年：感恩婚前辅导的预备，也在婚姻的操练中更深明白丈夫当如何像基督爱教会一样爱妻子。"
@@ -25,5 +25,29 @@ image: /assets/img/moments/2020-12-20-1.jpg
 <p>婚礼视频：<a href="https://www.bilibili.com/video/BV1cr4y1F71r">哔哩哔哩</a> ｜ <a href="https://youtu.be/H5qTCyonQ8E">YouTube</a></p>
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+The sleepless fall semester is finally over. We didn't make it in time for the actual anniversary, but around our first wedding anniversary Meng and I watched last year's wedding video together. Seeing myself on stage in tears, I thought of the saying, "Shed more tears before the battle (even if they're happy tears), and you'll shed less blood in the fight" 😏.
+
+Thanks be to God for His grace: before our wedding, so many spiritual elders walked with us through premarital counseling. They brought our differences in personality and habit into the open, helped us resolve possible conflicts ahead of time, and prepared us to become a husband and wife after God's heart. Because of that, over this past year we have truly been able to enjoy the joy and happiness of oneness in marriage. "Except the LORD build the house, they labour in vain that build it." That is truly so of our marriage. If it were not built on love that comes from God, I'm afraid that amid all the bumps and the daily grind we would gradually have drifted apart while looking close on the outside. Just as God in Scripture established marriage so that husband and wife become one flesh, I have tasted how sweet this holy oneness is.
+
+Although we practiced, even before marriage, the husband laying himself down for his wife and the wife honoring her husband, after we actually married this practice took on new depth. Whether in the small things of daily life or in decisions for our family, I have come to understand a little more deeply:
+
+- what it means for the husband to be the head of the home, making decisions and taking responsibility in everything according to the wisdom and leading God gives me;
+- what it means for a husband to love his wife and give himself for her as Christ gave Himself for the church, rousing myself to help Meng even when I'm tired and sleepy;
+- what it means to dwell with my wife according to knowledge, since she is the weaker vessel; to be a real man in the truth, fighting my own sin and leading the way for our family; and to honor my wife, so that my prayers are not hindered, bringing thanks and requests to God together with Meng in one heart.
+
+I am even more thankful to see how Meng has grown over the past year. She is more and more a woman who fears God, and she has become my helper, comforter and intercessor. She often prays for me, thinks of me, points out my shortcomings and comforts me when I'm discouraged, and she tirelessly cooks and keeps our home. How grateful I am that God has been so kind to me and given me a good wife, because the LORD God saw that "it is not good that the man should be alone."
+
+Over the past year I have also seen how many weaknesses I still need to overcome, and how much wisdom I still need to ask of God. Especially when I measure myself against the vows I made to Meng before God, I am truly ashamed. As the Bible says, "If any man think that he knoweth any thing, he knoweth nothing yet as he ought to know." Measured against what I ought to do, what I have done is far from enough 😅. But as we carefully count up the work God has done and the grace He has given in our marriage this past year, how eager we are to see the lessons and grace He has for the two of us in the new year. We want to keep growing and to bring more glory to God and good to others 💪
+
+Our wedding video has finally been edited! You're welcome to relive and share the joy of our wedding with us. We're so thankful for the dear family and friends in our lives ❤️, and we look forward to seeing you again before long.
+
+<p>Wedding video: <a href="https://www.bilibili.com/video/BV1cr4y1F71r">Bilibili</a> ｜ <a href="https://youtu.be/H5qTCyonQ8E">YouTube</a></p>
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

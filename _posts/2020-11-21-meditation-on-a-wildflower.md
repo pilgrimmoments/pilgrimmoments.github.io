@@ -5,7 +5,7 @@ title_en: "Meditation on a Wildflower"
 category: devotions
 home_pin: true
 date: 2020-11-21 18:00:00-05:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "停车场边一簇无人留意的野花，提醒我：受造之物活着，是为了讨神喜悦、荣耀神，而不是为了人的称赞。"
@@ -24,5 +24,22 @@ image: /assets/img/moments/2020-11-21-1.jpg
 阿门。
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+On my way to the lab today, I happened to notice a cluster of flowers at the edge of a parking lot, quiet and not at all showy. Yet the gloomy sky and the gray concrete made their bright colors stand out all the more. I suddenly thought of what the Lord Jesus taught His disciples: "Consider the lilies how they grow: they toil not, they spin not; and yet I say unto you, that Solomon in all his glory was not arrayed like one of these. If then God so clothe the grass, which is to day in the field, and to morrow is cast into the oven; how much more will he clothe you, O ye of little faith?" (Luke 12:27–28)
+
+From the moment this flower opens until the moment it withers, perhaps no one will ever notice it, much less delight in its beauty. So why would God give it such beautiful colors? It struck me that the worth of this flower's whole life is not to be admired by people, but to please God and glorify Him. After God made the heavens and the earth, "God saw every thing that he had made, and, behold, it was very good." Was not everything created in the beginning to be accepted and delighted in by God? Thanks be to God for His grace, that through such a flower I too can share in His delight, and give all the glory back to Him for the wisdom, power and beauty He placed in it when He made it.
+
+The geniuses of this world, if no one recognizes them, can only sigh that they bloom unseen. But by God's grace we now know that even if no one knows what we do, great or small, if we do it for the Lord, God sees it. Think of the missionaries in the Middle East, in Africa, in remote mountains and in the Amazon jungle whose names no one knows, or the widow who quietly dropped two small coins into the temple treasury. Do not the eyes of the Lord run to and fro throughout the whole earth? Is His ear not near to those who fear Him? Are we seeking people's praise, or our own satisfaction? No, we seek God's glory alone.
+
+Did not the Lord Jesus, coming to earth, give us the very same example? He was in the form of God and had all the power of God, yet He became flesh and came to earth. Scripture says, "He was oppressed, and he was afflicted, yet he opened not his mouth: he is brought as a lamb to the slaughter, and as a sheep before her shearers is dumb, so he openeth not his mouth." (Isaiah 53:7) Jesus willingly suffered for sinners because He loved sinners, but even more in order to do His Father's will, so much so that He said, "My meat is to do the will of him that sent me, and to finish his work." Was not everything Jesus did for the glory of God the Father?
+
+Lord, give me the same resolve. Let me do all things not for my own benefit, not for others' praise, not for impressive results, but only for Your glory. Like this flower, let me live only to glorify You, doing all the work You have entrusted to me on earth.<br>
+Amen.
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

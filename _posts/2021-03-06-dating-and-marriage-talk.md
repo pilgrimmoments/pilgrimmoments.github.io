@@ -5,7 +5,7 @@ title_en: "Dating, Courtship and Marriage for a Younger Generation (Talk)"
 category: updates
 section: marriage
 date: 2021-03-06 20:00:00-05:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "和盟盟与 YG4J 的弟兄姐妹合作，分享这几年关于婚恋的反思和功课。"
@@ -34,5 +34,28 @@ image: /assets/img/moments/2021-03-06-1.jpg
 <p>视频：<a href="https://www.youtube.com/watch?v=Q64KJIIFqfY">YouTube</a> ｜ <a href="https://www.bilibili.com/video/BV1d5411A7eU/">哔哩哔哩</a></p>
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+Hi everyone! Meng and I recently teamed up with brothers and sisters at YG4J to share some of what we have reflected on and learned about dating and marriage over the past few years. We're sharing it here in the hope that it builds you up.
+
+**Overview: How should a younger generation approach choosing a partner, dating and marriage?**
+
+Is marriage a trip you can set off on at a moment's notice? Is it a relationship where you can swap partners if things don't fit? Or can marriage truly be a covenant that never changes for a lifetime?
+
+- Singleness, dating and marriage through the eyes of those born after 1995: the 60/10/30 principle
+- Choosing a boyfriend or girlfriend: family background? Looks? Education? Personality? Height? Or…
+- What should I do to prepare before I meet that person?
+- What is the purpose of dating?
+- How should a couple handle conflict while dating?
+- How can we avoid sexual temptation while dating?
+- When am I ready to get married?
+- What is the foundation of a happy marriage?
+
+<p>Video (in Chinese): <a href="https://www.youtube.com/watch?v=Q64KJIIFqfY">YouTube</a> ｜ <a href="https://www.bilibili.com/video/BV1d5411A7eU/">Bilibili</a></p>
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

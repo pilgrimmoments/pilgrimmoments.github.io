@@ -5,7 +5,7 @@ title_en: "In Memory of My Mother (Second Anniversary)"
 category: updates
 section: mother
 date: 2021-01-01 12:00:00-05:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "母亲回归天家两周年写的一首诗：赏赐的是耶和华，收取的也是耶和华；在患难中，我要歌颂你。"
@@ -96,5 +96,88 @@ series_order: 2
 阿门
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+Our sins are ever before the Lord<br>
+yet God, by His wisdom and power,<br>
+has diluted the pain and turned it to joy,<br>
+turned shame into a crown,<br>
+and death into the key that opens the door of life.
+
+When she was lost upon the heavenly road,<br>
+O Lord,<br>
+receive her soul.
+
+When her family wept for her,<br>
+when her children's hearts broke for her,<br>
+she came to the bank of the river of life.<br>
+This river has no bridge, and no boat;<br>
+it can only be waded on one's own feet.
+
+When the waves of the river seemed about to overwhelm her,<br>
+it was Jesus who stilled the storm,<br>
+as once He stilled the storm for His disciples.
+
+When the fear of death took hold of her,<br>
+when the chains of the grave bound her,<br>
+it was God's light that drove away the darkness,<br>
+it was the Lord's hand that held her soul fast.
+
+Though the way was dark and deep,<br>
+when she came to the gate of the holy city<br>
+You opened her heart and enlightened her eyes.<br>
+The trumpets of heaven's host sounded for her,<br>
+the praises of angels sang for her,<br>
+for blessed are those who sleep in the Lord!<br>
+The fruit of her whole life follows her.
+
+No more darkness,<br>
+no more tears;<br>
+God Himself will be her God.<br>
+She needs no more lamp,<br>
+for God is her light.<br>
+All her life she never wore fine clothes,<br>
+but the Lord Himself will dress her in the robe of righteousness washed in the blood of the Lamb.<br>
+Look at her rough and cracked hands,<br>
+the seal of a lifetime of toil;<br>
+but the Lord Himself will anoint them with pure spikenard, and she will be made new like a little child.<br>
+Look at the wrinkles gathered on her face,<br>
+carved line by line by earthly toil and sorrow;<br>
+but the Lord Himself will write His name on her forehead, covering those deep scars.<br>
+Look at the thick bitterness in her mouth and heart,<br>
+the sediment of a lifetime of hardship;<br>
+but the Lord Himself will give her the water of the river of life.<br>
+At first this water tastes bitter,<br>
+but in the end it will moisten her parched lips and make her heart sweet as honey.<br>
+Look at the shadow in her eyes,<br>
+the lies with which the devil deceived and blinded her in this life;<br>
+but the Lord will wipe her eyes with the true eyesalve,<br>
+so that she sees the glory of the Lord God<br>
+and understands God's blessings throughout her life;<br>
+and He will wipe away the tears of longing she sheds once she understands, for she sees that those she loves will dwell with her in the holy city.
+
+We shall all go to her,<br>
+but she cannot come back to us.<br>
+A person labors all their life;<br>
+in the end, to whom will our portion go,<br>
+and where is our hope?<br>
+Heavenly Father, I thank You,<br>
+for You have given all Your sheep to Your Son.<br>
+My Lord, I praise You,<br>
+for of all who come to You, You lose not one.<br>
+The LORD gave,<br>
+and the LORD hath taken away.<br>
+In trouble, I will sing to You;<br>
+in pain, I will give You thanks.<br>
+May the work of my hands and the thoughts of my heart<br>
+glorify You alone.<br>
+O Lord,<br>
+receive my soul.<br>
+Amen.
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>
