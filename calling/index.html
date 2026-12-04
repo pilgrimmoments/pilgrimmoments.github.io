@@ -463,3 +463,47 @@ description: 曲浩正与张盟一家蒙召全职服事的见证与心路历程�
   onScroll();
 })();
 </script>
+<style>
+.cp-music{position:fixed;right:20px;bottom:20px;z-index:50;display:flex;align-items:center;gap:10px;font:inherit;font-size:15px;color:#fff;background:var(--accent-dark,#2f5d50);border:0;border-radius:999px;padding:11px 18px 11px 14px;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.22);transition:transform .15s,opacity .2s}
+.cp-music:hover{transform:translateY(-1px)}
+.cp-music .cp-note{display:inline-flex;align-items:flex-end;gap:2px;width:16px;height:14px}
+.cp-music .cp-note i{display:block;width:3px;height:4px;background:#fff;border-radius:1px}
+.cp-music.playing .cp-note i{animation:cpbar 1s ease-in-out infinite}
+.cp-music.playing .cp-note i:nth-child(2){animation-delay:.2s}
+.cp-music.playing .cp-note i:nth-child(3){animation-delay:.4s}
+.cp-music.playing .cp-note i:nth-child(4){animation-delay:.6s}
+@keyframes cpbar{0%,100%{height:4px}50%{height:14px}}
+.cp-music small{opacity:.8;font-size:12.5px}
+#cp-yt{position:fixed;width:1px;height:1px;left:-9999px;top:0;opacity:0;pointer-events:none}
+@media (max-width:600px){.cp-music{right:12px;bottom:12px;font-size:14px;padding:9px 14px 9px 12px}.cp-music small{display:none}}
+</style>
+<button class="cp-music" id="cp-music" type="button" aria-pressed="false" title="背景音乐：《我已撇下凡百事物》（赵君影 词）· 中国福音大会2011献诗">
+  <span class="cp-note" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  <span class="cp-music-label"><span class="zh">播放背景音乐</span><span class="en">Play music</span></span>
+  <small>《我已撇下凡百事物》</small>
+</button>
+<div id="cp-yt"></div>
+<script>
+(function(){
+  var VID='H4BhAtuIPXM', btn=document.getElementById('cp-music'), label=btn.querySelector('.cp-music-label');
+  var player=null, ready=false, playing=false, wantPlay=false;
+  function setUI(p){playing=p;btn.classList.toggle('playing',p);btn.setAttribute('aria-pressed',p);
+    label.innerHTML=p?'<span class="zh">暂停背景音乐</span><span class="en">Pause music</span>':'<span class="zh">播放背景音乐</span><span class="en">Play music</span>';}
+  function load(){
+    if(window.YT&&YT.Player){make();return;}
+    window.onYouTubeIframeAPIReady=make;
+    var s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s);
+  }
+  function make(){
+    player=new YT.Player('cp-yt',{width:1,height:1,videoId:VID,
+      playerVars:{autoplay:0,controls:0,loop:1,playlist:VID,playsinline:1,rel:0},
+      events:{onReady:function(){ready=true;player.setVolume(45);if(wantPlay)player.playVideo();},
+              onStateChange:function(e){if(e.data===1)setUI(true);else if(e.data===2||e.data===0)setUI(false);}}});
+  }
+  btn.addEventListener('click',function(){
+    if(!player){wantPlay=true;load();setUI(true);return;}
+    if(!ready){wantPlay=!wantPlay;setUI(wantPlay);return;}
+    if(playing)player.pauseVideo();else player.playVideo();
+  });
+})();
+</script>
