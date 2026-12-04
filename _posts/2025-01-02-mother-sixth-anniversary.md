@@ -5,7 +5,7 @@ title_en: "Six Years Since Mother Went Home: Remembering Her Hands"
 category: updates
 section: mother
 date: 2025-01-02 22:10:00-05:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "养儿方知父母恩。洗奶瓶洗到双手开裂，才想起妈妈那双劳苦一生的手。"
@@ -36,5 +36,28 @@ image: /assets/img/moments/2025-01-02-1.jpg
 时至新年默想爱德华滋的七十条立志，想到无论是为了基督还是为了母亲，我都当全然舍已，为上帝而活。天父，求你帮助我，让我在新的一年里，不愧对基督的救赎之恩，也不浪费你借着我的母亲所赐给我的恩典。帮助我，让我活着每一天好像是在地上的最后一天，让我使用我的时间好像马上要在你面前交账，让我做每件事都是为了你的荣耀和人类的福祉，使我头脑里的每个思想都在你面前蒙悦纳，使我的心对每一个罪和亏缺你荣耀之事敏感且忧伤痛悔，使我的生命能够继承你在我母亲身上所赐的宝贵品格。孩子在你面前祈求，求你照着我母亲的遗愿，照着你永恒的美善旨意，带领我，使我能够做基督无愧的工人，在我还活在这个世界上的时候，能够竭力将基督的国度带入这个世界，使人看见那肉眼看不见的上帝的荣耀，好叫我的母亲，你的女儿，的心得安慰。阿门。
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+Pastor Stephen Tong once taught: when your parents have passed away, how should you remember them?<br>
+1. Remember the grace of their bearing and raising you.<br>
+2. Follow their good example.<br>
+3. Do all you can to fulfill their last wishes.
+
+In the blink of an eye, six years have passed since Mom went home to heaven. Today, meditating on how she raised me and taught me by word and example, I find words truly hard to carry it. My mom was not a woman of many words, but she taught me with her whole life's devotion and example.
+
+As the old saying goes, "Only when you raise a child do you know your parents' kindness." Raising LaurelLee this past month, I have felt more deeply how precious and how hard-won my parents' love and sacrifice for me were. With bottles to wash and diapers to change every day, the number of times I wash my hands has shot up this month, and my hands have cracked open from top to bottom. Today, as I thought back on my mother's life and reflected on the pain in my own hands, what struck me deeply was the pair of hands she worked with her whole life. They were a working woman's hands. From the heat of summer to the dead of winter, day and night she labored in the workshop and kept up the home, and her hands were covered in cracks, frostbite scars and calluses. When Mom came to visit me at Purdue, Nick was astonished: my mom was not a factory worker or a farmer, yet her hands were so strong and so weathered, nothing like the hands of the typical international student's parents.
+
+I think of Mom in winter, cleaning machine parts one after another in kerosene, all to save money so her son could pursue what he loved in a free country. Look: she lifts a part out, wipes it, sets it down, and it becomes a feather; feather by feather she weaves wings, and they carry me across the ocean to a land she neither knew nor belonged to. My parents both told me this in their own words, and they lived it: they raised me so that I could fly away, the farther the better, to find my own happiness. Where in the world can you find parents like that? What did I ever do to deserve, by God's grace, to be their son?
+
+I still remember 2016, when Mom came to America for the first time in her life, to attend my baptism. At that time she didn't understand what Christianity was, what the gospel was, or what baptism was. She only knew that her son seemed to be becoming someone else's son, and that this mattered a great deal to me. So a mother who had never even left her province on her own, for the sake of her child, flew alone to a country she had never been to, where she didn't speak the language, to attend a baptism that, as she understood it, would mean losing her child. Meng and I went together to pick her up at the airport, and the two of us held Mom's hands as we walked the streets of Chicago. Chicago in winter is very, very cold; the wind cut our faces like a knife. But holding Mom's hands between the two of us was so warm. What great grace God gave us. Though Mom never saw Meng and me make our covenant before God while she was on earth, we had the privilege, husband and wife, of each holding one of her hands and tasting the sweetness of being one family. Now her soul is in heaven with all the saints and with Christ. There is no more toil there, for that toil is the wages of sin; there is only everlasting worship. And when the trumpet sounds on the day Christ comes again, her body too will be raised, and then her hands will be made whole, because that body will be sinless and wholly sanctified.
+
+Now, when I think of my mother's diligence and endurance, her quiet giving, her self-sacrifice, her uprightness, kindness and gentleness, how ashamed I am. When I think of how idle and fruitless I have been these six years, whether in following Christ according to Scripture or in following my mother, how much I fall short! Compared with what I now know, how little I actually practice!
+
+At the new year, meditating on Jonathan Edwards's seventy Resolutions, I thought that whether for Christ or for my mother, I ought to deny myself completely and live for God. Heavenly Father, help me in the new year not to dishonor Christ's redeeming grace, and not to waste the grace You gave me through my mother. Help me to live each day as if it were my last on earth, to use my time as if I were about to give account before You, to do everything for Your glory and the good of mankind. May every thought in my mind be acceptable in Your sight. Make my heart sensitive to every sin and everything that falls short of Your glory, and grieved and contrite over it. Let my life carry on the precious character You gave my mother. Your child asks before You: according to my mother's last wishes and according to Your eternal good will, lead me, so that I may be a workman of Christ who need not be ashamed, and while I still live in this world, labor with all my strength to bring Christ's kingdom into it, so that people may see the glory of the invisible God, and so that my mother, Your daughter, may be comforted in her heart. Amen.
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

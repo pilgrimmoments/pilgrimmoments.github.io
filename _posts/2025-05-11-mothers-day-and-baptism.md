@@ -5,7 +5,7 @@ title_en: "Mother's Day and Our Daughter's Baptism"
 category: updates
 section: life
 date: 2025-05-11 22:36:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "为两位母亲感恩；也为女儿受洗进入恩典之约感恩——守约施慈爱的上帝，将应许成就在我们祖孙三代身上。"
@@ -25,5 +25,19 @@ LaurelLee，愿你父母的神，就是你的神，你父母的天父，就是�
 “这应许是给你们和你们的儿女，并一切在远方的人，就是主我们神所召来的。”——使徒行传2:39
 
 <p class="source-note">原发于微信朋友圈（原帖为受洗视频，此处为视频截图）。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+I thank God for the two mothers He gave Meng and me, who raised us through their self-giving and set a beautiful example for us. I also give thanks for all mothers everywhere, because a mother's love for her children is the love on earth that comes closest to God's love.
+
+Today I am even more thankful that LaurelLee was baptized and entered the covenant of grace that God established. When the old pastor sprinkled the water on your head, you were so good. Watching you be baptized, my thoughts drifted back to Mom's baptism at Purdue in 2016, and my eyes filled with tears. God is a covenant-keeping God of steadfast love. He promised, "shewing mercy unto thousands of them that love me, and keep my commandments," and now that promise has come true across three generations of our family. Before we knew Him, He knew us in Christ; while we still resisted Him, He humbled Himself and died for us; before we sought Him, He came seeking us.
+
+LaurelLee, may the God of your parents be your God, and your parents' heavenly Father be your heavenly Father. May He, in His faithfulness, give you every blessing promised in this covenant, and may you gladly and willingly live for Him all your days.
+
+"For the promise is unto you, and to your children, and to all that are afar off, even as many as the Lord our God shall call." (Acts 2:39)
+
+<p class="source-note">First posted on WeChat Moments (the original post was a video of the baptism; the image here is a still from it).</p>
 
 </div>

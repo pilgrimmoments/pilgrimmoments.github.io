@@ -5,7 +5,7 @@ title_en: "Our Daughter's Birth Diary: The First Month"
 category: updates
 section: daughter
 date: 2024-12-29 21:00:00-05:00
-has_en: false
+has_en: true
 telegram: false
 author: 盟盟
 summary: "盟盟写给恩洁的日记，从出生第一天到满月：喂奶的眼泪、爸爸的守护、教会的爱，还有在软弱中学习信靠神的功课。"
@@ -157,5 +157,149 @@ LaurelLee， 今天我们出院啦！ 是你回家的第一夜， 妈妈今天�
 爸爸妈妈求我们的主在你年幼就重生你，因为人若不重生，就不能见神的国，也不能进神的国。你必须要重生。
 
 <p class="source-note">盟盟写给恩洁的日记。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+### Day 1 (November 30): The day you were born
+
+LaurelLee, today is the first day of your life! What a wonderful feeling! When Mommy saw your face, I thought you were so, so cute! You slept all day today.
+
+### Day 2 (December 1): Learning to nurse
+
+Mommy is still full of the excitement of giving birth. Today I started learning to breastfeed. The hospital nurses and lactation consultants took turns coming to teach me, but I still had no colostrum, and seeing you with nothing to eat made me a little worried. But the doctor said it's only your first day and not to worry too much, and Daddy and Mommy trust that God will provide for you.<br>
+Oh, and today the doctor said your heart rate was fast and your jaundice level was high. We don't know if it's because you aren't getting enough to eat. Though we're worried, we still trust our Lord, so we won't give you formula for now. Be patient, okay? We believe our heavenly Father will surely provide!
+
+### Day 3 (December 2): First night home
+
+LaurelLee, today we left the hospital! It's your first night home. Mommy had a really hard day, because nursing you was as painful as torture; every time you sucked it felt like being stabbed with a knife. But Mommy is determined to take up the cross, think little of my own needs and trust God! Daddy says today's cross is nursing you. Daddy felt so bad for me, and he stayed right beside me helping the whole time I nursed. He comforted me: one day when I see the Lord's face, I can tell God that I wasn't the one who was given the thousand pieces of silver, but with what You entrusted to me I was faithful, and I blessed LaurelLee, the life You gave. Hee hee, yes, Mommy wants to be His good and faithful servant. I'm gritting my teeth and hanging in there. Don't be scared when Mommy cries, okay? My little feelings need comfort from Christ and from Daddy.
+
+### Day 4 (December 3): Daddy's tears
+
+This morning Daddy cried while he was cooking and meditating and praying. He thought of how Christ is the God who carries the cross for us every day, and he cried.
+
+Do you know what happened last night? Your umbilical cord stump fell off, and you cried and fussed for no reason we could tell, and nothing Daddy did would settle you. So Daddy slept only one hour last night. He was so worried about you. He put his ear close to your chest to listen to your heartbeat, and when your cord suddenly fell off he didn't know what to do. You wouldn't stop crying, and his heart ached because he didn't know what you were going through. In just a few days he has poured out all his attention, feelings, patience and love for your sake and mine, so much that he forgot his own needs. Daddy said that putting his ear to your heart was like Christ bending His ear to hear His people's prayers, because He delights in His people. Daddy said that when you were crying in distress for no clear reason, as soon as he prayed for you, you stopped crying. He even felt that last night his long exhaustion had pushed his body to its limit, but he prayed to God and God gave you peaceful sleep, so Daddy could rest. Because He cares about our needs. He sits enthroned on high, and He truly knows us and watches over us like this. Through being a father, Daddy has come to feel Christ's heart more deeply, and so when he prayed to our Lord he cried, because he thought of how it is our Lord who carries our cross every day. Daddy said we may have nothing at all, but there is always one place we can go: into Christ. After hearing this, Mommy and Daddy cried together. So we want to thank our Lord and live our whole lives for Him.
+
+Oh, and something exciting:<br>
+Remember what I said yesterday? Mommy was worried about having no milk, and nursing was like torture. Ha ha ha, after that God sent a little angel, Auntie Weiwei, who came to show us in person how to get the milk going and how to nurse. Daddy and Mommy found it so helpful and started practicing, and this morning, Mommy actually saw milk! And I saw the satisfied look on your face after you ate. God is so good!
+
+Also, today's mission is to get Daddy more sleep. Since you were born he has been pouring himself into taking care of you and me, so gently, so carefully, thinking of everything. So he's had no time at all to sleep, only about two hours a day, for four days now. So today Mommy told Daddy seriously not to keep doing this: when you sleep, he sleeps. Daddy agreed. I hope he can catch up on sleep these next couple of days. We still trust our Lord; He cares about our weakness and our needs.
+
+So much happened today. In the morning Mommy felt so happy because I saw milk, and in the afternoon my body felt unwell again. But God has been kind to us: the aunties at church shared lots of their experience with me, and I'm going to try it.
+
+### Day 5 (December 4): Filling you up first
+
+Mommy felt unwell yesterday and was ready for a two-day battle, but when I got up this morning I was much better. Last night you cried hard because you were hungry, so Mommy nursed you hard. Thank you for cooperating, Mommy's better! But Mommy found that my milk is only just starting to come in, and it's not as much as the doctor says you need. Yesterday Daddy took you to the doctor, and the doctor said you look like a starving baby and told us to feed you more. Mommy felt so sad, because I don't have enough milk for you. But if we give you formula, I worry you'll come to depend on the bottle and won't nurse anymore. Daddy and Mommy were so torn. But because of your jaundice, we agreed that filling you up comes first. O God, have mercy on our limits and make up for what we lack.
+
+Daddy thinks Mommy isn't resting well, because for the past few days Mommy has only been able to sleep four or five hours, getting up every hour at night, plus the pain of nursing. Daddy said my nighttime rest comes first. So we plan to give you formula tonight, so Mommy can sleep two or two and a half hours at a stretch and recover. Okay, Mommy thinks that makes sense, so let's do it. You can do it, little one!
+
+Sigh, at night you still cried easily, and tonight Daddy again only slept an hour and a half. Mommy slept five hours and suddenly felt full of energy.
+
+### Day 6 (December 5): Facing hard things head on
+
+When I got up in the morning I couldn't wait to give you your first breastfeed of the day, but this time you wouldn't nurse no matter what. You cried and cried and cried. Later we guessed it was because last night Daddy gave you formula from a cup, because we didn't want nipple confusion that would make you stop nursing. A lot of air went in while you drank from the cup, so you were very uncomfortable. You just wouldn't take Mommy's milk. Okay. Mommy needs to be patient and wait for you.
+
+This morning Daddy was so tired that Mommy asked Auntie Yanying to come help me, so Daddy could go back to sleep. Mommy was very glad.
+
+Because we had started formula, Mommy's second try at breastfeeding you today also failed. You wouldn't nurse no matter what, and you cried and cried. Mommy was so sad; you looked so pitiful and I was afraid you were hungry. But why won't you nurse? Is it because formula is too easy and nursing from Mommy is too hard? Yes. We were born in iniquity; in our mother's womb we already had sin. And isn't Mommy, too, often tempted in weakness to take shortcuts and to run away when things get hard? But we must face hard things head on. Because that is what Christ did. On that hardest, weakest night in Gethsemane He said, "Father, not my will, but thine, be done." Yes, my precious baby, we must take up our cross and follow Jesus, so all the more we must face hard things head on, in order to do the Father's will. Daddy and Mommy have decided to train you. Even if you cry and it breaks Mommy's heart, we will help you do what is harder but better for you.
+
+In the afternoon Daddy took you to the doctor. The doctor said your jaundice is fine and we don't need to worry, and that it's no problem your cord fell off so early; it's healing nicely. Ha ha ha, Daddy and Mommy are so thankful and happy.
+
+### Day 7 (December 6): Daddy's comfort
+
+Today I've been learning how to increase my milk supply, letting you nurse constantly and using the breast pump, and my body hurts a lot. Daddy is so good at comforting Mommy. Every day he shares God's word with me, and he holds me close, takes care of me and tells me how much he loves me. Daddy is the picture of a good husband after God's heart, and Mommy treasures it and is so thankful. Lord, lead and prepare your future husband; what will he be like? May your husband love God more than anything, and may you too.
+
+### Day 8 (December 7): Our first time worshiping together
+
+This morning while I nursed you, you lay in Mommy's arms, and Daddy led us in worshiping our Lord together.<br>
+We prayed together, sang hymns and listened to a sermon by Jonathan Edwards. Daddy and Mommy were both built up.
+
+Mommy cried as I prayed for you and called out to God. I thought of how kind God has been to you, letting you be born into a covenant family. May God save you, little sinner. While you are young, may the Holy Spirit lead you and refine you, and make you like Mary, sitting quietly at Jesus' feet to learn, a spokeswoman in this dark world who shows that Christ is the true Light.
+
+God has been so good to us. These past days the aunties from church have been bringing us meals. Auntie Chunxin took care of our meals almost every day this week. Auntie Yanying has kept checking on you and me, and has taught us so much about how to feed you and the details of caring for you day to day. Daddy and Mommy are so thankful! We want to thank our Lord for this, and thank them too. Let's think about what we can actually do to show our thanks.
+
+Tonight Auntie Caiyun made dinner, and after dinner nursing you went much more smoothly. You latched and sucked really well; maybe it's a good sign. Mommy is waiting and trusting.
+
+### Day 11 (December 10): Your American grandparents
+
+These three days your American grandmother LaurelLee and Stevin flew in from Indiana just to see us. Mommy was super happy and excited. They cooked for us and cleaned the house. And Grandpa Stevin helped Daddy clean out the whole garage, which would probably have taken Daddy a day and a night by himself. These two days Daddy also found time to finish his theology exam. Daddy and Mommy are sleeping well too; now we can sleep six to eight hours, on and off. Daddy and Mommy are so thankful. We talked and talked with your American grandparents around the dinner table: about regeneration, about the order of salvation, about American healthcare, politics, everyday life, and about how to take care of you. Oh, and your American grandmother loves you so much; she would have held you all day if she could.
+
+Do you know yet why we named you LaurelLee? Your American grandparents are not related to us at all, but spiritually, and here in this land of America, they are among the most important people in our lives. They have seven children, all homeschooled, including three children with disabilities whom they adopted from China. Your American grandmother is a woman who fears God, wise and loving, someone who values God's glory and the coming of His will above everything. Their life is worship. Mommy hopes you will follow your American grandmother's example and become a blessing to many. When they left, they kissed your forehead and hugged Mommy and cried. You can see how much your American grandmother loves us and you, little one. Daddy says the best way to remember someone far away is to follow her good example. May we remember their love here by imitating your American grandmother: her deep love for people's souls, showing with her life and actions what self-giving love is.
+
+### Day 12 (December 11): Weight and worry
+
+Daddy took you to the doctor today, and your weight is still low; you haven't gained much. These past two days Mommy has mostly been breastfeeding, never wanting to give you too much formula, because you seemed to be nursing well. Mommy's wish is to exclusively breastfeed you as soon as possible, and I'm impatient. But the doctor said your weight is too low, and if we don't feed you more your immune system won't be strong and you could get sick. She told us we must add formula. Sigh. Mommy is so sad. What should we do? Let's try what the doctor says for now. Mommy's heart aches for you, little one. Next Tuesday we'll see whether you're back to your birth weight and go from there. Mommy's heart is heavy today.
+
+Tonight something went wrong with nursing again, and Mommy was scared. Daddy and Mommy looked things up and asked some of the aunties, and Auntie Chunxin even bought medicine for us. All the while Mommy was anxious, and I think I forgot to pray, sigh. It's so easy to be scared off by the trouble in front of me. When I don't rely on God, the result is relying on myself to find a way, and fear, anxiety and worry. Mommy needs to repent.
+
+Soon Daddy helped Mommy sort it out, and now nursing doesn't hurt. We thank our Lord! Now there's one more piece of life experience I can share with you!
+
+### Day 13 (December 12): Angel baby
+
+Everyone says you're an angel baby: so good, you eat and then you sleep. When they drew your blood and accidentally hurt you, you actually smiled instead of crying. Mommy is so comforted and thankful.
+
+Our sleep has adjusted well these past days. Mommy can sleep nearly eight hours a day along with you, and Daddy can sleep nearly seven. Thank our Lord!
+
+### Day 14 (December 13): Sufficient unto the day
+
+Today Mommy's body has a new discomfort. Little one, looks like we have a new challenge to face today.
+
+Every day Mommy looks up how to increase milk supply. My milk seems to be less than a third of what you need. Mommy's sleep is going backward, and all this searching only adds to my anxiety. Mommy needs to rule her own heart: sufficient unto the day is the trouble thereof. I need to look to our Lord to rescue us. For now my job is to eat well, sleep well, nurse you, and give you formula so you're full. I'm hoping you get back to your birth weight; Mommy will try a new approach. Until then, I'll practice this well.
+
+### Day 19 (December 18): Lord, have mercy
+
+These past two days Mommy started trying to exclusively breastfeed you, to see whether my supply could come up. But after two days we found your weight starting to drop again, and you weren't eager to nurse.
+
+Then Mommy got worried and gave you formula, and afterward you were so peaceful. Mommy is very sad and anxious, not knowing what is best for you, both short term and long term. I cry a little every day. Sigh, we must ask our Lord for mercy.
+
+### Day 21 (December 20): Wrestling with God
+
+These past two days Mommy has been wrestling with God. Mommy is very anxious.<br>
+(On one hand, because I have no milk, I don't know what to do. I've used every method I could try: eating lots of meals and soups, trying hard to rest, trying formula, and trying to cut back formula and nurse more. On the other hand my body is so tired, and I don't know when this will end. And with Grandma and Grandpa coming next month, we wanted to have you all figured out so we could serve them well, but nothing seems to be happening the way we hoped.)
+
+When what I hope for doesn't happen on time, and nothing changes, and I don't even know when it will change, Mommy gets especially anxious. I think this is the lesson God wants me to learn.
+
+Mommy has been meditating:
+
+Anxiety is not trusting God; it is forgetting His promises.
+
+We thank God not because He gave us this or that, or solved this or that, but because He gives us Himself, and so we have God Himself.
+
+Outside of heaven there is no cure for sorrow and anxiety. Only Jesus can turn our sorrow into joy, because He is the Man of sorrows whom the Father sent. He drank the bitter cup to the dregs for us and handed us the cup of blessing. This is the only way our sorrow can be healed.
+
+Mommy asks God to help me learn how to trust Him in the face of my circumstances. Not that once He solves our situation I'll stop being anxious, but how, even in this situation, I can be full of joy, hope and contentment.
+
+I'll share more with you as I keep learning this lesson. That's all for today.
+
+### Day 22 (December 21): Tears and refining
+
+The pain of nursing has broken Mommy down. I keep crying while I nurse you. I've learned lots of nursing positions, but none seem to work, and the pain has never gone away.
+
+This month Mommy has shed many tears and felt much pain and helplessness. Mommy knows God is using all this in me: because I am so weak, we must rely on God all the more.
+
+Lord, refine me, make me more like You, and help me forget myself more and more.
+
+### Day 25 (December 24): Why hasn't this pain left?
+
+O God, You loved me so much that You gave up Your only beloved Son. You, the Most High God, humbled Yourself to become the Son of Man for me, a lowly sinner, a worm. So I never doubt Your love for me. If You are willing, I know You could help me at once and make this pain leave me right now, because You are almighty God. But why hasn't this pain left me yet? I think it is for my good. Lord, I only ask You to help me bear this pain willingly, and live for You full of hope. For being a mother is also a privilege and a high calling You, the Holy One, have given me.
+
+### Day 28 (December 27): Crying out in deep distress
+
+O God, I can hardly keep going. The pain leaves me no strength to do anything. All I can do is cry out to You in deep distress. Maybe You don't need me to do anything; maybe Your will is simply for me to cry out to You. Lord, according to Your will, have mercy on me!
+
+### Day 29 (December 28): Our first Lord's Day worship
+
+Today was our first time back at in-person Sunday worship. Daddy held you as we worshiped our God together. He alone is holy and worthy of all our reverence and worship. You were so good today, baby. May our Lord help Daddy and Mommy raise you in every way, spiritually, in character, in mind, socially and physically, so that you worship God with everything He has given you.
+
+### Day 30 (December 29): One month old
+
+Today you are one month old. How thankful we are that God let us go through this month so full of grace. There were hardships and tears, but everything has worked for our good. This month so many uncles and aunties from church brought us postpartum meals, every one so generous. Daddy and Mommy received so many flowers and gifts, each one carrying everyone's love for us.
+
+This month Daddy and Mommy trained you to fall asleep on your own, so now we can put you down in bed and you can learn to fall asleep by yourself. You had your first family worship, your first Lord's Day worship, and the first time we held your little hand in our big hands and prayed together, after which you answered with an "ah-ah." What beautiful moments these are!
+
+Daddy and Mommy ask our Lord to give you new birth while you are young, because unless a man is born again he cannot see the kingdom of God, nor enter it. You must be born again.
+
+<p class="source-note">Meng's diary written for LaurelLee.</p>
 
 </div>
