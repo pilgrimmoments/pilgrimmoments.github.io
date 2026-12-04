@@ -4,7 +4,7 @@ title: "启示录21章：新耶路撒冷的城墙"
 title_en: "Revelation 21: The Walls of the New Jerusalem"
 category: reading
 date: 2021-07-31 20:00:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "伊甸园没有城墙，新耶路撒冷却有坚不可摧的城墙——在第二个亚当里，我们比在第一个亚当里更安全。"
@@ -30,5 +30,23 @@ series_order: 9
 </div>
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+When the New Jerusalem comes down, Revelation 21 describes her high, thick walls. If the enemies of God's people have already been destroyed, why does the New Jerusalem still need such solid walls? Dr. Beeke leads us here to compare two cities, old and new: the Garden of Eden and the New Jerusalem. Both are places of God's glorious presence. But Eden had no walls. Just as the first Adam was created able to sin, the old creation lay open to the serpent's temptation and the threat of sin. When by faith we enter the gospel accomplished by the second Adam, Christ, we enter the "New Jerusalem."
+
+Just as the New Jerusalem here is guarded by unbreakable walls, so that no enemy can slip into the new heavens and new earth the way the serpent slipped into Eden, we are kept safe in Christ's salvation today, tomorrow and forever. In Christ, the enemy cannot overcome us and temptation cannot master us. So through daily fellowship with Christ we should hide under the shadow of His wings (Psalm 17:8), sheltering within the strong walls of salvation, until the day we rest forever in the new heavens and new earth, where there are no more dogs or lions outside the city (Revelation 22:15).
+
+<div class="excerpt" markdown="1">
+
+Why does the new city have such great walls? Beeke answers that they represent its invulnerability, and remind us of the difference between paradise lost and paradise regained, between the first creation and the new. The old serpent somehow crept into Eden, God's paradise on earth, and there was no wall to keep him out. But around the heavenly Jerusalem and Christ's church stands a wall great and high and thick: Satan and every other enemy can never break in.
+
+<p class="src">Summarized from Joel R. Beeke, <em>Revelation</em>, on chapter 21</p>
+
+</div>
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

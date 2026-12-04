@@ -4,7 +4,7 @@ title: "启示录19章：两场宴席"
 title_en: "Revelation 19: Two Feasts"
 category: reading
 date: 2021-07-25 20:00:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "羔羊的婚宴与神审判的宴席——没有行为的信心是死的，审判的日子我们身上披戴的是什么？"
@@ -32,5 +32,25 @@ series_order: 6
 </div>
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+The Bible, right through to its last book, Revelation, has one running thread: the struggle between the kingdom of God and the kingdom of man. In Revelation 19, God reveals two feasts to John: the marriage supper of the Lamb, and the great supper of God's judgment. We often focus only on the love and grace of Christ shown at the first feast and overlook that Christ is also the divine Warrior who will surely triumph and come to judge and punish the nations. As the imagery of verses 17–21 shows, all who do not belong to Christ, along with the nations, the devil and the false prophet who oppose God, will be slain by the sword that comes out of His mouth, and the birds will be filled with their flesh. It is truly as Hebrews says: "It is a fearful thing to fall into the hands of the living God" (Hebrews 10:31).
+
+As I think about Christ's final, fearful judgment, I ask myself: Do I strive every day to obey God's word? Or do I often follow the world and my own desires, walking the broad and comfortable road to destruction with a Christian name tag on my head? Jesus said, "Whosoever shall do the will of my Father which is in heaven, the same is my brother, and sister, and mother" (Matthew 12:50). James also warns us, "But be ye doers of the word, and not hearers only, deceiving your own selves" (James 1:22). The tragic one is not Peter, who denied the Lord, but Judas, who betrayed Him. For Peter repented and spent his life doing Christ's will and building the church, while the son of perdition loved the world in the past, present and future, holding the title and "connections" of a disciple without the substance of godly fear. The tragic one is not the poor widow who gave her two small coins, offering to God all she had to live on, but the rich young ruler, who had every kind of wealth and fame and lost eternal life.
+
+"Faith without works is dead" (James 2:20). On the day we see God face to face, Christ will not ask what we said, but what we did for Him. Will Christ then find on us the fragrance of life, or the odor of death (2 Corinthians 2:15–16)? Revelation 19:8 and 14 say that the fine linen, clean and white, that the saints wear is their righteous deeds. If we are not clothed with Christ's life, displaying in our daily lives the new life He has given us, how can we escape the wrath to come on the day of judgment?
+
+<div class="excerpt" markdown="1">
+
+Beeke describes Revelation as a tale of two kingdoms, earthly Babylon and the heavenly Jerusalem, and chapter 19 as a tale of two feasts. The marriage supper of the Lamb is all joy, satisfaction and blessing; the supper of God's judgment is a nightmare by comparison. The Lord Jesus Christ stands at the center of both: at the wedding as the Bridegroom and the Lamb, and at the judgment as the conquering King on the white horse.
+
+<p class="src">Summarized from Joel R. Beeke, <em>Revelation</em>, on 19:11–21</p>
+
+</div>
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

@@ -4,7 +4,7 @@ title: "启示录16章：两个杯"
 title_en: "Revelation 16: Two Cups"
 category: reading
 date: 2021-07-19 20:00:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "神手中有两个杯：烈怒之杯和祝福之杯。基督替我们喝尽了咒诅之杯，把祝福之杯递给我们。"
@@ -30,5 +30,25 @@ series_order: 4
 </div>
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+Revelation 16 records God's final seven bowls, filled with His wrath and plagues. Before these last plagues come, chapter 15 closes with a terrifying sentence: "And the temple was filled with smoke from the glory of God, and from his power; and no man was able to enter into the temple, till the seven plagues of the seven angels were fulfilled" (Revelation 15:8). When the seven bowls are poured out on the earth, God's sanctuary is closed. God no longer hears the cries of unbelievers, and unbelievers do not cry out to God anyway; instead they blaspheme Him (Revelation 16:11). It is like Pharaoh, who refused again and again to obey God, until in the end God judged Pharaoh and the earthly kingdom he represented by hardening his heart.
+
+At the end of the seven bowls, God gives Babylon the cup of the wine of His fierce wrath to drink. God's eternal wrath and punishment will be drained to the last drop by the kingdom and people who oppose Him. This cup of wrath made me think of the cup in the Lord's Supper that Jesus instituted. As Dr. Beeke says here, God holds two cups in His hands. One, as the Old Testament prophets said, is the cup full of the wine of God's fury, the cup of the curse. But God holds another cup as well: the cup of blessing.
+
+Because of our sins, all of us deserved to drink the cup of wrath that God has prepared for sinners. But on the night Jesus was betrayed, He took this cup of the curse from God's hand and drank it to the bottom for all who would trust in Him through every generation. And Matthew says that He "gave thanks, and gave it to them." When the cup passed from Jesus' hand to the disciples, it became the cup of blessing in God's hand, a fountain that gives life. This reversal of curse and blessing rests entirely on Christ's dying for our sins, on Christ pouring His own life, which died and rose again, into this cup. What grace, that we unworthy sinners should have the Son of God die for us and atone for our sins! To our Lord Jesus Christ, the Lamb who was slain and is risen, be all the glory for ever and ever!
+
+<div class="excerpt" markdown="1">
+
+Beeke sees in Revelation 16 the Bible's basic gospel message: God holds two cups. On the night He was betrayed, Jesus took the cup of God's curse from His Father's hand and drank it for those who trust Him, so that they never have to drink it; then He hands the cup of blessing to His chosen people.
+
+<p class="src">Summarized from Joel R. Beeke, <em>Revelation</em>, on chapter 16</p>
+
+</div>
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

@@ -4,7 +4,7 @@ title: "启示录15章：玻璃海上的歌"
 title_en: "Revelation 15: The Song by the Sea of Glass"
 category: reading
 date: 2021-07-16 20:00:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "每一天都像一艘大船，载我们更靠近那更美的家乡；船的主人是谁，我们知道。"
@@ -40,5 +40,33 @@ series_order: 3
 </div>
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+Each day of our life in this world is like a great ship carrying us one step closer to God's kingdom. When I think of my days this way, whether storms rage or the weather is fair, I know I am drawing closer to the "better country" my heart longs for (Hebrews 11:16), where there is God's full presence and rest. Even if terror and calamity sweep in like a whirlwind (Proverbs 1:27), and temptation and weakness surge like hidden currents (Luke 4:2), I know I can still lie down in peace and sleep (Psalm 4:8), just as Jesus slept soundly in the boat (Matthew 8:24). For I know who the owner of this ship is, and even more I know what it is built on: Jesus Himself, the Rock of Ages, the foundation of our salvation (1 Peter 2:6). And even now I can hum the song of Moses and the song of the Lamb that we will one day sing on the sea of glass, for the LORD's salvation has already come, His kingdom is on its way, and today is the day of salvation! How can I not praise God's great works and give thanks for Christ's sure salvation, like Israel after crossing the Red Sea?
+
+Great and marvellous are thy works,<br>
+Lord God Almighty;<br>
+just and true are thy ways,<br>
+thou King of saints.<br>
+Who shall not fear thee, O Lord,<br>
+and glorify thy name?<br>
+for thou only art holy:<br>
+for all nations shall come<br>
+and worship before thee;<br>
+for thy judgments are made manifest.<br>
+(Revelation 15:3–4)
+
+<div class="excerpt" markdown="1">
+
+Beeke reads the sea of glass in Revelation 15:2 this way: the saints are weathered and weary, dizzy from suffering and persecution, but soon they will be with those they love and enjoy heaven's rest forever. They will stand on a sea that no wind will ever trouble again, a peace possible only in Christ Jesus.
+
+<p class="src">Summarized from Joel R. Beeke, <em>Revelation</em>, on 15:1–4</p>
+
+</div>
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

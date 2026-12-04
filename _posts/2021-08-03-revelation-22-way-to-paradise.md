@@ -4,7 +4,7 @@ title: "启示录22章：重回乐园的道路"
 title_en: "Revelation 22: The Way Back to Paradise"
 category: reading
 date: 2021-08-03 20:00:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "基路伯把守生命树的道路；唯有被钉十字架的救主，重新开了通往乐园的路。"
@@ -30,5 +30,23 @@ series_order: 10
 </div>
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+After our first parents sinned and fell, God drove them out of the Garden of Eden, because sinful people cannot dwell with a holy God. God placed cherubim and a flaming sword to guard the way to the tree of life (Genesis 3:24). From then on, humanity has survived by the sweat of its brow in a world defiled by sin (Genesis 3:17), groaning and laboring together with the whole creation (Romans 8:22). We no longer believe in, and have even forgotten, the paradise God first prepared for us, so that people try to build a paradise on earth.
+
+But when Christ was dying on the cross, He promised the thief hanging beside Him: because of your faith, today you will be with Me in paradise. Through His death on the cross, Christ reopened for us the way to paradise, to the new heavens and new earth to come. By offering Himself as the propitiation, He, our great High Priest, parted the veil of the Most Holy Place (Hebrews 10:20), so that we may "come boldly unto the throne of grace, that we may obtain mercy, and find grace to help in time of need" (Hebrews 4:16). Glory to our Lord Jesus Christ alone, for the Lamb who was slain was offered for us, and by being offered once for all He has become the rock and foundation of our eternal hope.
+
+<div class="excerpt" markdown="1">
+
+Beeke notes that the only time Jesus used the word "paradise" was on the cross, when He said to the dying thief, "To day shalt thou be with me in paradise" (Luke 23:43). The only way to the paradise of heaven is through Christ's death. At Golgotha the Son of God in the flesh took the place of sinners and let the sword of justice and God's wrath against sin fall on Him. So for all who enter eternal life through Him, the crucified Savior is the only way into God's paradise.
+
+<p class="src">Summarized from Joel R. Beeke, <em>Revelation</em>, on 22:1–5</p>
+
+</div>
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

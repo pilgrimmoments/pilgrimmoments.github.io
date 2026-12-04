@@ -4,7 +4,7 @@ title: "历史的主"
 title_en: "The Lord of History"
 category: reading
 date: 2021-08-06 20:00:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "门徒被驱散、路德拒绝律师之路、王明道入狱——历史的主用“苦难”的砖和“恩典”的瓦建造祂的真教会。"
@@ -34,5 +34,25 @@ series_order: 3
 </div>
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+When the disciples were driven out by persecution and scattered, they did not yet see that the living God meant for the gospel to spread from Jerusalem to the surrounding regions and to the ends of the earth. When Martin Luther's father was angry that his son refused the legal career he had arranged, he did not know that the living God meant for His people who suffered injustice to come to know again the righteous Lord and His salvation. When Pastor Wang Mingdao was thrown into prison, he did not know that God would use his imprisonment to sustain China's house churches for half a century, serving through his silent preaching the brothers and sisters who were oppressed and humiliated with him for Christ's name.
+
+The more we learn of history, the more we see the mighty works of the living God as Lord of history, who "doeth great things and unsearchable; marvellous things without number" (Job 5:9). Perhaps I do not understand now why God allows COVID to rage, floods to sweep through Henan, governments to persecute the church, and moral decay in America. But on the day when, "though after my skin worms destroy this body, yet in my flesh shall I see God: whom I shall see for myself, and mine eyes shall behold" (Job 19:26–27), I will understand how this great Craftsman used bricks called "suffering" and tiles called "grace" to build His own true church, a spiritual house with Christ as the cornerstone (1 Peter 2:5).
+
+God is the unchanging God. Past, present and future, He is the Lord and Author of history. He also rules our own histories and lives. "And we know that all things work together for good to them that love God, to them who are the called according to his purpose" (Romans 8:28). How comforting it is to hold fast to God's sovereignty, wisdom and unchangeableness! Whether we live or die, are rich or poor, prosper or meet disaster, are healthy or sick, oppressed and framed, mocked and ridiculed, we can still cry out like Job and Paul in their troubles: "I know that my redeemer liveth" (Job 19:25); He "loved me, and gave himself for me" (Galatians 2:20).
+
+<div class="excerpt" markdown="1">
+
+Ryle observes that the children of this world care nothing for the building of the church or the saving of souls; repentance and faith in Christ are foolishness to them. Yet these are things the angels of God rejoice over. All God's providential ordering of the world, the ending of wars, the giving of peace, even the plans of statesmen, kings and presidents, are only His "axe" and "saw" (Isaiah 10:15) for one great work: building Christ's spiritual temple from living stones, the one true church. We should be deeply thankful that this work rests on the shoulders of One who is mighty. If it depended on man it would soon stand still; but Christ, the master Builder, never fails to finish what He begins.
+
+<p class="src">Summarized from J. C. Ryle, <em>Holiness</em></p>
+
+</div>
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

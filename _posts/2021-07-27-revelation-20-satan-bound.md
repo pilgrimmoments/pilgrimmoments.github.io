@@ -4,7 +4,7 @@ title: "启示录20章：撒但被捆绑"
 title_en: "Revelation 20: Satan Bound"
 category: reading
 date: 2021-07-27 20:00:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "基督已捆绑那壮士；死亡本是撒但的武器，如今成了圣徒进入神国的门把手。"
@@ -30,5 +30,23 @@ series_order: 7
 </div>
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+As Jesus teaches us in Matthew 12:29, He came into this dark and lightless world to save His people. When Christ died on the cross and rose three days later, Satan's kingdom was defeated and his power was bound. The binding of Satan for a thousand years in Revelation 20 is a great comfort to us. Since Christ rose from the dead, we no longer lie under the devil's power, and now we can work to bring the gospel to every nation and people, because the former prince of this world has been locked up, and his weapon, death, has been transformed by Christ's cross into the door handle through which the saints enter God's glorious kingdom. I think of the end of the second part of *The Pilgrim's Progress*, when the trumpet sounds and the pilgrims are called by God across the river of death, and Mr. Valiant-for-Truth crosses over:
+
+> When the day that he must go hence was come, many accompanied him to the river side, into which as he went he said, "Death, where is thy sting?" And as he went down deeper, he said, "Grave, where is thy victory?" So he passed over, and all the trumpets sounded for him on the other side.
+
+<div class="excerpt" markdown="1">
+
+Beeke draws comfort from this passage: though the church suffers on earth, Christ's kingdom has already come, and Satan was defeated once for all at the cross and the empty tomb. The worst this world can do to us, death, can now only bring us into Christ's kingdom to reign with the saints in heaven. So we need not fear for the church or for ourselves, for in life and in death we belong to Christ.
+
+<p class="src">Summarized from Joel R. Beeke, <em>Revelation</em>, on 20:1–10</p>
+
+</div>
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

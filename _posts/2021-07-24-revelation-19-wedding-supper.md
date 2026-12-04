@@ -4,7 +4,7 @@ title: "启示录19章：预备赴羔羊的婚宴"
 title_en: "Revelation 19: Ready for the Wedding Supper"
 category: reading
 date: 2021-07-24 20:00:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "我们为明天、明年、十年后做预备，却常忘了为羔羊的婚宴预备。入场券只有一个：对基督的信心。"
@@ -35,5 +35,28 @@ series_order: 5
 </div>
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+Here on earth we are always preparing for tomorrow, next year, ten years from now: How should I exercise, work, save, invest? But we often forget to prepare for the coming wedding of the Lamb: How should I train myself in godliness, pursue holiness and grow mature? As Dr. Beeke says here, we can come to the Lamb's wedding without money, without a degree, without good looks, without friends, but there is only one ticket of admission: faith in Christ. For in the new heavens and new earth, God's renewed creation will be our inheritance; God Himself will teach us to discover the mysteries He has hidden in all things; we will be adorned with the white linen Christ has woven for us; and the saints of every age will be our friends forever. How beautiful this wedding is!
+
+"O death, where is thy sting? O grave, where is thy victory?" (1 Corinthians 15:55) Now I gladly part with the world, "for to me to live is Christ, and to die is gain" (Philippians 1:21). For I know for certain that when I breathe my last breath in this world, I will open my eyes and see the Bridegroom who bought me with His own precious blood, and the feast and wedding He has prepared for me! Let me shout for joy:
+
+Whom have I in heaven but thee?<br>
+and there is none upon earth that I desire beside thee.<br>
+My flesh and my heart faileth:<br>
+but God is the strength of my heart, and my portion for ever.
+
+<div class="excerpt" markdown="1">
+
+Beeke urges: since Christ is the jewel in heaven's crown, the One who makes heaven heaven, make Him the center of your life on earth. You can enter God's kingdom without money, degrees, beauty or friends, but you cannot get there without Christ. Only those who are betrothed to Christ now will one day be joined to Him in heaven.
+
+<p class="src">Summarized from Joel R. Beeke, <em>Revelation</em>, on chapter 19</p>
+
+</div>
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

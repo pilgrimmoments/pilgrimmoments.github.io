@@ -4,7 +4,7 @@ title: "圣灵的安慰"
 title_en: "The Comfort of the Holy Spirit"
 category: reading
 date: 2021-07-29 20:00:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "保惠师的工作就是安慰：若非圣灵，我们无法明白神的话，也无法在苦难中仍然心得安慰。"
@@ -31,5 +31,26 @@ series_order: 16
 </div>
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+We often summarize the work of the triune God in salvation this way: the Father plans salvation, the Son accomplishes it, and the Spirit applies it. The Holy Spirit not only applies salvation to our hearts when we are born again, but continues to lead us in holiness all along the road of our lives. As His name the Comforter shows, one of the Spirit's most important works is comfort. It is the Spirit who lets us, after we believe, truly experience the comfort described in the first question of the Heidelberg Catechism:
+
+> Q. What is thy only comfort in life and death?<br>
+> A. That I with body and soul, both in life and death, am not my own, but belong unto my faithful Saviour Jesus Christ; who, with his precious blood, has fully satisfied for all my sins, and delivered me from all the power of the devil; and so preserves me that without the will of my heavenly Father, not a hair can fall from my head; yea, that all things must be subservient to my salvation, and therefore, by his Holy Spirit, he also assures me of eternal life, and makes me sincerely willing and ready, henceforth, to live unto him.
+
+Without the Spirit's help, how could I understand God's word, and through the written word in black and white see Christ, the Word made flesh? Without the Spirit's help, how could I, in the storms of suffering and trial, still find comfort in my heart, gaze toward the coming kingdom and my heavenly inheritance, and hum, "Whom have I in heaven but thee? and there is none upon earth that I desire beside thee. My flesh and my heart faileth: but God is the strength of my heart, and my portion for ever" (Psalm 73:25–26)? Most of all, without the Spirit's help, how could I rise from the dead and follow Christ on this road of the cross?
+
+<div class="excerpt" markdown="1">
+
+Packer insists that without the Holy Spirit there would be no faith and no new birth; in short, no Christians. The truth of Christianity cannot be proved by argument; only the Spirit, by His mighty work of renewing blinded hearts, convinces anyone of it. It is because the Spirit bears this witness that the gospel spreads and people believe; without Him there would not be a single Christian in the world.
+
+<p class="src">Summarized from J. I. Packer, <em>Knowing God</em></p>
+
+</div>
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

@@ -4,7 +4,7 @@ title: "启示录22章：口渴的人都当来"
 title_en: "Revelation 22: Let the Thirsty Come"
 category: reading
 date: 2021-08-04 20:00:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "启示录以邀请结束：口渴的人都当来，白白取生命的水喝。阿们，主耶稣啊，我愿你来！"
@@ -34,5 +34,25 @@ series_order: 11
 </div>
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+At the end of Revelation, Jesus Christ Himself once again gives sinners the invitation He gave when He was on earth (John 7:37): "And let him that is athirst come. And whosoever will, let him take the water of life freely" (Revelation 22:17). What grace! Although it takes God's grace for us to be willing to come before Him in repentance and be saved, the invitation still goes out to everyone: all who are thirsty, come to Me; come and drink this water of life! None of us deserves it, but Christ is a God full of grace and mercy. He gives us our life, breath and being, and He gives us the greatest grace of all: Christ's salvation. "He which hath begun a good work in you will perform it until the day of Jesus Christ" (Philippians 1:6). And Christ promises us that "of all which he hath given me I should lose nothing" (John 6:39), until the day He comes again at the last.
+
+After the whole book of Revelation has proclaimed Christ's coming righteous judgment, Christ closes Revelation, and the New Testament, with the invitation and promise of chapter 22. For John in exile on the island of Patmos, and for the persecuted church, such hope was like the living water Israel drank in the wilderness, supplying their lives and comforting their hearts just in time. The church will surely go through hardship, but you must faithfully keep proclaiming this gospel on earth: "Let all who are thirsty come to Jesus Christ. Come! Take the water of life freely!"
+
+A few more sunrises and sunsets, a few more times preaching the gospel and hearing the word, a few more beatings and imprisonments, and we will leave this earthly tent and enter eternal life. In hardship and need, let us weak and lowly sinners, like the church of old, look every day toward the coming kingdom and cry from our hearts: "Amen. Even so, come, Lord Jesus!"
+
+<div class="excerpt" markdown="1">
+
+Beeke points out that when "the Spirit and the bride say, Come" (Revelation 22:17), they are speaking not to unbelievers but to Christ: the Spirit-indwelt church voices her longing to be with Him forever. Do you long for the Lord's coming, he asks, and does your church pray for it? Verse 17 says we should: "Let him that heareth say, Come." In verse 20 Jesus reminds us that He is the author of Revelation and repeats His promise, "Surely I come quickly," and John turns that great promise into a prayer: "Amen. Even so, come, Lord Jesus."
+
+<p class="src">Summarized from Joel R. Beeke, <em>Revelation</em>, on 22:6–21</p>
+
+</div>
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>
