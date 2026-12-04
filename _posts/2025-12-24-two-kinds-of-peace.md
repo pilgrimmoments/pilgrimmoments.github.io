@@ -4,7 +4,7 @@ title: "平安夜默想：两种平安"
 title_en: "Christmas Eve Meditation: Two Kinds of Peace"
 category: devotions
 date: 2025-12-24 10:00:00-05:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "世界给的平安建立在会消逝的事物上；基督所赐的平安扎根于复活的主自己，狂风巨浪中仍能坚立。"
@@ -32,5 +32,27 @@ image: /assets/img/moments/2025-12-24-1.jpg
 两千年前圣婴降生的马槽就是这属天平安降临人间的第一个记号。
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+"Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid." "These things I have spoken unto you, that in me ye might have peace. In the world ye shall have tribulation: but be of good cheer; I have overcome the world." (John 14:27; 16:33)
+
+Jesus tells us there are two kinds of peace in this world: the peace the world gives, and the peace Christ gives. What is the difference? The world's peace rests on outward circumstances; the peace Christ gives is a true peace deep in the heart. The world's peace is everything going our way in this life. The peace that is in Christ is knowing, in the middle of raging wind and waves and in a life of upheaval, that God rules my life: that I belong to Christ and Christ belongs to me.
+
+If peace is saying to your soul, when your career is a success and your house is full of riches, "Peace, peace; you have plenty laid up to enjoy, no need to worry anymore," then when your wealth leaves you, when your company goes bankrupt, when you lose your job, when your pension collapses, is your peace still there?<br>
+If peace rests on a harmonious family, a happy marriage and successful children, then when relationships and marriages are damaged and broken, when everyone close to you turns away, when your children rebel or even die young, where has that peace gone to hide?<br>
+If peace rests on good health and a flourishing life, then when sickness finds you and death comes knocking, can that kind of peace help us face death, or even think about it, in the slightest?
+
+If our peace rests on things that pass away, then when that foundation disappears (and we know that everything in this world will pass), that peace will leave us, and it turns out it was never true peace to begin with. But the peace Christ gives can never be lost, because its foundation is the Lord Jesus Christ Himself. He has risen from the dead, ascended into heaven, and sits at the right hand of the Father, from where He will come to judge the living and the dead. Because the life Christ gives is eternal life, the peace that is in Him is a peace that will never decay, forever and ever. This heavenly peace does not rest on anything in this world; not even death can overcome it.
+
+There is a story of a man who asked two painters to depict peace. One painted a calm, sunny day, birds singing and flowers blooming, and in that tranquil scene a baby bird lying safe in its nest in the shade of a tree. The other, a Christian, also painted a baby bird at rest, but all around it raged a violent storm, with lightning and thunder. On a sheer cliff above a bottomless chasm, in a crack in the rock, the mother bird had built a nest, and in that precarious nest the little bird slept soundly. The first painting depicts the ease the world longs for; the second depicts the true peace Christ gives from heaven. The peace He gives is not a delicate flower under clear skies and bright sunshine. It is the Rock of Ages, standing firm before raging wind and waves and the bottomless deep.
+
+This heavenly peace is not the ostrich's head-in-the-sand self-comfort, as if just telling yourself "tomorrow will be better" makes tomorrow better. Nor is it self-cultivation toward oneness with heaven: "if your heart is strong enough, you won't flinch even if a mountain collapses in front of you." It is this: even if tomorrow is worse, Christ's peace still fills me, because I truly know that Jesus Christ rules tomorrow, and He loves me and gave His life for me.
+
+The manger where the holy Child was born two thousand years ago was the first sign of this heavenly peace coming down to earth.
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

@@ -4,7 +4,7 @@ title: "当罪人不再伪装"
 title_en: "When Sinners Stop Pretending"
 category: devotions
 date: 2025-12-27 15:53:00-05:00
-has_en: false
+has_en: true
 summary: "教会不是坐满正人君子的大会堂，更像一间北方的澡堂子。既然基督已为我们被剥去外衣、赐下义袍，我们就有自由在肢体面前分享真实的自己。"
 summary_en: "The church is less a hall of upright citizens than a public bathhouse. Because Christ was stripped for us and clothed us in his righteousness, we are free to be honest with one another."
 tags: ["教会", "团契", "福音", "创世记", "哥林多后书"]
@@ -54,5 +54,49 @@ image_credit: "Julius Schnorr von Carolsfeld, Die Bibel in Bildern (1860): God s
 主后2025年12月27日</p>
 
 <p class="source-note">本文原载于微信公众号「天路客小栈」，收录于“恩约家书”。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+Dear brothers and sisters, washed in the blood of Christ: peace to you!
+
+Recently I heard that our little flock has been discussing "taking off our outer garments and being open with one another." This made me very glad, in two ways. First, it shows that, as a group of Christians who have received grace, we are starting to examine ourselves: how far has the gospel really changed the way we see ourselves? Are we "for real"? Second, it shows that we sinners are starting to ask seriously: in our fellowship, how much of our darkness should we actually reveal to one another? Are we "telling it for real"? A discussion like this means we are trying to break through the false mask of the "godly Christian" and face the bankruptcy of our own lives. A true hypocrite cannot see the mask on his own face. So this is not just an exploration or a discussion; it is an important sign. Our group is beginning to change from a "North American middle-class intellectual Christian study group" into a true "covenant community of sinners saved by grace."
+
+As we have been reformed and equipped and set out on the way of the cross, perhaps we all feel the same: we have left behind the utilitarian stage of "believe in the Lord and get a water buffalo," and begun the pilgrim's progress of "take up the cross and gain eternal life." We are no longer content to talk only about kids, houses and jobs when we meet; we are starting to practice "spiritual conversation" about the soul, life and death.
+
+I am deeply thankful for God's work in all your lives this past year. But at the same time, I have some concerns in my spirit. I have noticed (first of all in myself) that in our meetings we often get stuck in a kind of "third-person" piety. We are eager to analyze exegetical terms and skilled at handling theological doctrines, yet the one thing missing is the real "me." We are more used to sharing victorious experiences and moments full of light, because that feels "spiritual." But the weaknesses of walking the heavenly road each day, the struggles we can't bring ourselves to speak of, our doubts about God and our coldness toward Him, we keep all of these hidden. This is really a falseness, both personal and communal.
+
+Why don't we dare to share our real selves? I think there are two layers to the reason.
+
+The first layer is personal spiritual slackness. Often we don't share our real selves because we have not really taken up the cross to follow the Lord at all. We hear the word, turn around and forget it, and go on living our own little lives. So we don't share because we have nothing to share, and we have nothing to share because we aren't really walking the heavenly road. At other times we don't share because, though we really do walk the heavenly road every day, we often neglect self-examination and forget grace; we don't share because we have forgotten the Lord's grace. So we must truly take up the cross and follow the Lord, and regularly practice meditation and self-examination, counting the Lord's blessings and writing down our pilgrim's progress day by day, week by week, month by month.
+
+The second layer is pretense in the culture of our community. Sometimes we don't share because we're embarrassed: we've been believers for so long, we even lead others, and if we really told people about our weaknesses, how could we face them afterward? We are ashamed to share our weakness because we are protecting our "spiritual persona." At bottom it is hidden pride, and it keeps us from truly showing our brokenness. Sometimes we won't share ourselves in meetings because we have been poisoned by individualism. We think faith is only a private matter between "me and God," and forget that the original meaning of fellowship is "sharing in common." If grace stops at your house, not only does God not receive the praise He is due, but you are becoming a "lone sheep," easily overrun by the devil's attacks. Or maybe we once shared ourselves honestly, like children, but were judged or hurt by others, and so we learned to cover our scars with objective exegesis or other people's testimonies.
+
+How can this spell of falseness be broken? Only through the gospel of the cross.
+
+What is the gospel of Christ? It is this: He saw all our corruption through and through, yet still loved us with an everlasting love and gave His life to atone for our sins. What freedom does this gospel bring? From now on we no longer need to fear others' judgment and condemnation, because before God we have already been completely wounded by Him and bound up by Him. Think back to the Garden of Eden. God led Adam to take off the fig-leaf apron he had sewn for himself, not to humiliate him, but to cover his shame. Yet the sinner must first honestly take off the ragged apron woven of his own righteousness, and only then does God, with His own hands, clothe him in the coat of skins bought with a sacrifice's life.
+
+That coat of skins is the robe of righteousness Christ has prepared for us. On the cross Christ was stripped of His outer garment and then of His inner tunic, precisely to take on Himself our naked shame in exchange. So stripping off our own disguises before God is in fact the only way we truly receive His healing and covering.
+
+The precondition for true fellowship is that each of us honestly faces God at the cross. If I have truly experienced, before Christ's cross, that "naked and opened" despair of self; if I have truly experienced that the holiest Judge in the universe has accepted the corrupt me and given me a robe of righteousness, then I am free to share my real self with the body. Then sharing my struggles and weaknesses with others is no longer something shameful or a "spiritual task"; it becomes a channel through which God's grace flows. I can share my shame because He has completely covered my shame. Since the Lamb who was slain was stripped of His outer garment for you and me, and stripped of His inner garment too, so that He could clothe us in His own robe of righteousness, why do we still cling so tightly, before God and before people, to the ragged aprons we sewed ourselves, protecting our false, shining image?
+
+In this sense, I think the church is not a Great Hall of the People full of upright gentlemen. It is more like a public bathhouse in northern China.
+
+Everyone who comes to the bathhouse shares one realization: I'm dirty, and I need to get clean. So old Zhang, already soaking in the pool, would never say to old Li as he comes through the door stripped to the waist, "Whoa, Li, how did you get so dirty?" He just pats the water and says, "Hey, Li, you came for a soak too?" Brothers and sisters, everyone who comes to church is a sinner covered in filth, someone looking for Christ's blood to wash him clean. We are open with one another here, not to satisfy our curiosity and our pride ("Lord, look, I'm not filthy like Brother Zhang"), but to bear one another's weaknesses and together bear witness to the Lord's wonderful grace. So when Paul says, "when I am weak, then am I strong" (2 Corinthians 12:10), he is saying that his weakness shows all the more how vast the Lord's grace and power in him are.
+
+In church, the strangest person is really not the one who admits he has sin and weakness. It is the one who wears the inner garment of morality and the outer robe of piety and still insists on jumping into the pool. What he does is the exact opposite of what a bathhouse is for. Since we are all sinners washed clean by Christ's blood, what is there left to pretend about?
+
+So I encourage the brothers and sisters who have been silent out of fear and shame: don't find green pastures and then hide away to feed yourself alone, keeping God's grace to yourself and saying nothing to hungry members of the body. And don't, because you've gone lame or fallen behind, be ashamed to catch up and resign yourself to being left alone in the wilderness. The weaker you are, the more you need the body to pray together for grace for you. On the other hand, I also want to remind those among us who have already been stripped of outer and inner garments before God, and are ready at any moment to go bare-chested into battle before everyone: honesty must come from love, and it must be for love. Whether we speak or keep silent, ask or don't ask, it should all be for God's glory and the building up of the body. In Eden God did not roughly tear the fig leaves off Adam and Eve. He drew them by grace and mercy to take them off themselves and receive grace.
+
+Sharing our real selves is not about building another, higher-grade spiritual persona. It is what pours out naturally after truly experiencing the redemption and forgiveness of the cross before Christ. If I have truly been known, forgiven and loved by the God who sees all things, how could I hold back that overflowing joy, and not cry out before everyone like the Samaritan woman: "Come, see a man, which told me all things that ever I did"?
+
+May we all, together before the God of grace and mercy, take off the disguise of fig leaves and put on Christ's coat of skins. You will find that the freedom of no longer needing to prove yourself is true peace, because I, just like you, need God's grace.
+
+<p class="signoff">Your brother Joseph, who hopes to stand unclothed with you in the blood of Christ<br>
+Sojourning in Albany, New York<br>
+December 27, in the year of our Lord 2025</p>
+
+<p class="source-note">Originally published on the WeChat public account 天路客小栈 (The Pilgrim's Inn), in the "Covenant Family Letters" collection.</p>
 
 </div>
