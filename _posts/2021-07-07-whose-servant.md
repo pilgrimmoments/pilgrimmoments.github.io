@@ -4,7 +4,7 @@ title: "做谁的仆人"
 title_en: "Whose Servant?"
 category: reading
 date: 2021-07-07 20:00:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "做奴仆是羞耻抑或光荣，要看主人是谁。能做天地主宰的仆人，为祂的名受辱，是何等有福！"
@@ -30,5 +30,25 @@ series_order: 12
 </div>
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+In Luke 22, after following Jesus for three years, the apostles were still arguing, right before the cross, about who would hold the highest place in His kingdom, seeking honor and glory. At that point they still did not understand who Jesus really was, or what the true kingdom He was bringing would look like. People who do not know God naturally think that glory means high position, respect and social standing. But Christ tells us that the law of His kingdom is the exact opposite: the one who humbly serves others (in that Jewish setting, this meant being a slave) is the leader in the kingdom of God.
+
+What turned everything upside down? It is what Packer points out here: whether being a servant is a disgrace or an honor depends on who your master is. After the Spirit came at Pentecost and the apostles truly understood who Christ is and what His kingdom is like, we are surprised to find how completely their values were reversed. In Acts 5, after the apostles were tried and beaten by the council for preaching the gospel, they left "rejoicing that they were counted worthy to suffer shame for his name" (Acts 5:41). This was because they truly understood that the One they served is the only true God. How blessed it is to be a servant of the Lord of heaven and earth! How glorious to suffer shame for proclaiming the name of the God who rules all things! For "God that made the world and all things therein, seeing that he is Lord of heaven and earth, dwelleth not in temples made with hands; neither is worshipped with men's hands, as though he needed any thing, seeing he giveth to all life, and breath, and all things" (Acts 17:24–25). God has no need of our service, yet He invites sinners to become His fellow workers and friends. What grace!
+
+Are we often discouraged by the challenges our faith brings? Have we ever been bitter over the losses we suffered for obeying God? May we often remind ourselves with David's prayer: "For a day in thy courts is better than a thousand. I had rather be a doorkeeper in the house of my God, than to dwell in the tents of wickedness. For the LORD God is a sun and shield: the LORD will give grace and glory: no good thing will he withhold from them that walk uprightly. O LORD of hosts, blessed is the man that trusteth in thee" (Psalm 84:10–12). Blessed are those who serve as slaves in God's house and are persecuted for righteousness' sake!
+
+<div class="excerpt" markdown="1">
+
+Packer notes that God's lifting of Joseph from the prison to be Pharaoh's prime minister is a picture of what He does for every Christian: from being Satan's prisoner, one is brought into a position of trust in God's service, and life is transformed at once. Whether a servant's lot is a disgrace or an honor depends on whose servant he is.
+
+<p class="src">Summarized from J. I. Packer, <em>Knowing God</em></p>
+
+</div>
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

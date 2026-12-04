@@ -4,7 +4,7 @@ title: "今天如何认识主耶稣"
 title_en: "How We Know Jesus Today"
 category: reading
 date: 2021-07-02 20:00:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "复活的基督仍在聚会中与我们同在，借着圣经亲口对我们说话，借着圣灵开启我们的心。"
@@ -30,5 +30,21 @@ series_order: 10
 </div>
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+When Jesus was on earth in the flesh, He ate, walked, talked with and taught His disciples every day. After He rose from the dead, He miraculously appeared in the midst of the disciples' gathering. Do we long to know the Lord Jesus today? God promises us: "He that cometh to God must believe that he is, and that he is a rewarder of them that diligently seek him" (Hebrews 11:6). Christ is still alive today and reigns at the right hand of God the Father. How can we, like the disciples, see Him, hear Him speak and have fellowship with Him? By looking and thinking with the eyes of faith. Jesus Christ also promises us: "For where two or three are gathered together in my name, there am I in the midst of them" (Matthew 18:20). When we gather in the Lord's name, Christ is present among us just as He appeared among the disciples. He speaks to us Himself through the Scriptures, and opens our hearts by the Holy Spirit, so that we come to know Him more and more.
+
+<div class="excerpt" markdown="1">
+
+Packer asks whether we long to know God like this, and gives two steps. First, we must recognize how little we know Him, and learn to measure ourselves not by our knowledge about God or our gifts and responsibilities in the church, but by how we pray and what goes on in our hearts. Second, we must seek the Savior. Only those who seek the Lord Jesus until they find Him (and He has promised that those who seek Him with all their heart will find Him) can stand before the world and testify that they have known God.
+
+<p class="src">Summarized from J. I. Packer, <em>Knowing God</em></p>
+
+</div>
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

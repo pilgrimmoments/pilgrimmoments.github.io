@@ -4,7 +4,7 @@ title: "启示录12章：与魔鬼的争战"
 title_en: "Revelation 12: The War with the Devil"
 category: reading
 date: 2021-07-11 20:00:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "想读经就难以专注，想服侍就有各种拦阻——这是那恶者的火箭。但基督已经得胜，务要抵挡魔鬼。"
@@ -32,5 +32,25 @@ series_order: 1
 </div>
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+Revelation 12 records the war in which the dragon, that is, the devil, persecutes the church and God's people. One clear sign that we belong to Christ is that Satan himself comes to attack us. The Scottish Puritan Samuel Rutherford wrote: "The devil's war is better than the devil's peace.... Suspect dumb holiness: when the dog is kept out of door, he howls to be let in again."
+
+As Dr. Beeke says here, when we want to read the Bible, it is hard to concentrate; when we want to serve the church, all kinds of sudden interruptions get in the way; when we want to know God more deeply and sit down to read, our minds suddenly fill with worries about work, relationships and daily life, or even neutral thoughts, that pull our attention away. These are "the fiery darts of the wicked" (Ephesians 6:16), the devil's traps that stir up our sinful nature and lure us away from God toward sin. And sin is often deceptive. When it comes to us it is like the kiss of Judas, or like the fruit of the tree of the knowledge of good and evil that looked so "pleasant to the eyes" to Eve. Facing such a cunning enemy, and knowing how weak and limited I am, what should I do?
+
+The Christian's comfort is that Christ has already defeated the devil by His death and resurrection, and He has given us a sure promise: "Submit yourselves therefore to God. Resist the devil, and he will flee from you" (James 4:7). So our new life can also keep overcoming sin, but we must rouse our hearts to stay alert, facing the struggles within us every moment and the battle every day. Lord, help me to stand firm on the foundation of truth, to be watchful always, to overcome often, and to glorify the name of Christ.
+
+<div class="excerpt" markdown="1">
+
+Beeke gives everyday examples: we can sit and take in the evening news with ease, but the moment we turn from it to pick up our Bible our attention vanishes; we can browse online for hours, yet as soon as we try to pray we feel sleepy. This, he says, is how Satan works, and we must recognize him as our enemy, who has countless ways of coming against us.
+
+<p class="src">Summarized from Joel R. Beeke, <em>Revelation</em> (The Lectio Continua Expository Commentary), on 12:1–17</p>
+
+</div>
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

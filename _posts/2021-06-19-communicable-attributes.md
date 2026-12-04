@@ -4,7 +4,7 @@ title: "效法神可传递的属性"
 title_en: "Imitating God's Communicable Attributes"
 category: reading
 date: 2021-06-19 21:00:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "新生命渴望更认识救我们的主；心意更新而变化，就是在圣洁、慈爱、信实、公义上效法基督。"
@@ -28,5 +28,23 @@ series_order: 5
 </div>
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+God's works are shown not only in the words and deeds of Jesus Christ recorded in the Gospels, but on every page of the Old and New Testaments. When God has opened our eyes and ears and we have tasted the powers of the world to come, our new life naturally wants to know more of the Holy One who saved us. And God's purpose for His people is that we be "transformed by the renewing of your mind." This renewal points to leaving the old self and living a new life. And the transformation? What am I to be transformed into? God tells me to be conformed to the image of Christ, that is, for my life to display the pattern in which God first made me, the "image of God."
+
+So we should know, experience and imitate God's "communicable" attributes and character, like those Packer names here: holiness, love and mercy, reliability, faithfulness, kindness, patience and justice. This requires us to examine what God loves and what He hates according to the statutes and judgments He has given, and to let them direct my path every day. Only then can I follow in Christ's footsteps and, like Him, increase "in wisdom and stature, and in favour with God and man."
+
+<div class="excerpt" markdown="1">
+
+Packer lays out the plan of his study: God's divine attributes that set the Creator apart from His creatures (His self-existence, infinity, eternity and unchangeableness); His powers (almighty, all-knowing, everywhere present); and His moral perfections revealed in word and deed: holiness, love and mercy, truthfulness, faithfulness, goodness, patience and justice. He points to the Westminster Shorter Catechism, Q. 4, "What is God?" Answer: "God is a Spirit, infinite, eternal, and unchangeable, in his being, wisdom, power, holiness, justice, goodness, and truth."
+
+<p class="src">Summarized from J. I. Packer, <em>Knowing God</em>, chapter 1</p>
+
+</div>
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

@@ -4,7 +4,7 @@ title: "神乐意让我们认识祂"
 title_en: "God Makes Himself Known"
 category: reading
 date: 2021-07-06 20:00:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "认识一个人需要对方愿意向我们敞开；认识神，也全在于神主权的拣选与启示。"
@@ -30,5 +30,23 @@ series_order: 11
 </div>
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+To know a person, that person has to allow us to know them and show us who they are. In the same way, to know God, God must reveal Himself to us; only then can we know a God whom our eyes cannot see and our hands cannot touch. God is pleased to reveal Himself to those who seek Him, and our salvation rests on God's sovereign choosing and calling. The Bible says we were dead in trespasses and sins, but God made us alive (Ephesians 2:1). If God Himself did not open our blind eyes and give us the eyes of faith, how could we see "the brightness of his glory"? If God did not give us new life and turn our hearts of stone, dead in sin, into hearts of flesh, how could we follow Him?
+
+Glory to God alone, for He has truly had mercy on us. He did not treat us as He treated those who would not believe: "He hath blinded their eyes, and hardened their heart; that they should not see with their eyes, nor understand with their heart, and be converted, and I should heal them" (John 12:40). Instead, "he hath chosen us in him before the foundation of the world, that we should be holy and without blame before him in love" (Ephesians 1:4), so that through Christ, the only way, the truth and the life, we might know the only true God. Blessing, honor, glory, dominion and power be to God, for He has had mercy on us unworthy sinners!
+
+<div class="excerpt" markdown="1">
+
+Packer observes that how far we know another person depends more on them than on us: our knowledge of others is the result of their letting us know them, not of our trying to know them. So it is with God, as Jesus said to His disciples: "Ye have not chosen me, but I have chosen you" (John 15:16).
+
+<p class="src">Summarized from J. I. Packer, <em>Knowing God</em></p>
+
+</div>
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

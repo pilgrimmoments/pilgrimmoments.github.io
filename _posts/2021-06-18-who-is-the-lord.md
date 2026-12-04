@@ -4,7 +4,7 @@ title: "“耶和华是谁？”"
 title_en: "\"Who Is the LORD?\""
 category: reading
 date: 2021-06-18 22:00:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "从法老到彼拉多，不认识神是罪最大的苦果；基督徒若不认识所跟随的主，就是蒙着眼睛走十字架的路。"
@@ -30,5 +30,23 @@ series_order: 4
 </div>
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+At the beginning of the Old Testament, facing God's servant Moses, Pharaoh said, "Who is the LORD, that I should obey his voice to let Israel go? I know not the LORD, neither will I let Israel go." In the New Testament the same scene plays out again. Standing before Truth itself, before Jesus Christ, the Word through whom God made the worlds, Pilate asks the same kind of question: "What is truth?"<br>
+At bottom, the problem of people who do not know God is not that their deeds are evil, but that they do not know God. They ignore God's general revelation, His great creation, just as Romans says: "For the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made, even his eternal power and Godhead; so that they are without excuse: because that, when they knew God, they glorified him not as God, neither were thankful; but became vain in their imaginations, and their foolish heart was darkened." Even when they face the word God has given, the Bible, and the Word made flesh, Christ, they still do not know Him. Not knowing God is sin's bitterest fruit: "My people are destroyed for lack of knowledge."<br>
+And what about Christians? We have already set out on the road of following Christ. But if we do not know the Lord we follow, then, as Packer puts it, we walk the way of the cross blindfolded, stumbling and without direction, not knowing the road ahead or what God's will is in each choice of daily life. So we should strive to know the living God more deeply, to know His nature and His person, and to pour our finite existence into His infinite goodness. Only then can we, like Job, enjoy "the secret of God" as His close friend.
+
+<div class="excerpt" markdown="1">
+
+Packer answers the objection that studying the nature and person of God is impractical and irrelevant to life. On the contrary, he says, it is the most practical pursuit anyone can engage in, because knowing God is crucial for living our lives. Neglect it, and we are condemned to go through life blindfolded, stumbling about with no sense of direction and no understanding of what surrounds us.
+
+<p class="src">Summarized from J. I. Packer, <em>Knowing God</em>, chapter 1</p>
+
+</div>
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

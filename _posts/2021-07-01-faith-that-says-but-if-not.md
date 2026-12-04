@@ -4,7 +4,7 @@ title: "“即或不然”的信心"
 title_en: "Faith That Says “But If Not”"
 category: reading
 date: 2021-07-01 20:00:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "但以理的三个朋友说“即或不然”——这是全然交托、单单归荣耀给神的信心；圣经里的每个“然而”，也都是神彰显主权与恩典的时刻。"
@@ -35,5 +35,28 @@ series_order: 9
 </div>
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+When King Nebuchadnezzar ordered Daniel's three friends to bow down to his idol or be thrown into the fiery furnace, they answered firmly: "O Nebuchadnezzar, we are not careful to answer thee in this matter. If it be so, our God whom we serve is able to deliver us from the burning fiery furnace, and he will deliver us out of thine hand, O king. But if not, be it known unto thee, O king, that we will not serve thy gods, nor worship the golden image which thou hast set up" (Daniel 3:16–18).<br>
+"But if not" faith is faith that surrenders everything; it is faith that gives glory to God alone. For whether I live or die, my only comfort is that I, with body and soul, belong to my faithful Savior Jesus Christ (Heidelberg Catechism, Q. 1).
+
+Besides "but if not," another important turn in the Bible is the word "but" or "nevertheless." If we savor each of these "buts," we will find that every one of them is a moment when God displays His sovereignty and grace, "for as the heavens are higher than the earth, so are my ways higher than your ways, and my thoughts than your thoughts" (Isaiah 55:9). If our lives truly carry the hope of this "but," humbly waiting for God's will to be revealed, then like Job we can be fully assured of God's sovereignty and salvation. Such faith can even drive our hearts to cry out: "Though he slay me, yet will I trust in him" (Job 13:15).
+
+Is this not also the cry of Christ? As the Father led Him step by step toward the cross, He prayed, "Father … nevertheless not my will, but thine, be done" (Luke 22:42). And on the cross, did He not cry with a loud voice, "Father, into thy hands I commend my spirit" (Luke 23:46), and so obey unto death?
+
+Brothers and sisters, perhaps like the disciples you will ask, "This is an hard saying; who can hear it?" Yet Jesus Christ tells us, "Therefore said I unto you, that no man can come unto me, except it were given unto him of my Father" (John 6:65). May God give us grace and enough faith that, like the father of that boy, we pray with tears: "Lord, I believe; help thou mine unbelief" (Mark 9:24).
+
+<div class="excerpt" markdown="1">
+
+Packer says there is no peace like the peace of those whose minds are fully assured that they have known God, that God has known them, and that this relationship guarantees God's favor to them in life, through death and on for ever. He points to Shadrach, Meshach and Abednego: "But if not" — if no deliverance came — they would still not serve the king's gods. Live or die, they were content.
+
+<p class="src">Summarized from J. I. Packer, <em>Knowing God</em>, chapter 2</p>
+
+</div>
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

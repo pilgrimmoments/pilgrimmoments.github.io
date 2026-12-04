@@ -4,7 +4,7 @@ title: "大雾山爬山退修记"
 title_en: "A Hiking Retreat in the Smoky Mountains"
 category: devotions
 date: 2021-05-19 00:23:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "爬山如走天路：低头只见眼前的大石头，抬头凭信心看前面的路；这条路是基督先开辟、众圣徒夯实的。"
@@ -24,5 +24,26 @@ image: /assets/img/moments/2021-05-19-1.jpg
 真的是越多的来品尝上帝话语的甘甜，越多的来思想他在我们生命中的作为的时候，我就越发地感恩上帝这长阔高深的爱。愿颂赞、尊贵、荣耀、权势都归给那坐宝座的和被杀的羔羊，直到永永远远！
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+The busy semester has ended, but the pressure of research and writing over the past few months has still left me a little short of breath. I'm thankful that Nick worked hard to prepare a trip for us to hike in the Smoky Mountains and draw back into God's presence, just as Psalm 46 says: "Be still, and know that I am God."<br>
+Along the way we gazed at towering ridges and marveled at God's great creation: "The heavens declare the glory of God; and the firmament sheweth his handywork." And we had brothers walking with us, exhorting and encouraging one another in the Lord: "Behold, how good and how pleasant it is for brethren to dwell together in unity!"<br>
+What meant the most was how the climb pictured the whole Christian life, much as *The Pilgrim's Progress* describes it.
+
+- When we were at the foot of the mountain getting ready to set out, we had only heard others say how beautiful the view from the summit was. That is how it is before we know God: "I have heard of thee by the hearing of the ear," but never "now mine eye seeth thee."
+- As we started up with our heavy packs, wasn't that like Christian in the book setting out on the heavenly road with the burden of his remaining sin, passing through every kind of hardship and danger?
+- When we had a chance to rest where the trees thinned out and look far off to the final summit, wasn't that like God, when we are weary and faint, letting us glimpse a corner of His kingdom and the radiance of His glory, strengthening our faith and renewing us from strength to strength?
+- When I walked among the dense, towering trees, so bent under my load that I could only shuffle forward with my head down, staring at how big the rocks in front of my feet were, wasn't that like the weaknesses a Christian goes through in life, looking only at the hardship right in front of us and forgetting that "I can do all things through Christ which strengtheneth me"?
+- But when, through prayer and meditation, I "stood fast in the Lord," I could lift my head and see a long stretch of the road ahead. Isn't that like our faith being strengthened, so that we "run with patience the race that is set before us"? And when by faith we look at "the joy that was set before" us and the road ahead, don't those rocks that looked so huge when we were staring down, the especially big challenges and difficulties right in front of us, become so small along this long journey?
+- When we finally reached the summit and looked back over the endless mountains, all we could think of was how God had led us step by step and given us strength on the long way. Isn't that like the day when we have passed through this hard life, finished our course, fought the good fight and entered God's kingdom, and, looking back, see everywhere that "thou crownest the year with thy goodness; and thy paths drop fatness"?
+
+Finally, when I saw this winding gravel path, I thought of how pioneers first cut a way through the wild hills, and then countless hikers packed it down step by step and laid its foundation bag of gravel by bag of gravel, so that we have a path to walk today, even though it is still hard. It reminded me of the narrow way of the cross that Christians walk. Is it not a true picture of Jesus Christ becoming flesh, fulfilling all righteousness on earth, dying, being buried, descending into hell, rising on the third day, and finally ascending into glory? Like that first pioneer, Christ opened this way of life for us through the despair and darkness of sin. And through two thousand years of church history, countless saints have followed in His footsteps, little by little packing down and widening this road of truth, so that today we too can take up our cross and follow the Lord, running from the hopeless City of Destruction toward the glorious kingdom of God, walking on "the foundation of the apostles and prophets."
+
+The more I taste the sweetness of God's word and the more I think about His work in our lives, the more grateful I am for the breadth and length and depth and height of His love. "Blessing, and honour, and glory, and power, be unto him that sitteth upon the throne, and unto the Lamb for ever and ever!"
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>
