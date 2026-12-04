@@ -11,6 +11,9 @@ telegram: false
 summary: "婚姻中的爱不是等对方先做好，而是在永恒的盟约里，每天选择舍己、接纳一个不完全的她和一个不完全的我。"
 summary_en: "Love in marriage doesn't wait for the other to go first; within a lifelong covenant it chooses each day to lay itself down and accept two imperfect people."
 tags: ["婚姻", "家庭", "以弗所书"]
+image: /assets/img/art/rembrandt-jewish-bride.jpg
+image_credit_zh: "伦勃朗《犹太新娘》（约1665年，阿姆斯特丹国立博物馆）"
+image_credit: "Rembrandt, The Jewish Bride (c. 1665), Rijksmuseum"
 ---
 
 <div class="zh" markdown="1">

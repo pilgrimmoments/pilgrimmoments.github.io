@@ -10,6 +10,9 @@ telegram: false
 summary: "得救的确据：更新的爱、谦卑、顺服，以及最重要的——经过试炼的信心。"
 summary_en: "Marks of assurance: a renewed love, humility, obedience — and above all, faith that has been tested."
 tags: ["信心"]
+image: /assets/img/art/paton-christian-at-the-cross.jpg
+image_credit_zh: "约瑟·诺埃尔·帕顿《基督徒在十字架脚前》（《天路历程》）"
+image_credit: "Joseph Noel Paton, Christian at the Foot of the Cross (The Pilgrim's Progress)"
 ---
 
 <div class="zh" markdown="1">

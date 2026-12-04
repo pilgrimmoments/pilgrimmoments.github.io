@@ -12,6 +12,9 @@ summary_en: "Sin defaced the image of God in us; in Christ God is renewing it �
 series: knowing-god
 series_order: 17
 tags: ["认识神", "巴刻", "诗篇", "罗马书"]
+image: /assets/img/art/michelangelo-creation-of-adam.jpg
+image_credit_zh: "米开朗基罗《创造亚当》（约1512年，西斯廷礼拜堂）"
+image_credit: "Michelangelo, The Creation of Adam (c. 1512), Sistine Chapel"
 ---
 
 <div class="zh" markdown="1">

@@ -10,6 +10,9 @@ telegram: false
 summary: "启示录以邀请结束：口渴的人都当来，白白取生命的水喝。阿们，主耶稣啊，我愿你来！"
 summary_en: "Revelation ends with an invitation: let the thirsty come and drink freely. Amen — come, Lord Jesus!"
 tags: ["启示录", "周毕克", "约翰福音", "腓立比书"]
+image: /assets/img/art/dore-new-jerusalem.jpg
+image_credit_zh: "多雷《新耶路撒冷》（1866年《图尔大圣经》）"
+image_credit: "Gustave Doré, The New Jerusalem (La Grande Bible de Tours, 1866)"
 series: revelation
 series_order: 11
 ---

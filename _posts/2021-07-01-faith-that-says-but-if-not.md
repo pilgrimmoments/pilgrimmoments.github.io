@@ -10,6 +10,9 @@ telegram: false
 summary: "但以理的三个朋友说“即或不然”——这是全然交托、单单归荣耀给神的信心；圣经里的每个“然而”，也都是神彰显主权与恩典的时刻。"
 summary_en: "“But if not” — the faith of Daniel's friends, wholly entrusted to God; every “but” in Scripture marks a moment of God's sovereign grace."
 tags: ["认识神", "巴刻", "信心", "但以理书", "约伯记"]
+image: /assets/img/art/dore-fiery-furnace.jpg
+image_credit_zh: "多雷《沙得拉、米煞、亚伯尼歌在火窑中》（1866年《图尔大圣经》）"
+image_credit: "Gustave Doré, Shadrach, Meshach and Abednego in the Furnace (La Grande Bible de Tours, 1866)"
 series: knowing-god
 series_order: 9
 ---
