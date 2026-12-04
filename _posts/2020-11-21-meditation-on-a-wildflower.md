@@ -3,6 +3,7 @@ layout: post
 title: "关于一朵野花的默想"
 title_en: "Meditation on a Wildflower"
 category: devotions
+home_pin: true
 date: 2020-11-21 18:00:00-05:00
 has_en: false
 source: wechat-moments

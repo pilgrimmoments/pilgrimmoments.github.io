@@ -24,7 +24,10 @@ wide: true
 </section>
 
 <div class="cards">
-  {% for post in site.posts limit: 12 %}{% include post-card.html post=post %}{% endfor %}
+  {% assign home_posts = site.posts | where_exp: "p", "p.home_hide != true" | where_exp: "p", "p.home_pin != true" %}
+  {% for post in home_posts limit: 11 %}{% include post-card.html post=post %}{% endfor %}
+  {% assign pinned = site.posts | where: "home_pin", true %}
+  {% for post in pinned %}{% include post-card.html post=post %}{% endfor %}
 </div>
 
 <p class="more-link">

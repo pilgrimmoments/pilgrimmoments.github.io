@@ -3,6 +3,7 @@ layout: post
 title: "预备这房子成为别人的祝福"
 title_en: "Preparing the House to Be a Blessing"
 category: devotions
+home_hide: true
 date: 2026-07-02 21:39:00-04:00
 has_en: false
 source: wechat-moments
