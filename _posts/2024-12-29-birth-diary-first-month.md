@@ -11,6 +11,7 @@ author: 盟盟
 summary: "盟盟写给恩洁的日记，从出生第一天到满月：喂奶的眼泪、爸爸的守护、教会的爱，还有在软弱中学习信靠神的功课。"
 summary_en: "Meng's diary to our daughter from her first day to one month old — tears, a father's care, the church's love, and learning to trust God in weakness."
 tags: ["家庭", "苦难", "信心", "祷告"]
+image: /assets/img/moments/2024-12-29-diary.jpg
 series: first-month
 series_order: 2
 ---

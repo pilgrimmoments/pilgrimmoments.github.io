@@ -11,6 +11,7 @@ author: 盟盟
 summary: "盟盟分享恩洁出生的经过：立志顺产、不打无痛，在十几个小时的疼痛和等待里，经历上帝真实的搭救。"
 summary_en: "Meng shares the story of our daughter's birth: hours of pain and waiting in which she experienced God's real deliverance."
 tags: ["见证", "苦难", "家庭", "信心"]
+image: /assets/img/moments/2024-12-03-birth.jpg
 series: first-month
 series_order: 1
 ---
