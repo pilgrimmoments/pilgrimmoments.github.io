@@ -4,7 +4,7 @@ title: "接待主的人"
 title_en: "Those Who Welcomed the Lord"
 category: devotions
 date: 2021-08-19 20:00:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "从幔利橡树下的亚伯拉罕到爬上桑树的撒该：接待主的殊荣，原是神在他们里面生发的信心。"
@@ -26,5 +26,21 @@ image: /assets/img/moments/2021-08-19-1.jpg
 这一位“充满万有者（弗1:23）”今天也在我的身边，“离我们并不远（徒17:27）”，但我可否常常怀着信心，眺望等候基督在我生命中的显现吗？我有借着悔改、认罪、预备自己来欢欢喜喜地接待他吗？
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+"And the LORD appeared unto him in the plains of Mamre: and he sat in the tent door in the heat of the day; and he lift up his eyes and looked, and, lo, three men stood by him: and when he saw them, he ran to meet them from the tent door, and bowed himself toward the ground, and said, My Lord, if now I have found favour in thy sight, pass not away, I pray thee, from thy servant: let a little water, I pray you, be fetched, and wash your feet, and rest yourselves under the tree: and I will fetch a morsel of bread, and comfort ye your hearts; after that ye shall pass on: for therefore are ye come to your servant. And they said, So do, as thou hast said." (Genesis 18:1–5)
+
+In Genesis 18, when Abraham received the Lord and the angels, he first bowed himself to the ground, then hurried to prepare food to serve God and the angels. And he heard the Lord say to him, "So do, as thou hast said."
+
+In Luke 19, the tax collector Zacchaeus was given the same honor of receiving the Lord Christ. When Jesus came to Jericho, Zacchaeus, eager to see Him, climbed a tree to watch for Him. When Jesus reached the place, He looked up and said to him, "Zacchaeus, make haste, and come down; for to day I must abide at thy house" (Luke 19:5). What a blessing! And how did Zacchaeus respond? He repented before the Lord Jesus, the Son of God: he gave to the poor and restored what he had taken by false accusation. And he heard Jesus say, "This day is salvation come to this house, forsomuch as he also is a son of Abraham" (Luke 19:9).
+
+From Abraham at the beginning to Zacchaeus in the New Testament, both were given the honor of receiving and serving Jesus. On the surface it looks like their own eager hospitality. But in truth it was God who worked faith in them and opened their eyes to see that this was Christ, the Son of the living God. They came before Christ, confessed their sins and repented, bowed to the ground, and received Christ's precious salvation and blessing. And they joyfully welcomed Jesus Christ into their homes and enjoyed fellowship with God.
+
+This same One, "the fulness of him that filleth all in all" (Ephesians 1:23), is beside me today, "not far from every one of us" (Acts 17:27). But do I often watch in faith, waiting for Christ to show Himself in my life? Am I preparing myself through repentance and confession to welcome Him with joy?
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

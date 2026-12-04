@@ -4,7 +4,7 @@ title: "敬畏耶和华在乎恨恶邪恶"
 title_en: "The Fear of the LORD Is Hatred of Evil"
 category: devotions
 date: 2023-08-21 08:38:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "敬畏神，就是恨恶罪恶；而圣洁的神竟为我们成为罪，这更催促我们与罪争战。"
@@ -27,5 +27,21 @@ The fear of the LORD is hatred of evil. Pride and arrogance and the way of evil 
 公义、圣洁的上帝为我们的缘故成为罪，并且承受上帝对于罪的咒诅和审判，这就更让我们看到基督那长阔高深的爱，乃是过于人所能测度的。如此，我们岂不更应当效法基督，求神使我们更加的敬畏神，与罪和私欲征战、得胜，并且恨恶罪恶吗？
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+"The fear of the LORD is hatred of evil. Pride and arrogance and the way of evil and perverted speech I hate." (Proverbs 8:13, ESV)
+
+When we talk about fearing God, what exactly are we talking about? How should I live if I am to fear God? Wisdom, whom Solomon personifies in Proverbs, gives us a practical answer: hate evil. Joseph is the best example. When he was sold into slavery in Egypt and his master's wife tried to seduce him, he refused outright because he feared God: "How then can I do this great wickedness, and sin against God?" (Genesis 39:9). What enabled Joseph to refuse the temptation was his fear of God, and his fear of God showed itself in his flat refusal of evil and his hatred of it. In the same way, in the New Testament Christ Jesus tells us: "If ye love me, keep my commandments" (John 14:15); and "if any man love God, the same is known of him" (1 Corinthians 8:3). The fruit of keeping God's law is rejecting and hating sin, because sin is breaking God's law, twisting the order God set up at creation, and falling short of God's glory.
+
+But when we build on this foundation and go on to consider Christ and Him crucified, it moves us even more. Jesus Christ is God Himself. He is holiness itself, with nothing to do with sin and unable to draw near to sin. He is righteousness itself, and He must judge evil. When sin, and the sinner who carries it, comes before God, he falls down like the prophet Isaiah: "Woe is me! for I am undone; because I am a man of unclean lips, and I dwell in the midst of a people of unclean lips: for mine eyes have seen the King, the LORD of hosts" (Isaiah 6:5). "God judgeth the righteous, and God is angry with the wicked every day" (Psalm 7:11).
+
+Yet this very holy and righteous God became sin for our sake, as Isaiah says: "Surely he hath borne our griefs, and carried our sorrows… But he was wounded for our transgressions, he was bruised for our iniquities… and the LORD hath laid on him the iniquity of us all… because he had done no violence, neither was any deceit in his mouth. Yet it pleased the LORD to bruise him; he hath put him to grief: when thou shalt make his soul an offering for sin… and he bare the sin of many, and made intercession for the transgressors" (Isaiah 53:4–12). And as Paul says: "For our sake he made him to be sin who knew no sin, so that in him we might become the righteousness of God" (2 Corinthians 5:21, ESV).
+
+The righteous and holy God became sin for our sake and bore God's curse and judgment on sin. This shows us all the more the breadth and length and depth and height of Christ's love, which passes all human understanding. That being so, should we not all the more follow Christ's example, asking God to make us fear Him more, to fight and overcome sin and our own desires, and to hate evil?
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

@@ -4,7 +4,7 @@ title: "神的形象在我们里面更新"
 title_en: "The Image of God Renewed in Us"
 category: reading
 date: 2021-08-23 20:00:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "神起初照自己的形象造人，罪败坏了这形象；神借着基督在我们里面重新塑造，是全人全心的更新。"
@@ -32,5 +32,21 @@ image_credit: "Michelangelo, The Creation of Adam (c. 1512), Sistine Chapel"
 </div>
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+When God first created us, He gave us His own image. This image is not about our appearance; it is His "communicable attributes," His own moral attributes. God's purpose was that we would display His goodness, holiness, righteousness and wisdom in the created world and so glorify Him. When we sinned and fell, all these moral attributes were corrupted by sin. But through Christ's salvation God means to form that image in us again: "Create in me a clean heart, O God; and renew a right spirit within me" (Psalm 51:10). This shows that a Christian's life is not only renewed little by little in matters of church and faith, coming to live like the Lord; it is the renewal of the whole person and the whole heart. The way a Christian views politics, economics, culture, history, art and the natural world should all be renewed by Scripture, so that we understand and handle every matter of real life by the spiritual principles God reveals in the Bible. As Paul urges us: "Be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God" (Romans 12:2). God's will is not far from us. If we diligently read Scripture, meditate on it, and humbly commit everything to God in prayer, He is glad to give us His wisdom and the way we should walk, as David said: "Behold, thou desirest truth in the inward parts: and in the hidden part thou shalt make me to know wisdom" (Psalm 51:6).
+
+<div class="excerpt" markdown="1">
+
+Packer explains that theologians group God's spirituality, freedom and omnipotence, together with His moral attributes such as goodness, truth, holiness and righteousness, as His "communicable" attributes, because these are the qualities God passed on to man when He made him in His own image (Genesis 1:26). Man was made a free, spiritual, responsible moral being, able to know God and respond to Him, and by nature good, true, holy and upright: in a word, godly. In the fall man lost the moral qualities of that image, and God's image in him was everywhere defaced. But now, through His plan of full redemption, God is restoring that ruined image in believers by communicating these qualities to them again. That is what Scripture means when it speaks of Christians being renewed in the image of Christ (2 Corinthians 3:18) and of God (Colossians 3:10).
+
+<p class="src">Summarized from J. I. Packer, <em>Knowing God</em></p>
+
+</div>
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>

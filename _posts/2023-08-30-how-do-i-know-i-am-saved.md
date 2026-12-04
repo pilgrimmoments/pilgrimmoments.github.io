@@ -4,7 +4,7 @@ title: "我如何知道我是得救的？"
 title_en: "How Do I Know I Am Saved?"
 category: devotions
 date: 2023-08-30 22:51:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "得救的确据：更新的爱、谦卑、顺服，以及最重要的——经过试炼的信心。"
@@ -24,5 +24,17 @@ image_credit: "Joseph Noel Paton, Christian at the Foot of the Cross (The Pilgri
 最后也是最重要的：试炼。我的信心是否经过试炼？面对试炼和试探，我的反应是什么？我是“来真的”吗？
 
 <p class="source-note">原发于微信朋友圈，是听 John MacArthur 讲道《How do I know if I'm really saved?》的笔记。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+1. A renewed love. What do we really love in our lives? Since coming to faith, do I have a new object of love: heavenly, spiritual and holy things?<br>
+2. Humility. Do I truly see my own corruption and weakness, and confess with heart and mouth alike that salvation comes from God and not from any merit of mine?<br>
+3. Obedience. Have I begun to obey God and His word? Not perfect obedience (never sinning), but a brand-new obedience that runs against my nature.
+
+Last and most important: trials. Has my faith been tested? How do I respond to trials and temptations? Am I "for real"?
+
+<p class="source-note">First posted on WeChat Moments: notes from John MacArthur's sermon "How Do I Know If I'm Really Saved?"</p>
 
 </div>

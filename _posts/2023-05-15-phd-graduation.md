@@ -5,7 +5,7 @@ title_en: "PhD Graduation: Closing Nine Years of Study Abroad"
 category: updates
 section: life
 date: 2023-05-15 12:00:00-04:00
-has_en: false
+has_en: true
 source: wechat-moments
 telegram: false
 summary: "博士毕业恰逢母亲节：这段始于母亲离世的旅程，是神把流泪谷变为泉源之地的见证。"
@@ -41,5 +41,35 @@ image: /assets/img/moments/2023-05-15-1.jpg
 Soli Deo Gloria! 愿一切的荣耀颂赞都归给他！
 
 <p class="source-note">原发于微信朋友圈。</p>
+
+</div>
+
+<div class="en" markdown="1">
+
+Today I finally brought nine years of studying abroad to a close: I have graduated with my PhD! 🎓
+
+I still remember arriving at Purdue in 2014 as a freshman with my suitcase. I was just a kid who understood nothing: I didn't know what I was going to do, what I wanted to do, or what life was for. But thanks be to God's grace. Though I didn't know why I had come to America, God knew the road ahead of me, for His thoughts are higher than our thoughts and His ways higher than our ways (Isaiah 55:9). Step by step God led me, so that at Purdue I came to know God, came to know Meng, grew up and matured, became a man and started a family. He placed in my life a great cloud of witnesses: spiritual fathers and mothers who were like family, who shepherded Meng and me, taught us, and set an example of godliness, so that I could learn what it means to be a man of God, a husband, a father, a son and a servant.
+
+But in 2019 all this entered a new chapter. That is why my PhD has been far more to me than a degree. It has been a process in which my life was turned around, and a journey of witnessing God's work.
+
+My PhD journey began in January 2019. I had just been through my mother's death, upheaval in our family, and needless hurt from relatives. All I had was an offer for a self-funded master's program at Purdue, and because of what had happened at home, the tuition my parents had set aside for me had turned into a financial burden. But on top of all that rubble, God's good purpose stood, just like Joseph's heart at the end: "But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive" (Genesis 50:20). This is exactly what God, in His power and mercy, worked in me, for "by the grace of God I am what I am: and his grace which was bestowed upon me was not in vain" (1 Corinthians 15:10). Just three days after I got back to the U.S. from dealing with things at home, the Spirit of God moved my advisor. I hadn't heard from her in a long time, but she suddenly reached out to see how I was, told me she had a project that could fund me, and asked whether I would like to do a PhD with her. I had never applied to a PhD program and had no experience at all in the field. Yet through this opportunity that came out of nowhere, God completely solved our family's financial problem, and the funding for my four-plus years of PhD was exactly what our family had lost in the upheaval! God allows the wicked to oppress His people, but He is able to turn loss into blessing, as He turns the valley of Baca into a place of springs (Psalm 84). That was how my PhD journey began.
+
+The road was full of hardships, of course, but God is faithful, for as it is written: "I can do all things through Christ which strengtheneth me" (Philippians 4:13). God did not simply start the journey and put me on the track. He also gave me enough strength and wisdom and blessed the work of my hands, and the Holy Spirit carried me through by means of my advisor and the people around me.
+
+At the end of 2018, God moved me in prayer: "2019 will be a year of great calamity, but in the end I will be glorified in you." At the time the Spirit brought to my mind Christ's prayer in Gethsemane: "Nevertheless not as I will, but as thou wilt" (Matthew 26:39). At the start of 2019, through suffering, God let me experience how the peace that comes from Him, "which passeth all understanding," keeps the heart and mind in Christ Jesus (Philippians 4:7). At the end of 2019, by His mighty hand, He likewise led Meng and me into the covenant of marriage, and glorified His own name through our wedding and our testimony.
+
+And today is a special day, because it is both my graduation ceremony, the day God puts a temporary period on my journey at Purdue, and Mother's Day. This journey began when my mother went home to heaven, and it ends on the day set aside to honor a lifetime of a mother's labor and sacrifice. So, just as I took the English name Joseph, may I be made low, and may God's name be lifted high in me. And may my mother, as she witnesses from heaven the grace God has worked here in time and space, be comforted in heart like Joseph's mother Rachel, for "God hath taken away my reproach" (Genesis 30:23).
+
+These past few days, as I have meditated again and again on God's grace and mercy over these years, I have been moved to tears more than once. Lord, how deeply I long for Your return, because on that day I will be free from the entanglement of sin, enter into rest, and worship You together with my mother whom I miss in the kingdom of heaven! But I know that You still keep my life and breath today because You still entrust to me duties to fulfill, battles to fight and a race to run. So until that day, may my life burn for You. Not my will, but may Your will be done in my life. See He comes to reign!
+
+Finally, a few reflections from my PhD years:
+
+The essence of science is discovering objective laws that already exist in the natural world. That is why scientific work in English is called "re-search," not "creation." If we discover ever so many laws of nature that are already there, yet do not know the Master who designed and created them all, then scientists are truly to be pitied.
+
+In recent years I have also read many biographies and stories of famous people, and what strikes me most is this: the young die and the old die; the poor die and the rich die too; students die, and Nobel-winning scientists die as well; philosophers die, and so do politicians. Whatever we gain in this life is only vanity in the face of death. That is why God says: "Let not the wise man glory in his wisdom, neither let the mighty man glory in his might, let not the rich man glory in his riches: but let him that glorieth glory in this, that he understandeth and knoweth me, that I am the LORD which exercise lovingkindness, judgment, and righteousness, in the earth: for in these things I delight, saith the LORD" (Jeremiah 9:23–24). Jesus said: "For what is a man profited, if he shall gain the whole world, and lose his own soul? or what shall a man give in exchange for his soul?" (Matthew 16:26). If anyone thinks he has knowledge and wisdom in this world, God tells us: "The fear of the LORD is the beginning of wisdom: and the knowledge of the holy is understanding" (Proverbs 9:10).
+
+Soli Deo Gloria! To Him be all glory and praise!
+
+<p class="source-note">First posted on WeChat Moments.</p>
 
 </div>
