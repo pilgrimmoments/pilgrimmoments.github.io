@@ -25,3 +25,9 @@ permalink: /subscribe/
 <p class="zh">如果你使用 RSS 阅读器，可以订阅：<a href="/feed.xml">feed.xml</a></p>
 <p class="en">If you use an RSS reader, subscribe to <a href="/feed.xml">feed.xml</a>.</p>
 </div>
+
+<div class="box">
+<h3><span class="zh">🙏 留言与代祷</span><span class="en">🙏 Prayer &amp; Messages</span></h3>
+<p class="zh">有代祷事项或想对我们说的话？<a href="/contact/">在这里给我们留言 →</a></p>
+<p class="en">A prayer request, or something you’d like to tell us? <a href="/contact/">Send us a message →</a></p>
+</div>

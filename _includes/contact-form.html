@@ -1,0 +1,32 @@
+<form class="msg-form" action="https://api.web3forms.com/submit" method="post" accept-charset="UTF-8">
+  <input type="hidden" name="access_key" value="{{ site.web3forms_key }}">
+  <input type="hidden" name="subject" value="真光小栈新留言 · New message from True Light Moments">
+  <input type="hidden" name="from_name" value="真光小栈 True Light Moments">
+  <input type="hidden" name="redirect" value="{{ '/contact/thanks/' | absolute_url }}">
+  <!-- 防垃圾留言：真人看不到这个框，机器人会去勾选 -->
+  <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+  <div class="msg-row">
+    <label>
+      <span class="msg-label"><span class="zh">称呼</span><span class="en">Name</span> <small class="muted"><span class="zh">（可不填）</span><span class="en">(optional)</span></small></span>
+      <input type="text" name="name" autocomplete="name" maxlength="100">
+    </label>
+    <label>
+      <span class="msg-label"><span class="zh">邮箱</span><span class="en">Email</span> <small class="muted"><span class="zh">（希望我们回复的话请填）</span><span class="en">(if you’d like a reply)</span></small></span>
+      <input type="email" name="email" autocomplete="email" maxlength="200">
+    </label>
+  </div>
+
+  <label class="msg-check">
+    <input type="checkbox" name="代祷事项 Prayer request" value="是 Yes">
+    <span><span class="zh">这是一个代祷事项</span><span class="en">This is a prayer request</span></span>
+  </label>
+
+  <label>
+    <span class="msg-label"><span class="zh">留言内容</span><span class="en">Your message</span></span>
+    <textarea name="message" rows="7" required maxlength="5000"></textarea>
+  </label>
+
+  <button type="submit"><span class="zh">发送</span><span class="en">Send</span></button>
+  <p class="sub-note"><span class="zh">留言只会发给浩正和盟盟，不会公开在网站上。</span><span class="en">Your message goes only to Joseph and Meng. It is never posted on the site.</span></p>
+</form>
