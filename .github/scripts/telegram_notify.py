@@ -1,5 +1,6 @@
 """Announce newly added posts in the Telegram channel.
 
+A post may set `link: /some/page/` to point the announcement at that page.
 Skips posts older than 30 days (e.g. imported archives) and any post with
 `telegram: false` in its front matter.
 """
@@ -46,6 +47,9 @@ for f in files:
     if not manual and (today - datetime.date(int(y), int(mo), int(d))).days > 30:
         print("skip (older than 30 days)", f); continue
     url = f"{SITE}/{y}/{mo}/{d}/{slug}/"
+    link = fm.get("link", "")
+    if link:  # announce another page (e.g. /calling/) instead of the post itself
+        url = link if link.startswith("http") else SITE + link
     parts = [f"<b>{html.escape(fm.get('title', slug))}</b>"]
     if fm.get("title_en") and fm.get("title_en") != fm.get("title"):
         parts.append(f"<i>{html.escape(fm['title_en'])}</i>")
