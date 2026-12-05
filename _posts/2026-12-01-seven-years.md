@@ -7,7 +7,6 @@ section: marriage
 date: 2026-12-01 01:01:00-05:00
 has_en: true
 source: wechat-moments
-telegram: false
 summary: "和盟盟结婚七年了。神借着婚姻一点一点地塑造我们，像两个齿轮在磨合中越转越顺。"
 summary_en: "Seven years married to Meng — God has been shaping us through marriage, two gears turning ever more smoothly together."
 tags: ["婚姻", "家庭", "见证", "箴言"]
