@@ -32,10 +32,10 @@ var h=document.documentElement;h.classList.add('show-'+l);h.lang=(l==='en'?'en':
 <nav class="topnav">
   <div class="topnav-inner">
     <a href="{{ '/' | relative_url }}" {% if path == '/' %}class="active"{% endif %}><span class="zh">首页</span><span class="en">Home</span></a>
+    <a href="{{ '/calling/' | relative_url }}" {% if path contains '/calling/' %}class="active"{% endif %}><span class="zh">蒙召之路</span><span class="en">Our Calling</span></a>
     {% for c in site.data.categories %}
     <a href="{{ '/' | append: c[0] | append: '/' | relative_url }}" {% if path contains c[0] or page.category == c[0] %}class="active"{% endif %}><span class="zh">{{ c[1].zh }}</span><span class="en">{{ c[1].en }}</span></a>
     {% endfor %}
-    <a href="{{ '/calling/' | relative_url }}" {% if path contains '/calling/' %}class="active"{% endif %}><span class="zh">蒙召之路</span><span class="en">Our Calling</span></a>
     <a href="{{ '/about/' | relative_url }}" {% if path == '/about/' %}class="active"{% endif %}><span class="zh">关于</span><span class="en">About</span></a>
     <a href="{{ '/subscribe/' | relative_url }}" class="nav-cta{% if path contains '/subscribe/' or path contains '/contact/' %} active{% endif %}"><span class="zh">订阅与留言</span><span class="en">Subscribe &amp; Contact</span></a>
   </div>
