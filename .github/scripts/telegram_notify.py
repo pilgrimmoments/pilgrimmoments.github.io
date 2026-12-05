@@ -5,7 +5,7 @@ Skips posts older than 30 days (e.g. imported archives) and any post with
 """
 import datetime, html, json, os, re, subprocess, sys, urllib.parse, urllib.request
 
-SITE = "https://truelightmoments.github.io"
+SITE = "https://pilgrimmoments.github.io"
 token, chat = os.environ.get("TG_TOKEN"), os.environ.get("TG_CHAT")
 if not token or not chat:
     print("Telegram secrets not set; nothing to do.")

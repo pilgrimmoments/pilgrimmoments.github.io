@@ -1,6 +1,6 @@
-# 真光小栈 · True Light Moments
+# 天路小栈 · Pilgrim Moments
 
-Personal site of Joseph Qu — https://truelightmoments.github.io
+Personal site of Joseph Qu — https://pilgrimmoments.github.io
 
 - New posts go in `_posts/` as `YYYY-MM-DD-slug.md`.
 - Front matter: `title`, `title_en`, `category` (updates / devotions / reading), `has_en: true` when an English version is included, optional `summary` / `summary_en`.

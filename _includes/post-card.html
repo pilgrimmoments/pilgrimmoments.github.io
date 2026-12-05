@@ -9,7 +9,7 @@
     {% else %}
       {% assign v = p.title | size | modulo: 4 %}<span class="card-ph ph-{{ p.category | default: 'none' }}{% if v > 0 %} v{{ v }}{% endif %}">
         <span class="ph-mark">✦</span>
-        <span class="ph-label">{% if cat %}<span class="zh">{{ cat.zh }}</span><span class="en">{{ cat.en }}</span>{% else %}<span class="zh">真光小栈</span><span class="en">True Light Moments</span>{% endif %}</span>
+        <span class="ph-label">{% if cat %}<span class="zh">{{ cat.zh }}</span><span class="en">{{ cat.en }}</span>{% else %}<span class="zh">天路小栈</span><span class="en">Pilgrim Moments</span>{% endif %}</span>
       </span>
     {% endif %}
   </a>
