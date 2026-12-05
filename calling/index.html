@@ -35,7 +35,7 @@ description: 曲浩正与张盟一家蒙召全职服事的见证：从2014年来
 .cp-progress{display:none}
 .cp-story{max-width:700px;font-size:17.5px;line-height:1.95}
 .cp-story p{margin:0 0 1.15em}
-.cp-sec{scroll-margin-top:80px}
+.cp-sec,.cp-part{scroll-margin-top:72px}
 
 /* ── 第一层：大板块（壹 贰 叁 …） ── */
 .cp-part{margin:92px 0 34px;text-align:center}
@@ -93,6 +93,7 @@ description: 曲浩正与张盟一家蒙召全职服事的见证：从2014年来
   .cp-progress{display:block;height:3px;margin:0 -64px;background:var(--line)}
   .cp-progress span{display:block;height:100%;width:0;background:var(--accent);transition:width .2s}
   .cp-story{font-size:17px}
+  .cp-sec,.cp-part{scroll-margin-top:118px}
   .cp-part{margin-top:72px}
   .cp-part h2{font-size:23px}
   .cp-node h3{font-size:20px}
@@ -457,8 +458,13 @@ description: 曲浩正与张盟一家蒙召全职服事的见证：从2014年来
   function fixTop(){if(nav&&window.innerWidth<=860)tl.style.top=nav.offsetHeight+'px';else tl.style.top=''}
   fixTop();
   // anchor ids on the first section of each milestone
+  // 如果某个时间点的第一段前面紧挨着大板块标题，就把锚点和滚动判断都放在标题上
   var seen={};
-  secs.forEach(function(s){var m=s.getAttribute('data-ms');if(!seen[m]){seen[m]=1;s.id=m}});
+  secs.forEach(function(s){
+    var prev=s.previousElementSibling;
+    s._anchor=(prev&&prev.classList.contains('cp-part'))?prev:s;
+    var m=s.getAttribute('data-ms');if(!seen[m]){seen[m]=1;s._anchor.id=m}
+  });
   var current=null;
   function setActive(ms){
     if(ms===current)return;current=ms;
@@ -480,7 +486,7 @@ description: 曲浩正与张盟一家蒙召全职服事的见证：从2014年来
   }
   function onScroll(){
     var line=window.innerHeight*0.35,pick=secs[0];
-    for(var i=0;i<secs.length;i++){if(secs[i].getBoundingClientRect().top<=line)pick=secs[i];else break}
+    for(var i=0;i<secs.length;i++){if(secs[i]._anchor.getBoundingClientRect().top<=line)pick=secs[i];else break}
     setActive(pick.getAttribute('data-ms'));
     var r=story.getBoundingClientRect(),total=r.height-window.innerHeight*0.6;
     bar.style.width=Math.max(0,Math.min(1,(-r.top+window.innerHeight*0.35)/total))*100+'%';
