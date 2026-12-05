@@ -9,9 +9,11 @@ if(l!=='zh'&&l!=='en'){l=(navigator.language||'').toLowerCase().indexOf('zh')===
 var h=document.documentElement;h.classList.add('show-'+l);h.lang=(l==='en'?'en':'zh-CN');})();
 </script>
 {% seo %}
-<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
-<link rel="icon" href="{{ '/assets/favicon-32.png' | relative_url }}" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+<link rel="icon" href="{{ '/favicon.ico' | relative_url }}?v=2" sizes="any">
+<link rel="icon" href="{{ '/assets/favicon-32.png' | relative_url }}?v=2" type="image/png" sizes="32x32">
+<link rel="icon" href="{{ '/assets/favicon-16.png' | relative_url }}?v=2" type="image/png" sizes="16x16">
+<link rel="icon" href="{{ '/assets/icon-192.png' | relative_url }}?v=2" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}?v=2">
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=13">
 {% feed_meta %}
 </head>
