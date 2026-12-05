@@ -561,15 +561,15 @@ html.show-en .cp-music{display:none !important}
 #cp-yt{position:fixed;width:1px;height:1px;left:-9999px;top:0;opacity:0;pointer-events:none}
 @media (max-width:600px){.cp-music{right:12px;bottom:12px;font-size:14px;padding:9px 14px 9px 12px}.cp-music small{display:none}}
 </style>
-<button class="cp-music" id="cp-music" type="button" aria-pressed="false" title="背景音乐：《我已撇下凡百事物》（赵君影 词）· 中国福音大会2011献诗">
+<button class="cp-music" id="cp-music" type="button" aria-pressed="false" title="背景音乐：《举起救恩的杯》">
   <span class="cp-note" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
   <span class="cp-music-label"><span class="zh">播放背景音乐</span><span class="en">Play music</span></span>
-  <small>《我已撇下凡百事物》</small>
+  <small>《举起救恩的杯》</small>
 </button>
 <div id="cp-yt"></div>
 <script>
 (function(){
-  var VID='H4BhAtuIPXM', btn=document.getElementById('cp-music'), label=btn.querySelector('.cp-music-label');
+  var VID='i37i2AtEOdY', btn=document.getElementById('cp-music'), label=btn.querySelector('.cp-music-label');
   var player=null, ready=false, playing=false, wantPlay=false;
   function setUI(p){playing=p;btn.classList.toggle('playing',p);btn.setAttribute('aria-pressed',p);
     label.innerHTML=p?'<span class="zh">暂停背景音乐</span><span class="en">Pause music</span>':'<span class="zh">播放背景音乐</span><span class="en">Play music</span>';}
