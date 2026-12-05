@@ -47,9 +47,11 @@ God is the unchanging God. Past, present and future, He is the Lord and Author o
 
 <div class="excerpt" markdown="1">
 
-Ryle observes that the children of this world care nothing for the building of the church or the saving of souls; repentance and faith in Christ are foolishness to them. Yet these are things the angels of God rejoice over. All God's providential ordering of the world, the ending of wars, the giving of peace, even the plans of statesmen, kings and presidents, are only His "axe" and "saw" (Isaiah 10:15) for one great work: building Christ's spiritual temple from living stones, the one true church. We should be deeply thankful that this work rests on the shoulders of One who is mighty. If it depended on man it would soon stand still; but Christ, the master Builder, never fails to finish what He begins.
+The children of this world take little or no interest in the building of this Church. They care nothing for the conversion of souls. What are broken spirits and penitent hearts to them? What is conviction of sin, or faith in the Lord Jesus to them? It is all "foolishness" in their eyes. But while the children of this world care nothing, there is joy in the presence of the angels of God. For the preserving of the true Church, the laws of nature have oftentimes been suspended. For the good of that Church, all the providential dealings of God in this world are ordered and arranged. For the elect's sake, wars are brought to an end, and peace is given to a nation. Statesmen, rulers, emperors, kings, presidents, heads of governments, have their schemes and plans, and think them of vast importance. But there is another work going on of infinitely greater moment, for which they are only the "axes and saws" in God's hands. (Isai. x. 15.) That work is the erection of Christ's spiritual temple, the gathering in of living stones into the one true Church.
 
-<p class="src">Summarized from J. C. Ryle, <em>Holiness</em></p>
+We ought to feel deeply thankful that the building of the true Church is laid on the shoulders of One that is mighty. If the work depended on man, it would soon stand still. But, blessed be God, the work is in the hands of a Builder who never fails to accomplish His designs! Christ is the almighty Builder. He will carry on His work, though nations and visible Churches may not know their duty. Christ will never fail. That which He has undertaken He will certainly accomplish.
+
+<p class="src">J. C. Ryle, <em>Holiness</em>, ch. 13, "The Church Which Christ Builds"</p>
 
 </div>
 
