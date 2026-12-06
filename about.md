@@ -18,6 +18,16 @@ permalink: /about/
 
 如果你愿意与我们同行、为我们代祷，欢迎[订阅我们的近况](/subscribe/)。
 
+<div class="cp-give" markdown="0">
+<p>我们相信，凡上帝的工所需要的，祂必供应。你的代祷已是我们极大的帮助；若主也感动你在经济上一同参与，可以通过 Zelle 或 PayPal 奉献到秋雨圣工，我们请他们为我们代存：</p>
+<dl>
+<dt>收款人</dt><dd>Early Rain Ministries</dd>
+<dt>Zelle / PayPal 邮箱</dt><dd>earlyrainministry2020@gmail.com</dd>
+<dt class="cp-memo">需要备注</dt><dd class="cp-memo"><strong>For Haozheng</strong></dd>
+</dl>
+<p class="cp-bless">愿主记念你的爱心。</p>
+</div>
+
 </div>
 
 <div class="en" markdown="1">
@@ -33,5 +43,15 @@ We are pilgrims on the way home. Like Christian in *The Pilgrim’s Progress*, w
 > “For here have we no continuing city, but we seek one to come.” (Hebrews 13:14, KJV)
 
 If you’d like to walk with us in prayer, you can [subscribe to our updates](/subscribe/).
+
+<div class="cp-give" markdown="0">
+<p>We trust that whatever God’s work requires, He will provide. Your prayers are already a great help to us. If the Lord also moves you to share in this financially, you can give through Zelle or PayPal to Early Rain Ministries, whom we have asked to hold the gifts for us:</p>
+<dl>
+<dt>Recipient</dt><dd>Early Rain Ministries</dd>
+<dt>Zelle / PayPal email</dt><dd>earlyrainministry2020@gmail.com</dd>
+<dt class="cp-memo">Memo (required)</dt><dd class="cp-memo"><strong>For Haozheng</strong></dd>
+</dl>
+<p class="cp-bless">May the Lord remember your love.</p>
+</div>
 
 </div>
