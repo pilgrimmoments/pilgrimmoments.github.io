@@ -18,7 +18,7 @@ permalink: /about/
 
 如果你愿意与我们同行、为我们代祷，欢迎[订阅我们的近况](/subscribe/)。
 
-<div class="cp-give">
+<div class="cp-give" markdown="0">
 <p>我们相信，凡上帝的工所需要的，祂必供应。你的代祷已是我们极大的帮助；若主也感动你在经济上一同参与，可以通过 Zelle 奉献到秋雨圣工，我们请他们为我们代存：</p>
 <dl>
 <dt>收款人</dt><dd>Early Rain Ministries</dd>
@@ -44,7 +44,7 @@ We are pilgrims on the way home. Like Christian in *The Pilgrim’s Progress*, w
 
 If you’d like to walk with us in prayer, you can [subscribe to our updates](/subscribe/).
 
-<div class="cp-give">
+<div class="cp-give" markdown="0">
 <p>We trust that whatever God’s work requires, He will provide. Your prayers are already a great help to us. If the Lord also moves you to share in this financially, you can give through Zelle to Early Rain Ministries, whom we have asked to hold the gifts for us:</p>
 <dl>
 <dt>Recipient</dt><dd>Early Rain Ministries</dd>
