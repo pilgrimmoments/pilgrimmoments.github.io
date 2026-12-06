@@ -208,3 +208,12 @@ blockquote{margin:1.6em 0;padding:6px 0 6px 22px;border-left:3px solid var(--acc
 
 .welcome .calling-link{margin-top:14px;font-weight:600}
 .welcome .calling-link a{color:var(--accent-dark);border-bottom:1px solid currentColor}
+
+/* 奉献信息框（蒙召之路、关于） */
+.cp-give{margin:22px 0 0;padding:18px 22px;border:1px solid var(--line);border-radius:8px;background:#fafaf8;font-size:15px;color:#555}
+.cp-give p{margin:0 0 10px}
+.cp-give dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:0}
+.cp-give dt{color:#888}
+.cp-give dd{margin:0;word-break:break-all}
+.cp-give .cp-memo{color:#333;font-weight:600}
+.cp-give .cp-bless{margin:12px 0 0;text-align:right;font-family:var(--serif);color:#666}
