@@ -24,7 +24,7 @@ permalink: /about/
 
 Welcome to Pilgrim Moments (天路小栈).
 
-I’m Joseph (Haozheng Qu), originally from Penglai, Shandong, China. I came to the U.S. in 2014 to study at Purdue University, and then spent several years as a materials scientist in New York.
+I’m Haozheng (Joseph), originally from Penglai, Shandong, China. I came to the U.S. in 2014 to study at Purdue University, and then spent several years as a materials scientist in New York.
 
 In 2026, in answer to God’s call, my wife Meng and I decided to leave our jobs at the end of the year and move to Grand Rapids, Michigan. I will switch to full-time study for the Master of Divinity at Puritan Reformed Theological Seminary (PRTS), preparing to serve the Lord’s church.
 
