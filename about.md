@@ -44,8 +44,6 @@ We are pilgrims on the way home. Like Christian in *The Pilgrim’s Progress*, w
 
 > “For here have we no continuing city, but we seek one to come.” (Hebrews 13:14, KJV)
 
-We also share recordings of our Heidelberg Catechism series, Bible studies and special talks (in Chinese) on our YouTube channel, [Footsteps of the Puritans](https://www.youtube.com/channel/UC75rMg0VddAMJQWO-FROQVA).
-
 If you’d like to walk with us in prayer, you can [subscribe to our updates](/subscribe/).
 
 <div class="cp-give" markdown="0">
