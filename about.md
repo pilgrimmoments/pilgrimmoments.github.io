@@ -16,6 +16,8 @@ permalink: /about/
 
 > 我们在这里本没有常存的城，乃是寻求那将来的城。（希伯来书 13:14）
 
+我们也在 YouTube 频道[《清教徒的脚踪》](https://www.youtube.com/channel/UC75rMg0VddAMJQWO-FROQVA)分享《海德堡要理问答》系列、查经和专题分享的录像，欢迎收看。
+
 如果你愿意与我们同行、为我们代祷，欢迎[订阅我们的近况](/subscribe/)。
 
 <div class="cp-give" markdown="0">
@@ -41,6 +43,8 @@ In 2026, in answer to God’s call, my wife Meng and I decided to leave our jobs
 We are pilgrims on the way home. Like Christian in *The Pilgrim’s Progress*, we stop at the inns along the road and write down the grace of God. Pilgrim Moments holds our travel notes along the way: family news, prayer requests, devotional reflections, and a few things gleaned from our reading.
 
 > “For here have we no continuing city, but we seek one to come.” (Hebrews 13:14, KJV)
+
+We also share recordings of our Heidelberg Catechism series, Bible studies and special talks (in Chinese) on our YouTube channel, [Footsteps of the Puritans](https://www.youtube.com/channel/UC75rMg0VddAMJQWO-FROQVA).
 
 If you’d like to walk with us in prayer, you can [subscribe to our updates](/subscribe/).
 

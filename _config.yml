@@ -10,6 +10,9 @@ author: "Haozheng & Meng"
 # 季节问候（首页顶部横幅）。不需要时改成 false
 season_greeting: true
 
+# YouTube 频道《清教徒的脚踪》
+youtube_url: "https://www.youtube.com/channel/UC75rMg0VddAMJQWO-FROQVA"
+
 # 留言表单（Web3Forms）的 access key（留言会发到你的邮箱）
 web3forms_key: "5c717e14-e76d-4061-97ac-a5c94c8c17c1"
 
