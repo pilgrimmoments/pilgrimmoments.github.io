@@ -22,15 +22,7 @@ permalink: /about/
 
 想联系我们、分享代祷事项，或者只是问声好，都欢迎写信到 [qu4him@gmail.com](mailto:qu4him@gmail.com)，也可以[在网站上留言](/contact/)。
 
-<div class="cp-give" markdown="0">
-<p>我们相信，凡上帝的工所需要的，祂必供应。你的代祷已是我们极大的帮助；若主也感动你在经济上一同参与，可以通过 Zelle 或 PayPal 奉献到秋雨圣工，我们请他们为我们代存：</p>
-<dl>
-<dt>收款人</dt><dd>Early Rain Ministries</dd>
-<dt>Zelle / PayPal 邮箱</dt><dd>earlyrainministry2020@gmail.com</dd>
-<dt class="cp-memo">需要备注</dt><dd class="cp-memo"><strong>For Haozheng</strong></dd>
-</dl>
-<p class="cp-bless">愿主记念你的爱心。</p>
-</div>
+若主也感动你在经济上一同参与，欢迎[与我们联系](/contact/)。
 
 </div>
 
@@ -50,14 +42,6 @@ If you’d like to walk with us in prayer, you can [subscribe to our updates](/s
 
 To reach us, share a prayer request, or just say hello, write to [qu4him@gmail.com](mailto:qu4him@gmail.com), or [leave us a message](/contact/) here on the site.
 
-<div class="cp-give" markdown="0">
-<p>We trust that whatever God’s work requires, He will provide. Your prayers are already a great help to us. If the Lord also moves you to share in this financially, you can give through Zelle or PayPal to Early Rain Ministries, whom we have asked to hold the gifts for us:</p>
-<dl>
-<dt>Recipient</dt><dd>Early Rain Ministries</dd>
-<dt>Zelle / PayPal email</dt><dd>earlyrainministry2020@gmail.com</dd>
-<dt class="cp-memo">Memo (required)</dt><dd class="cp-memo"><strong>For Haozheng</strong></dd>
-</dl>
-<p class="cp-bless">May the Lord remember your love.</p>
-</div>
+If the Lord also moves you to share in this financially, please [get in touch with us](/contact/).
 
 </div>
